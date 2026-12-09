@@ -1,19 +1,25 @@
 ---
 title: "Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla."
 
-author: "Martín Neri-Suárez"
+date: "2026"
 categories: [Ciencia de datos, Algoritmos, Optimización]
 ---
 
 ## ![](images/Captura%20de%20pantalla%202026-10-17%20220814.png)
 
-## Resumen
+<https://cienciaergosum.uaemex.mx/article/view/25646>
 
-**Objetivo:** Describir el desarrollo tecnológico de una aplicación móvil con **AppSheet (herramienta no-code de Google)** para facilitar la gestión de información y digitalización de PyMEs en el municipio.
+## Abstract
 
+**Objetive:** To describe the development of a mobile app built with **AppSheet (Google's no-code platform)** to manage information and digitize SMEs.
 
-**Problemática:** Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta-Popo, con altos índices de pobreza a pesar de estar rodeado de corredores industriales. En 2020, 51.4% pobreza moderada, 10.4% pobreza extrema. No existe un registro actualizado y georreferenciado de las unidades económicas (PyMEs), lo que limita la planificación territorial, la formalización y las políticas públicas. Además, desarrollar una app nativa en Kotlin (Android) y Xcode (iOS) requiere conocimientos avanzados que el personal municipal no tiene.
+Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moderate, 10.4% extreme poverty in 2020) despite being surrounded by industrial corridors. There is no updated, georeferenced registry of SMEs, limiting territorial planning. Native development in Kotlin/Xcode is too complex for non-specialized municipal staff.
 
+Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities
+
+**Resumen**
+
+Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta-Popo, con altos índices de pobreza a pesar de estar rodeado de corredores industriales. En 2020, 51.4% pobreza moderada, 10.4% pobreza extrema. No existe un registro actualizado y georreferenciado de las unidades económicas (PyMEs), lo que limita la planificación territorial, la formalización y las políticas públicas. Además, desarrollar una app nativa en Kotlin (Android) y Xcode (iOS) requiere conocimientos avanzados que el personal municipal no tiene.
 
 **Metodología - 5 Fases:**
 
@@ -43,72 +49,11 @@ categories: [Ciencia de datos, Algoritmos, Optimización]
 
 -   Base de datos actualizable en tiempo real desde Google Sheets.
 
-    **Discusión e Impacto en toma de decisiones:**
+    1.  **Palabras clave:** *desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs*
 
-    La app optimiza la gestión económica municipal al dar un registro dinámico y actualizado. Facilita la planificación estratégica con mapas en tiempo real, mejora la seguridad con el análisis delictivo y permite asignar recursos de forma más eficiente. Se recomienda capacitación para alfabetización digital de los usuarios.
+        References
 
-    **Conclusiones:**
-
-    1.  La innovación tecnológica con herramientas no-code como AppSheet democratiza el desarrollo. Municipios con presupuesto reducido pueden implementar soluciones con inversión mínima y alto impacto funcional.
-
-    2.  La app integra visualización geográfica + cálculo de rutas + semaforización delictiva, optimizando la toma de decisiones y fomentando la formalización de PyMEs.
-
-    3.  Es un modelo replicable y adaptable para otros municipios con características similares, contribuyendo al cierre de brechas de desigualdad y a un futuro más equitativo.
-
-    4.  La tecnología es motor de desarrollo social y económico, no solo mejora la gestión sino que construye sostenibilidad.
-
-        **Palabras clave:** *desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs*
-
-        ## Abstract
-
-        **Context:**
-
-        Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moderate, 10.4% extreme poverty in 2020) despite being surrounded by industrial corridors. There is no updated, georeferenced registry of SMEs, limiting territorial planning. Native development in Kotlin/Xcode is too complex for non-specialized municipal staff.
-
-        **Objective:**
-
-    5.  To describe the development of a mobile app built with **AppSheet (Google's no-code platform)** to manage information and digitize SMEs.
+        <https://cienciaergosum.uaemex.mx/article/view/25646>
 
     ```         
-    **Methodology - 5 phases:**
-
-    -   Needs assessment
-
-    <!-- -->
-
-    -    Integration of economic and georeferenced data from INEGI
-
-    <!-- -->
-
-    -   Design of key features (UI customization)
-
-    <!-- -->
-
-    -   App deployment
-
-    <!-- -->
-
-    -    Operational evaluation on Android and iOS.
-
-    **Results:**
-
-    -   Functional app for both Android and iOS.
-
-    -   Interactive menu with economic sectors.
-
-    -   Google Maps integration: Navigation between businesses, drag-and-drop Street View man icon, route calculation.
-
-    -   Informational filters and search.
-
-    -   Registration of new economic units via form.
-
-    -   Traffic-light system based on crime indices to identify priority areas for security policies.
-
-    -   Real-time database.
-
-        **Conclusion:** Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities.
-
-    ## References:
-
-    https://cienciaergosum.uaemex.mx/article/view/25646
     ```

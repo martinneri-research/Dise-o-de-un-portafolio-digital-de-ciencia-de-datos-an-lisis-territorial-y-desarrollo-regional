@@ -10,7 +10,60 @@
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.8.25</generator>
-<lastBuildDate>Mon, 09 Nov 2026 19:11:55 GMT</lastBuildDate>
+<lastBuildDate>Thu, 01 Jan 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla.</title>
+  <link>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2026 Aplicacion_Movil/images/Captura de pantalla 2026-10-17 220814.png" class="img-fluid"></h2>
+<p><a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p>
+</section>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p><strong>Objetive:</strong> To describe the development of a mobile app built with <strong>AppSheet (Google’s no-code platform)</strong> to manage information and digitize SMEs.</p>
+<p>Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moderate, 10.4% extreme poverty in 2020) despite being surrounded by industrial corridors. There is no updated, georeferenced registry of SMEs, limiting territorial planning. Native development in Kotlin/Xcode is too complex for non-specialized municipal staff.</p>
+<p>Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities</p>
+<p><strong>Resumen</strong></p>
+<p>Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta-Popo, con altos índices de pobreza a pesar de estar rodeado de corredores industriales. En 2020, 51.4% pobreza moderada, 10.4% pobreza extrema. No existe un registro actualizado y georreferenciado de las unidades económicas (PyMEs), lo que limita la planificación territorial, la formalización y las políticas públicas. Además, desarrollar una app nativa en Kotlin (Android) y Xcode (iOS) requiere conocimientos avanzados que el personal municipal no tiene.</p>
+<p><strong>Metodología - 5 Fases:</strong></p>
+<ul>
+<li><p>Diagnóstico: Análisis de la situación económica local y necesidades del municipio.</p></li>
+<li><p>Integración de datos económicos y georreferenciados: Se integraron datos del INEGI (DENUE 2024) con coordenadas, sector, tipo de negocio, dirección.</p></li>
+<li><p>Diseño de funcionalidades clave: Personalización de interfaz: colores, tipografía, íconos, tipos de datos. Se diseñó menú interactivo con barras horizontales y verticales por categorías y sectores económicos.</p></li>
+<li><p>Despliegue de la app: Creación en AppSheet y pruebas de compatibilidad.</p></li>
+<li><p>Evaluación operativa: Pruebas en dos dispositivos: Android y iOS para verificar uso, rendimiento y experiencia de usuario.</p>
+<p><strong>Resultados - Funcionalidades principales:</strong></p></li>
+<li><p>App compatible con Android e iOS, accesible para Presidente Municipal, Regidores y Síndicos.</p></li>
+<li><p>Vista principal con categorías: Biblioteca, Comercio al por menor, Medios masivos, Servicios Financieros, Transportes, etc.</p></li>
+<li><p>Navegación geográfica con Google Maps: Función estrella de arrastrar un ícono de “hombrecito naranja” hacia un globo de negocio para verlo en Street View y calcular ruta.</p></li>
+<li><p>Filtros informativos y búsqueda por sector económico.</p></li>
+<li><p>Registro de nuevas unidades económicas: Formulario con ID, Nombre de empresa, Tipo, Dirección, Localización, Estatus.</p></li>
+<li><p>Sistema de semaforización basado en índices delictivos: Permite visualizar zonas inseguras para proteger PyMEs y tomar decisiones de seguridad.</p></li>
+<li><p>Base de datos actualizable en tiempo real desde Google Sheets.</p>
+<ol type="1">
+<li><p><strong>Palabras clave:</strong> <em>desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs</em></p>
+<p>References</p>
+<p><a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p></li>
+</ol>
+<pre><code></code></pre></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>Ciencia de datos</category>
+  <category>Algoritmos</category>
+  <category>Optimización</category>
+  <guid>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</guid>
+  <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Financial inclusion in Puebla, Mexico: a socioeconomic and spatial econometric analysis.</title>
   <dc:creator>Martin Neri-Suarez</dc:creator>
@@ -85,7 +138,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 FinancialIndex.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>IMPACTO DEL NEARSHORING EN EL EMPLEO Y EL SECTOR ALIMENTARIO EN PUEBLA Y TLAXCALA.</title>
@@ -161,7 +214,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 ImpactoNearshoring.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Tendencias de sequía extrema en Puebla: índices climáticos y socioeconómicos con implicaciones para la gestión del agua.</title>
@@ -236,7 +289,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 TendenciasDeSequias.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Transformación del suelo agrario en la periferia urbana Desposesión, legalización y disputa en Cuautlancingo, Puebla</title>
@@ -325,61 +378,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2025 TrabsformacioDelSuelo.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
-</item>
-<item>
-  <title>PLANEACIÓN ESTRATÉGICA DEL TERRITORIO EN TORNO A LAS EMPRESAS TURÍSTICAS: EL CASO DE TAJAMAR, CANCÚN</title>
-  <dc:creator>Martin Neri-Suárez</dc:creator>
-  <link>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/index2018.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/images/images (cancun).jpg" class="img-fluid"></h2>
-</section>
-<section id="resumen---caso-tajamar" class="level2">
-<h2 class="anchored" data-anchor-id="resumen---caso-tajamar">RESUMEN - CASO TAJAMAR</h2>
-<p><strong>Objetivo:</strong> Analizar las implicaciones ambientales y urbanas del megaproyecto Malecón Tajamar, a partir del Plan Maestro de FONATUR del año 2000 para 78 hectáreas en Cancún.</p>
-<p><strong><em>Planeación estratégica oficial:</em></strong></p>
-<ul>
-<li><p>2005: SEMARNAT otorga autorización en materia de impacto ambiental para obras de urbanización.</p></li>
-<li><p>Febrero 2006: SEMARNAT autoriza cambio de uso de suelo en terrenos forestales. Vigencia hasta 8 feb 2016.</p></li>
-<li><p>FONATUR argumenta: “actúa conforme a normatividad y estricto apego a derecho, con altos estándares de calidad, considerando aspectos ambientales, económicos y socioculturales y medidas de prevención y mitigación”</p></li>
-</ul>
-<p><strong><em>Conflicto y falla de planeación estratégica:</em></strong> El artículo analiza cómo la planeación estratégica del territorio en torno a empresas turísticas fracasó en Tajamar:</p>
-<ol type="1">
-<li><p><strong><em>Antecedente ecológico:</em></strong> Todo el Sistema Lagunar Nichupté estuvo bajo preservación ecológica desde 1971 cuando se emprendió desarrollo planeado de Cancún. El 30 nov 1994 gobierno estatal de Mario Villanueva Madrid determina que Tajamar debe ser separado de zona protegida para aplicar “política de Aprovechamiento”, dividiendo en dos la cubierta de manglares. En 2005 esta política es ratificada por actualización del PDU de Cancún y POEL municipal</p></li>
-<li><p><strong><em>Devastación 2016:</em></strong> Se autorizó tala de 22 ha (activistas aseguran 57 ha) y con ello pérdida de especies: cangrejo azul, rana leopardo, iguanas rayadas, garzas, pelícanos cafés y cocodrilos Moreletti, mangles. El 29 enero 2016 PROFEPA determina que no representó “ecocidio” porque Tajamar no forma parte de reserva natural Nichupté, la cual está protegida por leyes nacionales e internacionales, pero esta exclusión fue decisión política, no ecológica.</p></li>
-<li><p><strong><em>Crítica académica:</em></strong> El caso ha estado vigente 26 años, llegó hasta CNDH y Suprema Corte sin resolutivo final al 2018. Es ejemplo de megaproyectos turísticos autorizados a pesar de infringir legislación ambiental (NOM-059-SEMARNAT-2010 especie amenazada) y política turística, generando impactos negativos en biodiversidad, descontento social y apropiación de recursos por multinacionales b0cb848b</p></li>
-</ol>
-<p><em><strong>Objetivo de planeación estratégica que propone el artículo</strong>:</em> Evaluar cómo los Centros Integralmente Planeados (CIP)</p>
-<p>- modelo desde años 70 cuyo prototipo es Cancún, donde Estado adquiere tierras, elabora plan maestro y construye primeros hoteles para atraer inversión privada - evolucionan: mientras mayor éxito, mayor superficie territorial en venta, ofreciendo zonas de reserva y áreas verdes a pesar de existir organismo regulador. El caso Tajamar muestra falta de visión a largo plazo, sin contemplar escenarios de control de migración ni crecimiento poblacional, ni participación comunitaria. 1990</p>
-<p><strong><em>Conclusión probable del artículo:</em></strong> Necesidad de planeación estratégica participativa, ordenamiento territorial con enfoque ambiental, gobernanza con 3 órdenes de gobierno, y sustentabilidad real vs.&nbsp;discurso, para evitar ruptura de actividades agropecuarias y forestales, abandono sector primario y descampesinización que caracteriza modelo inmobiliario turístico.</p>
-</section>
-<section id="abstract--tajamar-case" class="level2">
-<h2 class="anchored" data-anchor-id="abstract--tajamar-case">Abstract- TAJAMAR CASE</h2>
-<p><strong><em>Strategic Planning of Territory around Tourism Companies: The Case of Tajamar, Cancun</em></strong></p>
-<p><strong><em>Context:</em></strong> Tajamar is a 78-ha FONATUR project (2000 Master Plan) designed to connect Cancun’s urban area with hotel zone. SEMARNAT granted EIA authorization July 2005 and forest land-use change Feb 2006, valid until 2016.</p>
-<p><strong><em>Official FONATUR position:</em></strong> Acts according to regulations and strict adherence to law in its tourism developments, considering environmental, economic and sociocultural aspects and mitigation measures. 515e</p>
-<p><strong><em>Failure:</em></strong> The article analyzes strategic failure:</p>
-<ul>
-<li>Tajamar was part of Ecological Preservation Zone of Cancun since 1971. In 1994 state government separated it from protected area to apply “Exploitation policy”, dividing mangrove cover.</li>
-<li>In Jan 2016, clearing of 22 ha (activists claim 57 ha) killed blue crab, leopard frog, striped iguanas, herons, brown pelicans and Morelet’s crocodiles. PROFEPA head stated it was not ecocide because area not part of Nichupté natural reserve protected by national/international laws, but exclusion was political decision.</li>
-<li>Environmental impacts generated by project refer to analysis of legal framework and national tourism policy for sustainable development. Project has been in litigation 26 years, reaching National Human Rights Commission, with no final Supreme Court ruling as of 2018, denounced as ecocide by civil society defending mangrove ecosystem under threatened category NOM-059-SEMARNAT-2010 b0cb848b</li>
-</ul>
-<p><strong><em>Planning model critique:</em></strong> Integral Planned Centers (CIP) - modality practiced in Mexico since 1970s, prototype Cancun - State acquires lands, creates master plan, builds first hotels to make destination viable, then private investment joins when occupancy exceeds. As success increases, more land put on market, including reserve and green areas despite regulatory body. Original planning showed special interest in economic growth from hotel offer, without contemplating migration control or population growth scenarios. 1990</p>
-<p><strong><em>Lesson:</em></strong> Need for participatory strategic territorial planning, metropolitan land-use planning with environmental factor, governance with three levels of government, real sustainability to avoid loss of economic benefits, dependence on foreign capital, and appropriation of resources in developing countries.</p>
-
-
-</section>
-
- ]]></description>
-  <category>Análisis territorial urbano y socioeconómico</category>
-  <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/index2018.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>PRODUCCIÓN Y CONSUMO RESPONSABLE EN EL CONTEXTO RURAL-URBANO DEL MUNICIPIO DE CALPAN, PUEBLA, MÉXICO.</title>
@@ -451,7 +450,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/index2024.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Aplicacion de Algoritmos de Optimizacion Espacial para la Seleccion de Areas de Conservación</title>
@@ -499,7 +498,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2022 Aplicacion_de_Algoritmos/</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Automation of Fiscal Auditing in SMEs through a Sequential Algorithm for Extracting Tax Receipts: A Focus on the Digital Economy</title>
@@ -578,7 +577,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2024 fiscal_auditing/</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Clasificación de datos de cotización de la bolsa mexicana de valores usando aprendizaje automático</title>
@@ -702,107 +701,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2025_Clasificacion_DE_datos/</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
-</item>
-<item>
-  <title>Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla.</title>
-  <dc:creator>Martín Neri-Suárez</dc:creator>
-  <link>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2026 Aplicacion_Movil/images/Captura de pantalla 2026-10-17 220814.png" class="img-fluid"></h2>
-</section>
-<section id="resumen" class="level2">
-<h2 class="anchored" data-anchor-id="resumen">Resumen</h2>
-<p><strong>Objetivo:</strong> Describir el desarrollo tecnológico de una aplicación móvil con <strong>AppSheet (herramienta no-code de Google)</strong> para facilitar la gestión de información y digitalización de PyMEs en el municipio.</p>
-<p><strong>Problemática:</strong> Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta-Popo, con altos índices de pobreza a pesar de estar rodeado de corredores industriales. En 2020, 51.4% pobreza moderada, 10.4% pobreza extrema. No existe un registro actualizado y georreferenciado de las unidades económicas (PyMEs), lo que limita la planificación territorial, la formalización y las políticas públicas. Además, desarrollar una app nativa en Kotlin (Android) y Xcode (iOS) requiere conocimientos avanzados que el personal municipal no tiene.</p>
-<p><strong>Metodología - 5 Fases:</strong></p>
-<ul>
-<li><p>Diagnóstico: Análisis de la situación económica local y necesidades del municipio.</p></li>
-<li><p>Integración de datos económicos y georreferenciados: Se integraron datos del INEGI (DENUE 2024) con coordenadas, sector, tipo de negocio, dirección.</p></li>
-<li><p>Diseño de funcionalidades clave: Personalización de interfaz: colores, tipografía, íconos, tipos de datos. Se diseñó menú interactivo con barras horizontales y verticales por categorías y sectores económicos.</p></li>
-<li><p>Despliegue de la app: Creación en AppSheet y pruebas de compatibilidad.</p></li>
-<li><p>Evaluación operativa: Pruebas en dos dispositivos: Android y iOS para verificar uso, rendimiento y experiencia de usuario.</p>
-<p><strong>Resultados - Funcionalidades principales:</strong></p></li>
-<li><p>App compatible con Android e iOS, accesible para Presidente Municipal, Regidores y Síndicos.</p></li>
-<li><p>Vista principal con categorías: Biblioteca, Comercio al por menor, Medios masivos, Servicios Financieros, Transportes, etc.</p></li>
-<li><p>Navegación geográfica con Google Maps: Función estrella de arrastrar un ícono de “hombrecito naranja” hacia un globo de negocio para verlo en Street View y calcular ruta.</p></li>
-<li><p>Filtros informativos y búsqueda por sector económico.</p></li>
-<li><p>Registro de nuevas unidades económicas: Formulario con ID, Nombre de empresa, Tipo, Dirección, Localización, Estatus.</p></li>
-<li><p>Sistema de semaforización basado en índices delictivos: Permite visualizar zonas inseguras para proteger PyMEs y tomar decisiones de seguridad.</p></li>
-<li><p>Base de datos actualizable en tiempo real desde Google Sheets.</p>
-<p><strong>Discusión e Impacto en toma de decisiones:</strong></p>
-<p>La app optimiza la gestión económica municipal al dar un registro dinámico y actualizado. Facilita la planificación estratégica con mapas en tiempo real, mejora la seguridad con el análisis delictivo y permite asignar recursos de forma más eficiente. Se recomienda capacitación para alfabetización digital de los usuarios.</p>
-<p><strong>Conclusiones:</strong></p>
-<ol type="1">
-<li><p>La innovación tecnológica con herramientas no-code como AppSheet democratiza el desarrollo. Municipios con presupuesto reducido pueden implementar soluciones con inversión mínima y alto impacto funcional.</p></li>
-<li><p>La app integra visualización geográfica + cálculo de rutas + semaforización delictiva, optimizando la toma de decisiones y fomentando la formalización de PyMEs.</p></li>
-<li><p>Es un modelo replicable y adaptable para otros municipios con características similares, contribuyendo al cierre de brechas de desigualdad y a un futuro más equitativo.</p></li>
-<li><p>La tecnología es motor de desarrollo social y económico, no solo mejora la gestión sino que construye sostenibilidad.</p>
-<p><strong>Palabras clave:</strong> <em>desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs</em></p>
-<h2 id="abstract" class="anchored">Abstract</h2>
-<p><strong>Context:</strong></p>
-<p>Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moderate, 10.4% extreme poverty in 2020) despite being surrounded by industrial corridors. There is no updated, georeferenced registry of SMEs, limiting territorial planning. Native development in Kotlin/Xcode is too complex for non-specialized municipal staff.</p>
-<p><strong>Objective:</strong></p></li>
-<li><p>To describe the development of a mobile app built with <strong>AppSheet (Google’s no-code platform)</strong> to manage information and digitize SMEs.</p></li>
-</ol>
-<pre><code>**Methodology - 5 phases:**
-
--   Needs assessment
-
-&lt;!-- --&gt;
-
--    Integration of economic and georeferenced data from INEGI
-
-&lt;!-- --&gt;
-
--   Design of key features (UI customization)
-
-&lt;!-- --&gt;
-
--   App deployment
-
-&lt;!-- --&gt;
-
--    Operational evaluation on Android and iOS.
-
-**Results:**
-
--   Functional app for both Android and iOS.
-
--   Interactive menu with economic sectors.
-
--   Google Maps integration: Navigation between businesses, drag-and-drop Street View man icon, route calculation.
-
--   Informational filters and search.
-
--   Registration of new economic units via form.
-
--   Traffic-light system based on crime indices to identify priority areas for security policies.
-
--   Real-time database.
-
-    **Conclusion:** Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities.
-
-## References:
-
-https://cienciaergosum.uaemex.mx/article/view/25646</code></pre></li>
-</ul>
-
-
-</section>
-
- ]]></description>
-  <category>Ciencia de datos</category>
-  <category>Algoritmos</category>
-  <category>Optimización</category>
-  <guid>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Design and Implementation of an Automated CFDI Analysis Algorithm for Accounting and Tax Optimization in SMEs</title>
@@ -902,7 +801,7 @@ https://cienciaergosum.uaemex.mx/article/view/25646</code></pre></li>
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2026 design_implementation/</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Diseño y analisis de corredorres biologicos locales para el ejido Francisco Villa, Tenosique, Tabasco</title>
@@ -995,7 +894,7 @@ https://cienciaergosum.uaemex.mx/article/view/25646</code></pre></li>
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2011 DiseñoyAnalisis.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>REPRESENTATIVIDAD ECOLÓGICA DE LAS ÁREAS NATURALES PROTEGIDAS DEL ESTADO DE PUEBLA, MÉXICO</title>
@@ -1082,7 +981,7 @@ https://cienciaergosum.uaemex.mx/article/view/25646</code></pre></li>
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2015RepresentatividadEcologica.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>El cerro zapotecas y su importancia ecológica</title>
@@ -1149,7 +1048,7 @@ https://cienciaergosum.uaemex.mx/article/view/25646</code></pre></li>
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2016 CerroZapotecas.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Análisis de la agricultura protegida y sus impactos socioambientales en tres municipios de la Sierra Nevada de Puebla, México</title>
@@ -1268,7 +1167,7 @@ https://cienciaergosum.uaemex.mx/article/view/25646</code></pre></li>
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2023.Analisis.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Distribución equitativa y justa de alimentos</title>
@@ -1363,7 +1262,7 @@ https://cienciaergosum.uaemex.mx/article/view/25646</code></pre></li>
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2024Distribucion.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>DINÁMICA Y VULNERABILIDAD ECOLÓGICA DE LA RESERVA ESTATAL SIERRA DEL TENTZO, MÉXICO</title>
@@ -1491,7 +1390,7 @@ https://cienciaergosum.uaemex.mx/article/view/25646</code></pre></li>
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2024Dynamics.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 <item>
   <title>Análisis de vacíos y omisiones de conservación de las áreas naturales protegidas del estado de Guerrero, México</title>
@@ -1621,7 +1520,7 @@ https://cienciaergosum.uaemex.mx/article/view/25646</code></pre></li>
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/AnalisisGuerrero2018.html</guid>
-  <pubDate>Mon, 09 Nov 2026 19:11:55 GMT</pubDate>
+  <pubDate>Wed, 09 Dec 2026 18:19:44 GMT</pubDate>
 </item>
 </channel>
 </rss>
