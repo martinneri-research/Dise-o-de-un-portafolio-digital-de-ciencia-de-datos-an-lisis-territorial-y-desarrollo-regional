@@ -51,9 +51,11 @@ Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta
 
     1.  **Palabras clave:** *desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs*
 
-        References
+        Referencia
 
         <https://cienciaergosum.uaemex.mx/article/view/25646>
+
+        AUTOR(ES): **MARTIN NERI SUAREZ** , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ
 
     ```         
     ```
