@@ -1,22 +1,24 @@
 ---
 title: "Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla."
 
-date: "2026-06-01 "
+date: "2025-06-01"
 date-formar: "YYYY"
 categories: [Ciencia de datos, Algoritmos, Optimización]
 ---
 
 ## ![](images/Captura%20de%20pantalla%202026-10-17%20220814.png)
 
-<https://cienciaergosum.uaemex.mx/article/view/25646>
-
-Abstract
+**Abstract**
 
 **Objetive:** To describe the development of a mobile app built with **AppSheet (Google's no-code platform)** to manage information and digitize SMEs.
 
 Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moderate, 10.4% extreme poverty in 2020) despite being surrounded by industrial corridors. There is no updated, georeferenced registry of SMEs, limiting territorial planning. Native development in Kotlin/Xcode is too complex for non-specialized municipal staff.
 
 Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities
+
+*Keywords: local economic development, economic digitalization, economic geography, technological innovation, SMEs*
+
+<https://cienciaergosum.uaemex.mx/article/view/25646>
 
 **Resumen**
 
@@ -50,11 +52,11 @@ Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta
 
 -   Base de datos actualizable en tiempo real desde Google Sheets.
 
-    1.  **Palabras clave:** *desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs*
+    **Palabras clave:** *desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs*
 
-        Referencia
+    Referencia
 
-        <https://cienciaergosum.uaemex.mx/article/view/25646>
+    1.  <https://cienciaergosum.uaemex.mx/article/view/25646>
 
         AUTOR(ES): **MARTIN NERI SUAREZ** , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ
 
