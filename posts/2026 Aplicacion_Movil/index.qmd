@@ -17,25 +17,13 @@ Using no-code tools like AppSheet demonstrates how technological democratization
 
 Referencia: <https://cienciaergosum.uaemex.mx/article/view/25646>
 
-AUTOR(ES): **MARTIN NERI SUAREZ** , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ
+Autor(es): **MARTIN NERI SUAREZ** , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ
 
-**Resumen**
+### **Resumen**
 
 Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta-Popo, con altos índices de pobreza a pesar de estar rodeado de corredores industriales. En 2020, 51.4% pobreza moderada, 10.4% pobreza extrema. No existe un registro actualizado y georreferenciado de las unidades económicas (PyMEs), lo que limita la planificación territorial, la formalización y las políticas públicas. Además, desarrollar una app nativa en Kotlin (Android) y Xcode (iOS) requiere conocimientos avanzados que el personal municipal no tiene.
 
-**Metodología - 5 Fases:**
-
--   Diagnóstico: Análisis de la situación económica local y necesidades del municipio.
-
--   Integración de datos económicos y georreferenciados: Se integraron datos del INEGI (DENUE 2024) con coordenadas, sector, tipo de negocio, dirección.
-
--   Diseño de funcionalidades clave: Personalización de interfaz: colores, tipografía, íconos, tipos de datos. Se diseñó menú interactivo con barras horizontales y verticales por categorías y sectores económicos.
-
--   Despliegue de la app: Creación en AppSheet y pruebas de compatibilidad.
-
--   Evaluación operativa: Pruebas en dos dispositivos: Android y iOS para verificar uso, rendimiento y experiencia de usuario.
-
-    **Palabras clave:** *desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs*
+-   **Palabras clave:** *desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs*
 
     Referencia
 

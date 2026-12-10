@@ -1,16 +1,14 @@
 ---
 title: "Clasificación de datos de cotización de la bolsa mexicana de valores usando aprendizaje automático"
-author: "Martin Neri-Suárez"
 categories: [Ciencia de datos, Algoritmos, Optimización]
-
 format: html
 ---
 
 ## ![](images/images.jpg){width="704"}
 
-## Resumen
+## Abstract
 
-**Objetivo:** Crear un sistema que clasifique si conviene o no invertir en acciones de la BMV usando aprendizaje automático.
+**Objetive:** Crear un sistema que clasifique si conviene o no invertir en acciones de la BMV usando aprendizaje automático.
 
 **Datos utilizados:** Se recopilaron datos históricos de cotización de **5 empresas de la BMV: BIMBO, CHEDRAUI, FEMSA, SORIANA y WALMEX.** En promedio **3,700 registros por empresa**.
 
