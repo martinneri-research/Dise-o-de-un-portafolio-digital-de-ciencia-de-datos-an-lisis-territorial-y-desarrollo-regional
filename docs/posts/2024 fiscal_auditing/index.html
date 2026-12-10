@@ -6,7 +6,6 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Martin Neri-Suarez">
 
 <title>Automation of Fiscal Auditing in SMEs through a Sequential Algorithm for Extracting Tax Receipts: A Focus on the Digital Economy – Portafolio DigitaL</title>
 <style>
@@ -129,12 +128,6 @@ ul.task-list li input[type="checkbox"] {
   
   <div class="quarto-title-meta">
 
-      <div>
-      <div class="quarto-title-meta-heading">Author</div>
-      <div class="quarto-title-meta-contents">
-               <p>Martin Neri-Suarez </p>
-            </div>
-    </div>
       
     
       
@@ -155,61 +148,22 @@ ul.task-list li input[type="checkbox"] {
 <section id="section" class="level2">
 <h2 class="anchored" data-anchor-id="section"><img src="images/a-diagram-of-a-diagram-of-a-tax-ai-generated-cont (1)-01.jpeg" class="img-fluid"></h2>
 </section>
-<section id="resumen" class="level2">
-<h2 class="anchored" data-anchor-id="resumen">Resumen</h2>
-<p><strong>Objetivo del estudio:</strong> Automatizar la auditoría de CFDI para que las PYMES cumplan sus obligaciones fiscales con menos tiempo, costo y errores.</p>
-<p><strong>Problemática:</strong></p>
-<p>En México, el SAT ha automatizado al 100% su fiscalización. Confronta en tiempo real los CFDI (Ingresos, Egresos, Nómina, Complementos de Pago REP) contra declaraciones. Las PYMES siguen haciendo la revisión manual, lo que provoca cartas invitación, vigilancia profunda y bloqueo de Certificados de Sello Digital (CSD) por discrepancias mínimas.</p>
-<p><strong>Metodología - Algoritmo Secuencial propuesto:</strong> El artículo describe un flujo de 4 fases:</p>
-<ol type="1">
-<li>Extracción masiva: Descarga automática desde el portal del SAT / Web Service de todos los XML (emitidos y recibidos).</li>
-<li>Clasificación y parsing: El algoritmo secuencial lee cada XML, extrae RFC, UUID, tipo de comprobante (PUE, PPD), IVA trasladado/acreditable, retenciones.</li>
-<li>Confronta automatizada: Replica la lógica del SAT:</li>
-</ol>
-<ul>
-<li><p>Ingresos nominales vs.&nbsp;facturación PUE/PPD</p></li>
-<li><p>IVA trasladado vs.&nbsp;REP cobrados</p></li>
-<li><p>Nómina deducible vs.&nbsp;límite del Art. 28 Frac. XXX LISR</p></li>
-<li><p>Proveedores vs.&nbsp;lista negra 69-B (EFOS)</p></li>
-<li><p>Reporte preventivo: Genera dashboard con inconsistencias, CFDI cancelados en otro periodo, y pre-liquidación de impuestos.</p></li>
-</ul>
-<p><strong>Resultados:</strong></p>
-<ul>
-<li><p>Reducción de hasta 85% del tiempo operativo de auditoría.</p></li>
-<li><p>Eliminación de errores de captura manual.</p></li>
-<li><p>Detección temprana de discrepancias antes de la declaración mensual/anual.</p></li>
-</ul>
-<p>Transforma el rol del contador de digitador a auditor-analista.</p>
-<p><strong>Conclusión:</strong> La automatización no es opcional para las PYMES en la economía digital. Implementar un algoritmo secuencial de extracción y confronta de CFDI es una estrategia de defensa fiscal preventiva que evita multas, mantiene la opinión de cumplimiento positiva y permite la toma de decisiones financieras con datos reales y trazables.</p>
-<p><em>Palabras clave:</em> <em>Auditoría fiscal automatizada</em>, <em>PYMES</em>, <em>CFDI</em>, <em>Algoritmo secuencial</em>, <em>Economía digital</em>, <em>SAT</em>, <em>Cumplimiento fiscal</em>.</p>
-</section>
 <section id="abstract" class="level2">
 <h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
-<p><strong>Objective:</strong> To propose and validate an automated system that allows SMEs to meet their tax obligations in the digital economy, reducing time, cost and human errors of manual auditing of Digital Tax Receipts (CFDI).</p>
-<p><strong>Problem:</strong> In Mexico, the SAT (Tax Authority) has 100% automated its auditing process. It cross-checks CFDIs (Income, Expenses, Payroll, Payment Receipts REP) against tax returns in real time. SMEs still perform manual reviews, leading to invitation letters, deep surveillance audits and blocking of Digital Seal Certificates (CSD).</p>
-<p><strong>Methodology - Proposed Sequential Algorithm:</strong></p>
-<p>A 4-phase flow:</p>
-<ul>
-<li><p>Mass extraction: Automatic bulk download of all XMLs (issued and received) from the SAT portal.</p></li>
-<li><p>Classification and parsing: The sequential algorithm reads each XML and extracts RFC, UUID, voucher type (PUE, PPD), transferred VAT, withholdings.</p></li>
-<li><p>Automated cross-check: Replicates SAT’s logic: nominal income vs.&nbsp;PUE/PPD invoicing, transferred VAT vs.&nbsp;collected REPs, deductible payroll vs.&nbsp;Art. 28 limit, suppliers vs.&nbsp;69-B blacklist (EFOS).</p></li>
-</ul>
-<p>Preventive reporting: Generates a dashboard with inconsistencies, CFDIs canceled in other periods, and tax pre-settlement.</p>
-<p><strong>Results:</strong></p>
-<ul>
-<li><p>Up to 85% reduction in audit operational time.</p></li>
-<li><p>Elimination of manual entry errors.</p></li>
-<li><p>Early detection of discrepancies before monthly/annual filing.</p></li>
-<li><p>Transforms the accountant’s role from data entry clerk to auditor-analyst.</p></li>
-</ul>
-<p><strong>Conclusion:</strong></p>
+<p><strong>Objetive:</strong> To propose and validate an automated system that allows SMEs to meet their tax obligations in the digital economy, reducing time, cost and human errors of manual auditing of Digital Tax Receipts (CFDI).</p>
+<p>In Mexico, the SAT (Tax Authority) has 100% automated its auditing process. It cross-checks CFDIs (Income, Expenses, Payroll, Payment Receipts REP) against tax returns in real time. SMEs still perform manual reviews, leading to invitation letters, deep surveillance audits and blocking of Digital Seal Certificates (CSD).</p>
 <p>Automation is not optional for SMEs in the digital economy. Implementing a sequential algorithm for CFDI extraction and cross-checking is a preventive tax defense strategy that avoids fines, maintains a positive compliance opinion, and enables financial decision-making with real, traceable data.</p>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References:</h2>
-</section>
-<section id="ttpsijcopi.orgojsarticleview565327" class="level2">
-<h2 class="anchored" data-anchor-id="ttpsijcopi.orgojsarticleview565327"><a href="ttps://ijcopi.org/ojs/article/view/565/327">ttps://ijcopi.org/ojs/article/view/565/327</a></h2>
+<p><strong>References:</strong></p>
+<p><a href="https://ijcopi.org/ojs/article/view/565/327" class="uri">https://ijcopi.org/ojs/article/view/565/327</a></p>
+<p>Author(s):&nbsp;JOSÉ GONZALO RAMÍREZ ROSAS , <strong>MARTIN NERI SUAREZ</strong> , MIGUEL ANGEL TORRES GONZÁLEZ</p>
+<p><strong>Objetivo</strong>: Automatizar la auditoría de CFDI para que las PYMES cumplan sus obligaciones fiscales con menos tiempo, costo y errores.</p>
+<p><strong>Resumen</strong></p>
+<p>En México, el SAT ha automatizado al 100% su fiscalización. Confronta en tiempo real los CFDI (Ingresos, Egresos, Nómina, Complementos de Pago REP) contra declaraciones. Las PYMES siguen haciendo la revisión manual, lo que provoca cartas invitación, vigilancia profunda y bloqueo de Certificados de Sello Digital (CSD) por discrepancias mínimas.</p>
+<p>La automatización no es opcional para las PYMES en la economía digital. Implementar un algoritmo secuencial de extracción y confronta de CFDI es una estrategia de defensa fiscal preventiva que evita multas, mantiene la opinión de cumplimiento positiva y permite la toma de decisiones financieras con datos reales y trazables.</p>
+<p><em>Palabras clave:</em> <em>Auditoría fiscal automatizada</em>, <em>PYMES</em>, <em>CFDI</em>, <em>Algoritmo secuencial</em>, <em>Economía digital</em>, <em>SAT</em>, <em>Cumplimiento fiscal</em>.</p>
+<p><strong>Referencias:</strong></p>
+<p><a href="https://ijcopi.org/ojs/article/view/565/327" class="uri">https://ijcopi.org/ojs/article/view/565/327</a></p>
+<p>Autor(es):&nbsp;JOSÉ GONZALO RAMÍREZ ROSAS , <strong>MARTIN NERI SUAREZ</strong> , MIGUEL ANGEL TORRES GONZÁLEZ</p>
 
 
 </section>

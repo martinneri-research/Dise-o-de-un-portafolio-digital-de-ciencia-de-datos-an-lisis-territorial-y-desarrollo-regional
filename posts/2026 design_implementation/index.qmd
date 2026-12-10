@@ -5,15 +5,13 @@ categories: [Ciencia de datos, Algoritmos, Optimización]
 
 ## ![](images/a-diagram-of-a-diagram-of-a-tax-ai-generated-cont.jpeg){width="748"}
 
-## 
+## **Abstract**
 
 **Objective:** Develop and evaluate an algorithm to reduce time required for analysis of Digital Tax Receipts (CFDI) for SMEs.
 
-**Abstract**
-
 Mandatory CFDI issuance in Mexico since 2009 created huge volume. 72% of cases before TFJA in last decade were due to incorrect CFDI recording. Manual analysis is slow, error-prone, and affects SME competitiveness.
 
-**Methodology: Mixed and experimental approach:**
+**Methodology:**
 
 -   Qualitative phase: Manual process analysis and flowchart design.
 
@@ -27,9 +25,9 @@ The algorithm significantly speeds up processing and enhances operational effici
 
 **References**
 
-#### <https://ijcopi.org/ojs/article/view/1214/500>
+<https://ijcopi.org/ojs/article/view/1214/500>
 
-**Autor(es):** JOSÉ GONZALO RAMÍREZ ROSAS , MIGUEL ANGEL TORRES GONZÁLEZ , **MARTIN NERI SUAREZ** , ARACELI ORTIZ CARRANCO
+Author(s): JOSÉ GONZALO RAMÍREZ ROSAS , MIGUEL ANGEL TORRES GONZÁLEZ , **MARTIN NERI SUAREZ** , ARACELI ORTIZ CARRANCO
 
 **Objetivo:** Desarrollar y evaluar un algoritmo automatizado para reducir el tiempo de análisis de Comprobantes Fiscales Digitales por Internet (CFDI) aplicado a PYMES.
 

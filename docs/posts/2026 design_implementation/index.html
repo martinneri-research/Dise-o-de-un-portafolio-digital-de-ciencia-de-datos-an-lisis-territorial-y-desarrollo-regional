@@ -6,7 +6,6 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Martín Neri-Suárez">
 
 <title>Design and Implementation of an Automated CFDI Analysis Algorithm for Accounting and Tax Optimization in SMEs – Portafolio DigitaL</title>
 <style>
@@ -129,12 +128,6 @@ ul.task-list li input[type="checkbox"] {
   
   <div class="quarto-title-meta">
 
-      <div>
-      <div class="quarto-title-meta-heading">Author</div>
-      <div class="quarto-title-meta-contents">
-               <p>Martín Neri-Suárez </p>
-            </div>
-    </div>
       
     
       
@@ -155,84 +148,41 @@ ul.task-list li input[type="checkbox"] {
 <section id="section" class="level2">
 <h2 class="anchored" data-anchor-id="section"><img src="images/a-diagram-of-a-diagram-of-a-tax-ai-generated-cont.jpeg" class="img-fluid" width="748"></h2>
 </section>
-<section id="resumen" class="level2">
-<h2 class="anchored" data-anchor-id="resumen">Resumen</h2>
-<p><strong>Objetivo:</strong> Desarrollar y evaluar un algoritmo automatizado para reducir el tiempo de análisis de Comprobantes Fiscales Digitales por Internet (CFDI) aplicado a PYMES.</p>
-<p><strong>Contexto y problema:</strong></p>
-<ul>
-<li><p>En México el Art. 29 del CFF obliga a emitir CFDI desde 2009, lo que disparó el volumen de facturas electrónicas.</p></li>
-<li><p>El 72% de los casos ante el Tribunal Federal de Justicia Administrativa en la última década fueron por registro incorrecto de CFDI.</p></li>
-</ul>
-<p>El análisis manual de montos, impuestos y deducibilidad es una tarea rutinaria, lenta y propensa a errores. Esto retrasa la toma de decisiones y afecta la competitividad de las PYMES, que dependen mucho de intervención humana.</p>
-<p><strong>Metodología - Enfoque mixto y experimental:</strong></p>
-<p>1.Fase cualitativa: Se analizó el proceso manual de revisión de un CFDI (evaluar deducibilidad y verificar montos) y se creó un diagrama de flujo.</p>
-<p>2.Implementación del algoritmo secuencial:</p>
-<ul>
-<li>El algoritmo:Lee automáticamente el XML/PDF del CFDI</li>
-<li>Extrae datos relevantes (nombre emisor, RFC, monto, impuestos)</li>
-<li>Determina automáticamente si es deducible según la legislación fiscal mexicana (Art. 29-A CFF)</li>
-<li>Calcula IVA y total, y exporta todo a un archivo Excel externo.</li>
-</ul>
-<p>3. Fase experimental comparativa:</p>
-<ul>
-<li><p>Participantes: 170 estudiantes de Ingeniería Financiera seleccionados aleatoriamente (muestra representativa con 95% de confianza).</p></li>
-<li><p>Equipo: 20 estaciones con Intel i7-1165G7, 16GB RAM.</p></li>
-<li><p>Procedimiento manual: Registrar datos del CFDI en Excel 2016.</p></li>
-<li><p>Procedimiento automatizado: Usar el algoritmo desarrollado en las mismas condiciones de hardware.</p></li>
-<li><p>Se midió el tiempo de cada ejecución: 170 mediciones.</p></li>
-</ul>
-<p><strong>Resultados y Análisis Estadístico:</strong></p>
-<ul>
-<li><p>Análisis en RStudio con prueba t pareada y d de Cohen:</p></li>
-<li><p>Reducción de tiempo promedio: 220.14 segundos más rápido el algoritmo.</p></li>
-<li><p>Intervalo de confianza 95%: 206.90 a 233.30 segundos.</p></li>
-<li><p>p-valor &lt; 2.2 x 10⁻¹⁶: diferencia altamente significativa.</p></li>
-<li><p>Tamaño del efecto d de Cohen = 3.77: efecto muy grande (no solo es estadísticamente significativo, sino prácticamente relevante). IC 95%: 3.13 a 4.42.</p></li>
-<li><p>Boxplot: Mediana algoritmo = 45.7 seg (Q1-Q3: 44.4-47.2, min-max: 43-49 seg) vs.&nbsp;Manual = 266 seg (Q1-Q3: 202-322, min-max: 71-489 seg).</p></li>
-<li><p>Efectividad del algoritmo: 88% de acierto en determinar la deducibilidad fiscal.</p></li>
-<li><p>Índice de ganancia de información: Si está por encima de 70% el sistema está aprendiendo bien; si está debajo, necesita más volumen y calidad de datos.</p></li>
-</ul>
-<p><strong>Discusión</strong></p>
-<p>El algoritmo debe adaptarse a las particularidades internas de cada organización: 1) para personas morales, basarse en el objeto social, 2) para personas físicas, en el historial de operaciones. Esto mejora el entrenamiento del sistema. Integrar este tipo de algoritmos libera recursos humanos para tareas estratégicas, mejora la productividad y es clave para la educación contable y la competitividad de las PYMES. La automatización reduce costos de personal y permite reasignar recursos.</p>
-<p><strong>Conclusiones</strong></p>
-<p>El algoritmo demostró una ventaja promedio de 220.14 segundos sobre la captura manual con efecto muy grande. La automatización no solo acelera el procesamiento, sino que mejora significativamente la eficiencia operativa, optimiza procesos, mejora la productividad y apoya la toma de decisiones contables y organizacionales. Es fundamental adaptarlo a cada empresa y evaluar continuamente su ganancia de información. La integración de IA y automatización en contabilidad y auditoría fortalece la toma de decisiones y fomenta entornos más productivos. Contribuye a la transformación digital en el ámbito contable y financiero.</p>
-<p><strong>Palabras clave:</strong> <em>CFDI</em>, <em>productividad de procesos</em>, <em>contabilidad robótica</em>, <em>algoritmo secuencial</em>.</p>
-</section>
-<section id="design-and-implementation-of-an-automated-cfdi-analysis-algorithm-for-accounting-and-tax-optimization-in-smes" class="level2">
-<h2 class="anchored" data-anchor-id="design-and-implementation-of-an-automated-cfdi-analysis-algorithm-for-accounting-and-tax-optimization-in-smes">Design and Implementation of an Automated CFDI Analysis Algorithm for Accounting and Tax Optimization in SMEs</h2>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract"><strong>Abstract</strong></h2>
 <p><strong>Objective:</strong> Develop and evaluate an algorithm to reduce time required for analysis of Digital Tax Receipts (CFDI) for SMEs.</p>
-<p><strong>Abstract</strong></p>
 <p>Mandatory CFDI issuance in Mexico since 2009 created huge volume. 72% of cases before TFJA in last decade were due to incorrect CFDI recording. Manual analysis is slow, error-prone, and affects SME competitiveness.</p>
-<p><strong>Methodology: Mixed and experimental approach:</strong></p>
+<p><strong>Methodology:</strong></p>
 <ul>
 <li><p>Qualitative phase: Manual process analysis and flowchart design.</p></li>
 <li><p>Algorithm implementation: Auto-reads CFDI, extracts issuer, RFC, amount, taxes, auto-determines deductibility per Mexican tax law, calculates VAT/total, exports to Excel.</p></li>
 </ul>
 <p>Experimental phase: 170 Financial Engineering students, 20 identical PCs (i7-1165G7, 16GB RAM), timed manual vs.&nbsp;automated execution. 170 measurements. Analysis in RStudio.</p>
-<p><strong>Results:</strong></p>
-<ul>
-<li><p>Average time saving: 220.14 seconds faster with algorithm (95% CI: 206.90-233.30s)</p></li>
-<li><p>p &lt; 2.2e-16, highly significant paired t-testCohen’s d = 3.77, very large effect size (95% CI: 3.13-4.42)</p></li>
-<li><p>Median time: Algorithm 45.7s (44.4-47.2 IQR) vs Manual 266s (202-322 IQR)</p></li>
-<li><p>88% effectiveness in determining CFDI deductibility</p></li>
-</ul>
-<p>Information gain index &gt;70% indicates adequate learning.</p>
 <p><strong>Conclusion</strong></p>
 <p>The algorithm significantly speeds up processing and enhances operational efficiency. It frees human resources for strategic tasks, is key for accounting education and SMEs, and should be adapted to each organization’s corporate purpose (legal entities) or operation history (individuals). Integration of AI and automation strengthens decision-making and drives digital transformation in accounting/finance.</p>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References</h2>
+<p><strong>References</strong></p>
+<p><a href="https://ijcopi.org/ojs/article/view/1214/500" class="uri">https://ijcopi.org/ojs/article/view/1214/500</a></p>
+<p>Author(s): JOSÉ GONZALO RAMÍREZ ROSAS , MIGUEL ANGEL TORRES GONZÁLEZ , <strong>MARTIN NERI SUAREZ</strong> , ARACELI ORTIZ CARRANCO</p>
+<p><strong>Objetivo:</strong> Desarrollar y evaluar un algoritmo automatizado para reducir el tiempo de análisis de Comprobantes Fiscales Digitales por Internet (CFDI) aplicado a PYMES.</p>
+<p><strong>Contexto</strong></p>
+<ul>
+<li><p>En México el Art. 29 del CFF obliga a emitir CFDI desde 2009, lo que disparó el volumen de facturas electrónicas.</p></li>
+<li><p>El 72% de los casos ante el Tribunal Federal de Justicia Administrativa en la última década fueron por registro incorrecto de CFDI.</p></li>
+</ul>
+<p>El análisis manual de montos, impuestos y deducibilidad es una tarea rutinaria, lenta y propensa a errores. Esto retrasa la toma de decisiones y afecta la competitividad de las PYMES, que dependen mucho de intervención humana.</p>
+<p><strong>Conclusion</strong></p>
+<p>El algoritmo demostró una ventaja promedio de 220.14 segundos sobre la captura manual con efecto muy grande. La automatización no solo acelera el procesamiento, sino que mejora significativamente la eficiencia operativa, optimiza procesos, mejora la productividad y apoya la toma de decisiones contables y organizacionales. Es fundamental adaptarlo a cada empresa y evaluar continuamente su ganancia de información. La integración de IA y automatización en contabilidad y auditoría fortalece la toma de decisiones y fomenta entornos más productivos. Contribuye a la transformación digital en el ámbito contable y financiero.</p>
+<p><strong>Palabras clave:</strong> <em>CFDI</em>, <em>productividad de procesos</em>, <em>contabilidad robótica</em>, <em>algoritmo secuencial</em>.</p>
+<p><strong>References</strong></p>
 <section id="httpsijcopi.orgojsarticleview1214500" class="level4">
-<h4 class="anchored" data-anchor-id="httpsijcopi.orgojsarticleview1214500"><a href="https://ijcopi.org/ojs/article/view/1214/500" class="uri"><em>https://ijcopi.org/ojs/article/view/1214/500</em></a></h4>
+<h4 class="anchored" data-anchor-id="httpsijcopi.orgojsarticleview1214500"><a href="https://ijcopi.org/ojs/article/view/1214/500" class="uri">https://ijcopi.org/ojs/article/view/1214/500</a></h4>
+<p><strong>Autor(es):</strong> JOSÉ GONZALO RAMÍREZ ROSAS , MIGUEL ANGEL TORRES GONZÁLEZ , <strong>MARTIN NERI SUAREZ</strong> , ARACELI ORTIZ CARRANCO</p>
 </section>
 </section>
 <section id="section-1" class="level2">
 <h2 class="anchored" data-anchor-id="section-1"></h2>
-<section id="section-2" class="level4">
-<h4 class="anchored" data-anchor-id="section-2"></h4>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->

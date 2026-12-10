@@ -10,61 +10,7 @@
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.8.25</generator>
-<lastBuildDate>Tue, 01 Sep 2026 06:00:00 GMT</lastBuildDate>
-<item>
-  <title>Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla.</title>
-  <link>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2026 Aplicacion_Movil/images/Captura de pantalla 2026-10-17 220814.png" class="img-fluid"></h2>
-<p><a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p>
-</section>
-<section id="abstract" class="level2">
-<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
-<p><strong>Objetive:</strong> To describe the development of a mobile app built with <strong>AppSheet (Google’s no-code platform)</strong> to manage information and digitize SMEs.</p>
-<p>Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moderate, 10.4% extreme poverty in 2020) despite being surrounded by industrial corridors. There is no updated, georeferenced registry of SMEs, limiting territorial planning. Native development in Kotlin/Xcode is too complex for non-specialized municipal staff.</p>
-<p>Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities</p>
-<p><strong>Resumen</strong></p>
-<p>Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta-Popo, con altos índices de pobreza a pesar de estar rodeado de corredores industriales. En 2020, 51.4% pobreza moderada, 10.4% pobreza extrema. No existe un registro actualizado y georreferenciado de las unidades económicas (PyMEs), lo que limita la planificación territorial, la formalización y las políticas públicas. Además, desarrollar una app nativa en Kotlin (Android) y Xcode (iOS) requiere conocimientos avanzados que el personal municipal no tiene.</p>
-<p><strong>Metodología - 5 Fases:</strong></p>
-<ul>
-<li><p>Diagnóstico: Análisis de la situación económica local y necesidades del municipio.</p></li>
-<li><p>Integración de datos económicos y georreferenciados: Se integraron datos del INEGI (DENUE 2024) con coordenadas, sector, tipo de negocio, dirección.</p></li>
-<li><p>Diseño de funcionalidades clave: Personalización de interfaz: colores, tipografía, íconos, tipos de datos. Se diseñó menú interactivo con barras horizontales y verticales por categorías y sectores económicos.</p></li>
-<li><p>Despliegue de la app: Creación en AppSheet y pruebas de compatibilidad.</p></li>
-<li><p>Evaluación operativa: Pruebas en dos dispositivos: Android y iOS para verificar uso, rendimiento y experiencia de usuario.</p>
-<p><strong>Resultados - Funcionalidades principales:</strong></p></li>
-<li><p>App compatible con Android e iOS, accesible para Presidente Municipal, Regidores y Síndicos.</p></li>
-<li><p>Vista principal con categorías: Biblioteca, Comercio al por menor, Medios masivos, Servicios Financieros, Transportes, etc.</p></li>
-<li><p>Navegación geográfica con Google Maps: Función estrella de arrastrar un ícono de “hombrecito naranja” hacia un globo de negocio para verlo en Street View y calcular ruta.</p></li>
-<li><p>Filtros informativos y búsqueda por sector económico.</p></li>
-<li><p>Registro de nuevas unidades económicas: Formulario con ID, Nombre de empresa, Tipo, Dirección, Localización, Estatus.</p></li>
-<li><p>Sistema de semaforización basado en índices delictivos: Permite visualizar zonas inseguras para proteger PyMEs y tomar decisiones de seguridad.</p></li>
-<li><p>Base de datos actualizable en tiempo real desde Google Sheets.</p>
-<ol type="1">
-<li><p><strong>Palabras clave:</strong> <em>desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs</em></p>
-<p>Referencia</p>
-<p><a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p>
-<p>AUTOR(ES): <strong>MARTIN NERI SUAREZ</strong> , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ</p></li>
-</ol>
-<pre><code></code></pre></li>
-</ul>
-
-
-</section>
-
- ]]></description>
-  <category>Ciencia de datos</category>
-  <category>Algoritmos</category>
-  <category>Optimización</category>
-  <guid>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</guid>
-  <pubDate>Tue, 01 Sep 2026 06:00:00 GMT</pubDate>
-</item>
+<lastBuildDate>Thu, 10 Dec 2026 04:11:28 GMT</lastBuildDate>
 <item>
   <title>Financial inclusion in Puebla, Mexico: a socioeconomic and spatial econometric analysis.</title>
   <dc:creator>Martin Neri-Suarez</dc:creator>
@@ -139,7 +85,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 FinancialIndex.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>IMPACTO DEL NEARSHORING EN EL EMPLEO Y EL SECTOR ALIMENTARIO EN PUEBLA Y TLAXCALA.</title>
@@ -215,7 +161,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 ImpactoNearshoring.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Tendencias de sequía extrema en Puebla: índices climáticos y socioeconómicos con implicaciones para la gestión del agua.</title>
@@ -290,7 +236,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 TendenciasDeSequias.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Transformación del suelo agrario en la periferia urbana Desposesión, legalización y disputa en Cuautlancingo, Puebla</title>
@@ -379,7 +325,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2025 TrabsformacioDelSuelo.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>PRODUCCIÓN Y CONSUMO RESPONSABLE EN EL CONTEXTO RURAL-URBANO DEL MUNICIPIO DE CALPAN, PUEBLA, MÉXICO.</title>
@@ -451,11 +397,10 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/index2024.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Aplicacion de Algoritmos de Optimizacion Espacial para la Seleccion de Areas de Conservación</title>
-  <dc:creator>Martín Neri-Suarez</dc:creator>
   <link>https://your-website-url.example.com/posts/2022 Aplicacion_de_Algoritmos/</link>
   <description><![CDATA[ 
 
@@ -468,28 +413,30 @@
 </section>
 <section id="resumen" class="level2">
 <h2 class="anchored" data-anchor-id="resumen">Resumen</h2>
-<p><strong>Objetivo:</strong> Detallar cada fase de la metodología para mitigar riesgos de seguridad.</p>
-<p>El artículo presenta un sistema para evaluar el tráfico y la seguridad de la red en una organización, basado en la metodología de seguridad informática de Benson (2001).</p>
-<p><strong>Metodología y Resultados:</strong> Se analizan los logs generados por Suricata-IDS (Sistema de Detección de Intrusos). El sistema genera:</p>
+<p><strong>Objetive:</strong> To detail each phase of the methodology for mitigating security risks.</p>
+<p>The article presents a communication management system to assess security risks, based on Benson’s (2001) computer security methodology.Objective: To detail each phase of the methodology to mitigate security risks.</p>
+<p><strong>Results:</strong></p>
 <ol type="1">
-<li>Cuadros resumen con el tráfico de la red durante un periodo determinado.</li>
+<li>The analysis is performed on logs generated by Suricata-IDS (Intrusion Detection System). The system generates:</li>
+<li>Summary tables with the traffic generated in the organization over a given period.</li>
+<li>A summary of attacks, differentiating between those that were processed and those that are in quarantine awaiting analysis.</li>
 </ol>
-<!-- -->
-<ol start="2" type="1">
+<p><strong>Conclusion:</strong> The authors conclude that storing generated traffic is highly helpful to assess security risks whenever a new security flaw is discovered. This allows for establishing security controls, reducing the attack surface and exposure, and presenting results in an understandable way to help users make decisions regarding implemented security policies.Keywords: Intrusion detection system, Security control, Logs, Attack Surface.</p>
+<p><strong>References:</strong></p>
+<p><a href="https://rus.ucf.edu.cu/index.php/rus/article/view/2690/2646" class="uri">https://rus.ucf.edu.cu/index.php/rus/article/view/2690/2646</a></p>
+<p>Author(s): <strong>MARTIN NERI SUAREZ</strong> , ADRIANA IVÓN ORTIZ ALAMILLA , ISABEL MUÑIZ MONTERO , CARLOS MUÑIZ MONTERO</p>
+<p><strong>Resumen</strong></p>
+<p>El artículo presenta un sistema para evaluar el tráfico y la seguridad de la red en una organización, basado en la metodología de seguridad informática de Benson (2001).</p>
+<p><strong>Resultados:</strong> Se analizan los logs generados por Suricata-IDS (Sistema de Detección de Intrusos). El sistema genera:</p>
+<ol type="1">
+<li><p>Cuadros resumen con el tráfico de la red durante un periodo determinado.</p></li>
 <li><p>Un resumen de los ataques detectados, diferenciando los que fueron procesados y los que están en cuarentena pendientes de análisis.</p>
 <p><strong>Conclusión:</strong> Los autores concluyen que es de gran utilidad almacenar el tráfico generado para evaluar riesgos cada vez que se descubre una nueva vulnerabilidad. Esto permite establecer controles de seguridad, reducir la superficie de ataque y de exposición, y presentar los resultados de forma comprensible al usuario para facilitar la toma de decisiones sobre políticas de seguridad.</p>
 <p><em>Palabras clave:</em> Sistema de detección de intrusos, Control de seguridad, Logs, Superficie de ataque.</p>
-<h2 id="abstract" class="anchored">Abstract</h2>
-<p>The article presents a communication management system to assess security risks, based on Benson’s (2001) computer security methodology.Objective: To detail each phase of the methodology to mitigate security risks.</p>
-<p><strong>Methodology and Results:</strong> The analysis is performed on logs generated by Suricata-IDS (Intrusion Detection System). The system generates:</p>
-<ol type="1">
-<li><p>Summary tables with the traffic generated in the organization over a given period.</p></li>
-<li><p>A summary of attacks, differentiating between those that were processed and those that are in quarantine awaiting analysis.</p>
-<p><strong>Conclusion:</strong> The authors conclude that storing generated traffic is highly helpful to assess security risks whenever a new security flaw is discovered. This allows for establishing security controls, reducing the attack surface and exposure, and presenting results in an understandable way to help users make decisions regarding implemented security policies.Keywords: Intrusion detection system, Security control, Logs, Attack Surface.</p>
-<h2 id="references" class="anchored">References:</h2></li>
-</ol></li>
+<p><strong>Referencias:</strong></p>
+<p><a href="https://rus.ucf.edu.cu/index.php/rus/article/view/2690/2646" class="uri">https://rus.ucf.edu.cu/index.php/rus/article/view/2690/2646</a></p></li>
 </ol>
-<p><a href="https://rus.ucf.edu.cu/index.php/rus/article/view/2690/2646" class="uri">https://rus.ucf.edu.cu/index.php/rus/article/view/2690/2646</a></p>
+<p>Autor(es): <strong>MARTIN NERI SUAREZ</strong> , ADRIANA IVÓN ORTIZ ALAMILLA , ISABEL MUÑIZ MONTERO , CARLOS MUÑIZ MONTERO</p>
 
 
 </section>
@@ -499,11 +446,10 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2022 Aplicacion_de_Algoritmos/</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Automation of Fiscal Auditing in SMEs through a Sequential Algorithm for Extracting Tax Receipts: A Focus on the Digital Economy</title>
-  <dc:creator>Martin Neri-Suarez</dc:creator>
   <link>https://your-website-url.example.com/posts/2024 fiscal_auditing/</link>
   <description><![CDATA[ 
 
@@ -514,61 +460,22 @@
 <section id="section" class="level2">
 <h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2024 fiscal_auditing/images/a-diagram-of-a-diagram-of-a-tax-ai-generated-cont (1)-01.jpeg" class="img-fluid"></h2>
 </section>
-<section id="resumen" class="level2">
-<h2 class="anchored" data-anchor-id="resumen">Resumen</h2>
-<p><strong>Objetivo del estudio:</strong> Automatizar la auditoría de CFDI para que las PYMES cumplan sus obligaciones fiscales con menos tiempo, costo y errores.</p>
-<p><strong>Problemática:</strong></p>
-<p>En México, el SAT ha automatizado al 100% su fiscalización. Confronta en tiempo real los CFDI (Ingresos, Egresos, Nómina, Complementos de Pago REP) contra declaraciones. Las PYMES siguen haciendo la revisión manual, lo que provoca cartas invitación, vigilancia profunda y bloqueo de Certificados de Sello Digital (CSD) por discrepancias mínimas.</p>
-<p><strong>Metodología - Algoritmo Secuencial propuesto:</strong> El artículo describe un flujo de 4 fases:</p>
-<ol type="1">
-<li>Extracción masiva: Descarga automática desde el portal del SAT / Web Service de todos los XML (emitidos y recibidos).</li>
-<li>Clasificación y parsing: El algoritmo secuencial lee cada XML, extrae RFC, UUID, tipo de comprobante (PUE, PPD), IVA trasladado/acreditable, retenciones.</li>
-<li>Confronta automatizada: Replica la lógica del SAT:</li>
-</ol>
-<ul>
-<li><p>Ingresos nominales vs.&nbsp;facturación PUE/PPD</p></li>
-<li><p>IVA trasladado vs.&nbsp;REP cobrados</p></li>
-<li><p>Nómina deducible vs.&nbsp;límite del Art. 28 Frac. XXX LISR</p></li>
-<li><p>Proveedores vs.&nbsp;lista negra 69-B (EFOS)</p></li>
-<li><p>Reporte preventivo: Genera dashboard con inconsistencias, CFDI cancelados en otro periodo, y pre-liquidación de impuestos.</p></li>
-</ul>
-<p><strong>Resultados:</strong></p>
-<ul>
-<li><p>Reducción de hasta 85% del tiempo operativo de auditoría.</p></li>
-<li><p>Eliminación de errores de captura manual.</p></li>
-<li><p>Detección temprana de discrepancias antes de la declaración mensual/anual.</p></li>
-</ul>
-<p>Transforma el rol del contador de digitador a auditor-analista.</p>
-<p><strong>Conclusión:</strong> La automatización no es opcional para las PYMES en la economía digital. Implementar un algoritmo secuencial de extracción y confronta de CFDI es una estrategia de defensa fiscal preventiva que evita multas, mantiene la opinión de cumplimiento positiva y permite la toma de decisiones financieras con datos reales y trazables.</p>
-<p><em>Palabras clave:</em> <em>Auditoría fiscal automatizada</em>, <em>PYMES</em>, <em>CFDI</em>, <em>Algoritmo secuencial</em>, <em>Economía digital</em>, <em>SAT</em>, <em>Cumplimiento fiscal</em>.</p>
-</section>
 <section id="abstract" class="level2">
 <h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
-<p><strong>Objective:</strong> To propose and validate an automated system that allows SMEs to meet their tax obligations in the digital economy, reducing time, cost and human errors of manual auditing of Digital Tax Receipts (CFDI).</p>
-<p><strong>Problem:</strong> In Mexico, the SAT (Tax Authority) has 100% automated its auditing process. It cross-checks CFDIs (Income, Expenses, Payroll, Payment Receipts REP) against tax returns in real time. SMEs still perform manual reviews, leading to invitation letters, deep surveillance audits and blocking of Digital Seal Certificates (CSD).</p>
-<p><strong>Methodology - Proposed Sequential Algorithm:</strong></p>
-<p>A 4-phase flow:</p>
-<ul>
-<li><p>Mass extraction: Automatic bulk download of all XMLs (issued and received) from the SAT portal.</p></li>
-<li><p>Classification and parsing: The sequential algorithm reads each XML and extracts RFC, UUID, voucher type (PUE, PPD), transferred VAT, withholdings.</p></li>
-<li><p>Automated cross-check: Replicates SAT’s logic: nominal income vs.&nbsp;PUE/PPD invoicing, transferred VAT vs.&nbsp;collected REPs, deductible payroll vs.&nbsp;Art. 28 limit, suppliers vs.&nbsp;69-B blacklist (EFOS).</p></li>
-</ul>
-<p>Preventive reporting: Generates a dashboard with inconsistencies, CFDIs canceled in other periods, and tax pre-settlement.</p>
-<p><strong>Results:</strong></p>
-<ul>
-<li><p>Up to 85% reduction in audit operational time.</p></li>
-<li><p>Elimination of manual entry errors.</p></li>
-<li><p>Early detection of discrepancies before monthly/annual filing.</p></li>
-<li><p>Transforms the accountant’s role from data entry clerk to auditor-analyst.</p></li>
-</ul>
-<p><strong>Conclusion:</strong></p>
+<p><strong>Objetive:</strong> To propose and validate an automated system that allows SMEs to meet their tax obligations in the digital economy, reducing time, cost and human errors of manual auditing of Digital Tax Receipts (CFDI).</p>
+<p>In Mexico, the SAT (Tax Authority) has 100% automated its auditing process. It cross-checks CFDIs (Income, Expenses, Payroll, Payment Receipts REP) against tax returns in real time. SMEs still perform manual reviews, leading to invitation letters, deep surveillance audits and blocking of Digital Seal Certificates (CSD).</p>
 <p>Automation is not optional for SMEs in the digital economy. Implementing a sequential algorithm for CFDI extraction and cross-checking is a preventive tax defense strategy that avoids fines, maintains a positive compliance opinion, and enables financial decision-making with real, traceable data.</p>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References:</h2>
-</section>
-<section id="ttpsijcopi.orgojsarticleview565327" class="level2">
-<h2 class="anchored" data-anchor-id="ttpsijcopi.orgojsarticleview565327"><a href="ttps://ijcopi.org/ojs/article/view/565/327">ttps://ijcopi.org/ojs/article/view/565/327</a></h2>
+<p><strong>References:</strong></p>
+<p><a href="https://ijcopi.org/ojs/article/view/565/327" class="uri">https://ijcopi.org/ojs/article/view/565/327</a></p>
+<p>Author(s):&nbsp;JOSÉ GONZALO RAMÍREZ ROSAS , <strong>MARTIN NERI SUAREZ</strong> , MIGUEL ANGEL TORRES GONZÁLEZ</p>
+<p><strong>Objetivo</strong>: Automatizar la auditoría de CFDI para que las PYMES cumplan sus obligaciones fiscales con menos tiempo, costo y errores.</p>
+<p><strong>Resumen</strong></p>
+<p>En México, el SAT ha automatizado al 100% su fiscalización. Confronta en tiempo real los CFDI (Ingresos, Egresos, Nómina, Complementos de Pago REP) contra declaraciones. Las PYMES siguen haciendo la revisión manual, lo que provoca cartas invitación, vigilancia profunda y bloqueo de Certificados de Sello Digital (CSD) por discrepancias mínimas.</p>
+<p>La automatización no es opcional para las PYMES en la economía digital. Implementar un algoritmo secuencial de extracción y confronta de CFDI es una estrategia de defensa fiscal preventiva que evita multas, mantiene la opinión de cumplimiento positiva y permite la toma de decisiones financieras con datos reales y trazables.</p>
+<p><em>Palabras clave:</em> <em>Auditoría fiscal automatizada</em>, <em>PYMES</em>, <em>CFDI</em>, <em>Algoritmo secuencial</em>, <em>Economía digital</em>, <em>SAT</em>, <em>Cumplimiento fiscal</em>.</p>
+<p><strong>Referencias:</strong></p>
+<p><a href="https://ijcopi.org/ojs/article/view/565/327" class="uri">https://ijcopi.org/ojs/article/view/565/327</a></p>
+<p>Autor(es):&nbsp;JOSÉ GONZALO RAMÍREZ ROSAS , <strong>MARTIN NERI SUAREZ</strong> , MIGUEL ANGEL TORRES GONZÁLEZ</p>
 
 
 </section>
@@ -578,11 +485,10 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2024 fiscal_auditing/</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Clasificación de datos de cotización de la bolsa mexicana de valores usando aprendizaje automático</title>
-  <dc:creator>Martin Neri-Suárez</dc:creator>
   <link>https://your-website-url.example.com/posts/2025_Clasificacion_DE_datos/</link>
   <description><![CDATA[ 
 
@@ -593,9 +499,9 @@
 <section id="section" class="level2">
 <h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2025_Clasificacion_DE_datos/images/images.jpg" class="img-fluid" width="704"></h2>
 </section>
-<section id="resumen" class="level2">
-<h2 class="anchored" data-anchor-id="resumen">Resumen</h2>
-<p><strong>Objetivo:</strong> Crear un sistema que clasifique si conviene o no invertir en acciones de la BMV usando aprendizaje automático.</p>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p><strong>Objetive:</strong> Crear un sistema que clasifique si conviene o no invertir en acciones de la BMV usando aprendizaje automático.</p>
 <p><strong>Datos utilizados:</strong> Se recopilaron datos históricos de cotización de <strong>5 empresas de la BMV: BIMBO, CHEDRAUI, FEMSA, SORIANA y WALMEX.</strong> En promedio <strong>3,700 registros por empresa</strong>.</p>
 <p>Atributos por registro: precio de apertura, precio bajo, precio alto, precio de cierre, volumen de operaciones, rentabilidad, volatilidad y un <em>atributo de decisión binario: SÍ / NO invertir.</em></p>
 <p><strong>Metodología en 3 etapas</strong>:</p>
@@ -670,9 +576,14 @@
 </ul>
 <p><strong>Conclusión:</strong></p>
 <p>El modelo de <em>Árboles de Decisión</em> fue el más efectivo con casi 100% de aciertos en todas las empresas. Demuestra que con indicadores básicos (OHLC, volumen, rentabilidad, volatilidad) se puede construir un clasificador binario confiable para apoyar decisiones de inversión en la Bolsa Mexicana de Valores, ideal como sistema de apoyo para inversionistas minoristas.</p>
+<p>Referencias</p>
+<ul>
+<li><a href="https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf" class="uri">https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf</a></li>
+</ul>
+<p>Autor(es): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ CARRANCO , <strong>MARTIN NERI SUAREZ</strong></p>
 </section>
-<section id="abstract" class="level2">
-<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<section id="abstract-1" class="level2">
+<h2 class="anchored" data-anchor-id="abstract-1">Abstract</h2>
 <p><strong>Objective:</strong>To build a system that classifies whether to invest or not in BMV stocks using machine learning.</p>
 <p><strong>Dataset:</strong> Historical data from <strong>5 BMV companies: BIMBO, CHEDRAUI, FEMSA, SORIANA, WALMEX</strong> - average 3,700 records per company. Features: open, low, high, close, volume, profitability, volatility, and a <em>binary decision attribute: YES/NO invest.</em></p>
 <p><strong>Methodology:</strong></p>
@@ -691,6 +602,7 @@
 <p>Decision Trees provide an almost perfect classification for this type of financial data, proving that basic technical indicators can support retail investment decisions on the Mexican Stock Exchange.</p>
 <h3 id="references" class="anchored">References:</h3>
 <p><a href="https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf" class="uri">https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf</a></p></li>
+<li><p>Author(s): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ CARRANCO , <strong>MARTIN NERI SUAREZ</strong></p></li>
 </ul></li>
 </ol>
 
@@ -702,11 +614,52 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2025_Clasificacion_DE_datos/</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+</item>
+<item>
+  <title>Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla.</title>
+  <link>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2026 Aplicacion_Movil/images/Captura de pantalla 2026-10-17 220814.png" class="img-fluid"></h2>
+<p><strong>Abstract</strong></p>
+<p><strong>Objetive:</strong> To describe the development of a mobile app built with <strong>AppSheet (Google’s no-code platform)</strong> to manage information and digitize SMEs.</p>
+<p>Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moderate, 10.4% extreme poverty in 2020) despite being surrounded by industrial corridors. There is no updated, georeferenced registry of SMEs, limiting territorial planning. Native development in Kotlin/Xcode is too complex for non-specialized municipal staff.</p>
+<p>Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities</p>
+<p><em>Keywords: local economic development, economic digitization, economic geography, technological innovation, SMEs</em></p>
+<p>Referencia: <a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p>
+<p>Author(s): <strong>MARTIN NERI SUAREZ</strong> , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ</p>
+<section id="resumen" class="level3">
+<h3 class="anchored" data-anchor-id="resumen"><strong>Resumen</strong></h3>
+<p>Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta-Popo, con altos índices de pobreza a pesar de estar rodeado de corredores industriales. En 2020, 51.4% pobreza moderada, 10.4% pobreza extrema. No existe un registro actualizado y georreferenciado de las unidades económicas (PyMEs), lo que limita la planificación territorial, la formalización y las políticas públicas. Además, desarrollar una app nativa en Kotlin (Android) y Xcode (iOS) requiere conocimientos avanzados que el personal municipal no tiene.</p>
+<ul>
+<li><p><strong>Palabras clave:</strong> <em>desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs</em></p>
+<p>Referencia</p>
+<ol type="1">
+<li><p><a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p>
+<p>AUTOR(ES): <strong>MARTIN NERI SUAREZ</strong> , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ</p></li>
+</ol>
+<pre><code></code></pre></li>
+</ul>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>Ciencia de datos</category>
+  <category>Algoritmos</category>
+  <category>Optimización</category>
+  <guid>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</guid>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Design and Implementation of an Automated CFDI Analysis Algorithm for Accounting and Tax Optimization in SMEs</title>
-  <dc:creator>Martín Neri-Suárez</dc:creator>
   <link>https://your-website-url.example.com/posts/2026 design_implementation/</link>
   <description><![CDATA[ 
 
@@ -717,84 +670,41 @@
 <section id="section" class="level2">
 <h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2026 design_implementation/images/a-diagram-of-a-diagram-of-a-tax-ai-generated-cont.jpeg" class="img-fluid" width="748"></h2>
 </section>
-<section id="resumen" class="level2">
-<h2 class="anchored" data-anchor-id="resumen">Resumen</h2>
-<p><strong>Objetivo:</strong> Desarrollar y evaluar un algoritmo automatizado para reducir el tiempo de análisis de Comprobantes Fiscales Digitales por Internet (CFDI) aplicado a PYMES.</p>
-<p><strong>Contexto y problema:</strong></p>
-<ul>
-<li><p>En México el Art. 29 del CFF obliga a emitir CFDI desde 2009, lo que disparó el volumen de facturas electrónicas.</p></li>
-<li><p>El 72% de los casos ante el Tribunal Federal de Justicia Administrativa en la última década fueron por registro incorrecto de CFDI.</p></li>
-</ul>
-<p>El análisis manual de montos, impuestos y deducibilidad es una tarea rutinaria, lenta y propensa a errores. Esto retrasa la toma de decisiones y afecta la competitividad de las PYMES, que dependen mucho de intervención humana.</p>
-<p><strong>Metodología - Enfoque mixto y experimental:</strong></p>
-<p>1.Fase cualitativa: Se analizó el proceso manual de revisión de un CFDI (evaluar deducibilidad y verificar montos) y se creó un diagrama de flujo.</p>
-<p>2.Implementación del algoritmo secuencial:</p>
-<ul>
-<li>El algoritmo:Lee automáticamente el XML/PDF del CFDI</li>
-<li>Extrae datos relevantes (nombre emisor, RFC, monto, impuestos)</li>
-<li>Determina automáticamente si es deducible según la legislación fiscal mexicana (Art. 29-A CFF)</li>
-<li>Calcula IVA y total, y exporta todo a un archivo Excel externo.</li>
-</ul>
-<p>3. Fase experimental comparativa:</p>
-<ul>
-<li><p>Participantes: 170 estudiantes de Ingeniería Financiera seleccionados aleatoriamente (muestra representativa con 95% de confianza).</p></li>
-<li><p>Equipo: 20 estaciones con Intel i7-1165G7, 16GB RAM.</p></li>
-<li><p>Procedimiento manual: Registrar datos del CFDI en Excel 2016.</p></li>
-<li><p>Procedimiento automatizado: Usar el algoritmo desarrollado en las mismas condiciones de hardware.</p></li>
-<li><p>Se midió el tiempo de cada ejecución: 170 mediciones.</p></li>
-</ul>
-<p><strong>Resultados y Análisis Estadístico:</strong></p>
-<ul>
-<li><p>Análisis en RStudio con prueba t pareada y d de Cohen:</p></li>
-<li><p>Reducción de tiempo promedio: 220.14 segundos más rápido el algoritmo.</p></li>
-<li><p>Intervalo de confianza 95%: 206.90 a 233.30 segundos.</p></li>
-<li><p>p-valor &lt; 2.2 x 10⁻¹⁶: diferencia altamente significativa.</p></li>
-<li><p>Tamaño del efecto d de Cohen = 3.77: efecto muy grande (no solo es estadísticamente significativo, sino prácticamente relevante). IC 95%: 3.13 a 4.42.</p></li>
-<li><p>Boxplot: Mediana algoritmo = 45.7 seg (Q1-Q3: 44.4-47.2, min-max: 43-49 seg) vs.&nbsp;Manual = 266 seg (Q1-Q3: 202-322, min-max: 71-489 seg).</p></li>
-<li><p>Efectividad del algoritmo: 88% de acierto en determinar la deducibilidad fiscal.</p></li>
-<li><p>Índice de ganancia de información: Si está por encima de 70% el sistema está aprendiendo bien; si está debajo, necesita más volumen y calidad de datos.</p></li>
-</ul>
-<p><strong>Discusión</strong></p>
-<p>El algoritmo debe adaptarse a las particularidades internas de cada organización: 1) para personas morales, basarse en el objeto social, 2) para personas físicas, en el historial de operaciones. Esto mejora el entrenamiento del sistema. Integrar este tipo de algoritmos libera recursos humanos para tareas estratégicas, mejora la productividad y es clave para la educación contable y la competitividad de las PYMES. La automatización reduce costos de personal y permite reasignar recursos.</p>
-<p><strong>Conclusiones</strong></p>
-<p>El algoritmo demostró una ventaja promedio de 220.14 segundos sobre la captura manual con efecto muy grande. La automatización no solo acelera el procesamiento, sino que mejora significativamente la eficiencia operativa, optimiza procesos, mejora la productividad y apoya la toma de decisiones contables y organizacionales. Es fundamental adaptarlo a cada empresa y evaluar continuamente su ganancia de información. La integración de IA y automatización en contabilidad y auditoría fortalece la toma de decisiones y fomenta entornos más productivos. Contribuye a la transformación digital en el ámbito contable y financiero.</p>
-<p><strong>Palabras clave:</strong> <em>CFDI</em>, <em>productividad de procesos</em>, <em>contabilidad robótica</em>, <em>algoritmo secuencial</em>.</p>
-</section>
-<section id="design-and-implementation-of-an-automated-cfdi-analysis-algorithm-for-accounting-and-tax-optimization-in-smes" class="level2">
-<h2 class="anchored" data-anchor-id="design-and-implementation-of-an-automated-cfdi-analysis-algorithm-for-accounting-and-tax-optimization-in-smes">Design and Implementation of an Automated CFDI Analysis Algorithm for Accounting and Tax Optimization in SMEs</h2>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract"><strong>Abstract</strong></h2>
 <p><strong>Objective:</strong> Develop and evaluate an algorithm to reduce time required for analysis of Digital Tax Receipts (CFDI) for SMEs.</p>
-<p><strong>Abstract</strong></p>
 <p>Mandatory CFDI issuance in Mexico since 2009 created huge volume. 72% of cases before TFJA in last decade were due to incorrect CFDI recording. Manual analysis is slow, error-prone, and affects SME competitiveness.</p>
-<p><strong>Methodology: Mixed and experimental approach:</strong></p>
+<p><strong>Methodology:</strong></p>
 <ul>
 <li><p>Qualitative phase: Manual process analysis and flowchart design.</p></li>
 <li><p>Algorithm implementation: Auto-reads CFDI, extracts issuer, RFC, amount, taxes, auto-determines deductibility per Mexican tax law, calculates VAT/total, exports to Excel.</p></li>
 </ul>
 <p>Experimental phase: 170 Financial Engineering students, 20 identical PCs (i7-1165G7, 16GB RAM), timed manual vs.&nbsp;automated execution. 170 measurements. Analysis in RStudio.</p>
-<p><strong>Results:</strong></p>
-<ul>
-<li><p>Average time saving: 220.14 seconds faster with algorithm (95% CI: 206.90-233.30s)</p></li>
-<li><p>p &lt; 2.2e-16, highly significant paired t-testCohen’s d = 3.77, very large effect size (95% CI: 3.13-4.42)</p></li>
-<li><p>Median time: Algorithm 45.7s (44.4-47.2 IQR) vs Manual 266s (202-322 IQR)</p></li>
-<li><p>88% effectiveness in determining CFDI deductibility</p></li>
-</ul>
-<p>Information gain index &gt;70% indicates adequate learning.</p>
 <p><strong>Conclusion</strong></p>
 <p>The algorithm significantly speeds up processing and enhances operational efficiency. It frees human resources for strategic tasks, is key for accounting education and SMEs, and should be adapted to each organization’s corporate purpose (legal entities) or operation history (individuals). Integration of AI and automation strengthens decision-making and drives digital transformation in accounting/finance.</p>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References</h2>
+<p><strong>References</strong></p>
+<p><a href="https://ijcopi.org/ojs/article/view/1214/500" class="uri">https://ijcopi.org/ojs/article/view/1214/500</a></p>
+<p>Author(s): JOSÉ GONZALO RAMÍREZ ROSAS , MIGUEL ANGEL TORRES GONZÁLEZ , <strong>MARTIN NERI SUAREZ</strong> , ARACELI ORTIZ CARRANCO</p>
+<p><strong>Objetivo:</strong> Desarrollar y evaluar un algoritmo automatizado para reducir el tiempo de análisis de Comprobantes Fiscales Digitales por Internet (CFDI) aplicado a PYMES.</p>
+<p><strong>Contexto</strong></p>
+<ul>
+<li><p>En México el Art. 29 del CFF obliga a emitir CFDI desde 2009, lo que disparó el volumen de facturas electrónicas.</p></li>
+<li><p>El 72% de los casos ante el Tribunal Federal de Justicia Administrativa en la última década fueron por registro incorrecto de CFDI.</p></li>
+</ul>
+<p>El análisis manual de montos, impuestos y deducibilidad es una tarea rutinaria, lenta y propensa a errores. Esto retrasa la toma de decisiones y afecta la competitividad de las PYMES, que dependen mucho de intervención humana.</p>
+<p><strong>Conclusion</strong></p>
+<p>El algoritmo demostró una ventaja promedio de 220.14 segundos sobre la captura manual con efecto muy grande. La automatización no solo acelera el procesamiento, sino que mejora significativamente la eficiencia operativa, optimiza procesos, mejora la productividad y apoya la toma de decisiones contables y organizacionales. Es fundamental adaptarlo a cada empresa y evaluar continuamente su ganancia de información. La integración de IA y automatización en contabilidad y auditoría fortalece la toma de decisiones y fomenta entornos más productivos. Contribuye a la transformación digital en el ámbito contable y financiero.</p>
+<p><strong>Palabras clave:</strong> <em>CFDI</em>, <em>productividad de procesos</em>, <em>contabilidad robótica</em>, <em>algoritmo secuencial</em>.</p>
+<p><strong>References</strong></p>
 <section id="httpsijcopi.orgojsarticleview1214500" class="level4">
-<h4 class="anchored" data-anchor-id="httpsijcopi.orgojsarticleview1214500"><a href="https://ijcopi.org/ojs/article/view/1214/500" class="uri"><em>https://ijcopi.org/ojs/article/view/1214/500</em></a></h4>
+<h4 class="anchored" data-anchor-id="httpsijcopi.orgojsarticleview1214500"><a href="https://ijcopi.org/ojs/article/view/1214/500" class="uri">https://ijcopi.org/ojs/article/view/1214/500</a></h4>
+<p><strong>Autor(es):</strong> JOSÉ GONZALO RAMÍREZ ROSAS , MIGUEL ANGEL TORRES GONZÁLEZ , <strong>MARTIN NERI SUAREZ</strong> , ARACELI ORTIZ CARRANCO</p>
 </section>
 </section>
 <section id="section-1" class="level2">
 <h2 class="anchored" data-anchor-id="section-1"></h2>
-<section id="section-2" class="level4">
-<h4 class="anchored" data-anchor-id="section-2"></h4>
 
 
-</section>
 </section>
 
  ]]></description>
@@ -802,7 +712,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2026 design_implementation/</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Diseño y analisis de corredorres biologicos locales para el ejido Francisco Villa, Tenosique, Tabasco</title>
@@ -895,7 +805,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2011 DiseñoyAnalisis.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>REPRESENTATIVIDAD ECOLÓGICA DE LAS ÁREAS NATURALES PROTEGIDAS DEL ESTADO DE PUEBLA, MÉXICO</title>
@@ -982,7 +892,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2015RepresentatividadEcologica.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>El cerro zapotecas y su importancia ecológica</title>
@@ -1049,7 +959,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2016 CerroZapotecas.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Análisis de la agricultura protegida y sus impactos socioambientales en tres municipios de la Sierra Nevada de Puebla, México</title>
@@ -1168,7 +1078,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2023.Analisis.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Distribución equitativa y justa de alimentos</title>
@@ -1263,7 +1173,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2024Distribucion.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>DINÁMICA Y VULNERABILIDAD ECOLÓGICA DE LA RESERVA ESTATAL SIERRA DEL TENTZO, MÉXICO</title>
@@ -1391,7 +1301,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2024Dynamics.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 <item>
   <title>Análisis de vacíos y omisiones de conservación de las áreas naturales protegidas del estado de Guerrero, México</title>
@@ -1521,7 +1431,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/AnalisisGuerrero2018.html</guid>
-  <pubDate>Wed, 09 Dec 2026 18:57:20 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
 </item>
 </channel>
 </rss>

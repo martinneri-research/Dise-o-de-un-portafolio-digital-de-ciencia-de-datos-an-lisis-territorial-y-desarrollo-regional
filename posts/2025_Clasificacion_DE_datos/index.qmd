@@ -44,6 +44,12 @@ Atributos por registro: precio de apertura, precio bajo, precio alto, precio de 
 
 El modelo de *Árboles de Decisión* fue el más efectivo con casi 100% de aciertos en todas las empresas. Demuestra que con indicadores básicos (OHLC, volumen, rentabilidad, volatilidad) se puede construir un clasificador binario confiable para apoyar decisiones de inversión en la Bolsa Mexicana de Valores, ideal como sistema de apoyo para inversionistas minoristas.
 
+Referencias
+
+-   <https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf>
+
+Autor(es): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ CARRANCO , **MARTIN NERI SUAREZ**
+
 ## Abstract
 
 **Objective:**To build a system that classifies whether to invest or not in BMV stocks using machine learning.
@@ -77,3 +83,5 @@ El modelo de *Árboles de Decisión* fue el más efectivo con casi 100% de acier
         ### References:
 
         <https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf>
+
+    -   Author(s): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ CARRANCO , **MARTIN NERI SUAREZ**
