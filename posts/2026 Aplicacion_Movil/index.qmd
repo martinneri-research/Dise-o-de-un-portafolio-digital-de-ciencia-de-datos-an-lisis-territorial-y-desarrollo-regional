@@ -1,7 +1,8 @@
 ---
 title: "Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla."
 
-date: "2026"
+date: "2026-06-01 "
+date-formar: "YYYY"
 categories: [Ciencia de datos, Algoritmos, Optimización]
 ---
 
@@ -9,7 +10,7 @@ categories: [Ciencia de datos, Algoritmos, Optimización]
 
 <https://cienciaergosum.uaemex.mx/article/view/25646>
 
-## Abstract
+Abstract
 
 **Objetive:** To describe the development of a mobile app built with **AppSheet (Google's no-code platform)** to manage information and digitize SMEs.
 
