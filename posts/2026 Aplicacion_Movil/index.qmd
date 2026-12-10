@@ -1,7 +1,7 @@
 ---
 title: "Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla."
 author: "Martin Neri-Suarez, Jose Gonzalo Ramirez Rosas, Jose Luis Lopez Gonzalez"
-date: "2027"
+date: "2026"
 categories: [Ciencia de datos, Algoritmos, Optimización]
 ---
 
