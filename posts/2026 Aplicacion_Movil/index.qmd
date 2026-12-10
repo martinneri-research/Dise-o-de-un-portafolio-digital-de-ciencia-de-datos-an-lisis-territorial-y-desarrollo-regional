@@ -1,8 +1,5 @@
 ---
 title: "Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla."
-
-date: "2025-06-01"
-date-formar: "YYYY"
 categories: [Ciencia de datos, Algoritmos, Optimización]
 ---
 
@@ -16,9 +13,11 @@ Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moder
 
 Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities
 
-*Keywords: local economic development, economic digitalization, economic geography, technological innovation, SMEs*
+*Keywords: local economic development, economic digitization, economic geography, technological innovation, SMEs*
 
-<https://cienciaergosum.uaemex.mx/article/view/25646>
+Referencia: <https://cienciaergosum.uaemex.mx/article/view/25646>
+
+AUTOR(ES): **MARTIN NERI SUAREZ** , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ
 
 **Resumen**
 
@@ -35,22 +34,6 @@ Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta
 -   Despliegue de la app: Creación en AppSheet y pruebas de compatibilidad.
 
 -   Evaluación operativa: Pruebas en dos dispositivos: Android y iOS para verificar uso, rendimiento y experiencia de usuario.
-
-    **Resultados - Funcionalidades principales:**
-
--   App compatible con Android e iOS, accesible para Presidente Municipal, Regidores y Síndicos.
-
--   Vista principal con categorías: Biblioteca, Comercio al por menor, Medios masivos, Servicios Financieros, Transportes, etc.
-
--   Navegación geográfica con Google Maps: Función estrella de arrastrar un ícono de "hombrecito naranja" hacia un globo de negocio para verlo en Street View y calcular ruta.
-
--   Filtros informativos y búsqueda por sector económico.
-
--   Registro de nuevas unidades económicas: Formulario con ID, Nombre de empresa, Tipo, Dirección, Localización, Estatus.
-
--   Sistema de semaforización basado en índices delictivos: Permite visualizar zonas inseguras para proteger PyMEs y tomar decisiones de seguridad.
-
--   Base de datos actualizable en tiempo real desde Google Sheets.
 
     **Palabras clave:** *desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs*
 
