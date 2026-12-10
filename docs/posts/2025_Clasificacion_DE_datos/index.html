@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Jose Gonzalo Ramirez Rosas, Jorge de la Calleja Mora, Araceli Ortiz Carranco, Martin Neri-Suarez">
 
 <title>Clasificación de datos de cotización de la bolsa mexicana de valores usando aprendizaje automático – Portafolio DigitaL</title>
 <style>
@@ -128,6 +129,12 @@ ul.task-list li input[type="checkbox"] {
   
   <div class="quarto-title-meta">
 
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p>Jose Gonzalo Ramirez Rosas, Jorge de la Calleja Mora, Araceli Ortiz Carranco, Martin Neri-Suarez </p>
+            </div>
+    </div>
       
     
       
@@ -226,34 +233,30 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Conclusión:</strong></p>
 <p>El modelo de <em>Árboles de Decisión</em> fue el más efectivo con casi 100% de aciertos en todas las empresas. Demuestra que con indicadores básicos (OHLC, volumen, rentabilidad, volatilidad) se puede construir un clasificador binario confiable para apoyar decisiones de inversión en la Bolsa Mexicana de Valores, ideal como sistema de apoyo para inversionistas minoristas.</p>
 <p>Referencias</p>
-<ul>
-<li><a href="https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf" class="uri">https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf</a></li>
-</ul>
-<p>Autor(es): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ CARRANCO , <strong>MARTIN NERI SUAREZ</strong></p>
+<p><a href="https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf" class="uri">https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf</a></p>
 </section>
 <section id="abstract-1" class="level2">
 <h2 class="anchored" data-anchor-id="abstract-1">Abstract</h2>
 <p><strong>Objective:</strong>To build a system that classifies whether to invest or not in BMV stocks using machine learning.</p>
 <p><strong>Dataset:</strong> Historical data from <strong>5 BMV companies: BIMBO, CHEDRAUI, FEMSA, SORIANA, WALMEX</strong> - average 3,700 records per company. Features: open, low, high, close, volume, profitability, volatility, and a <em>binary decision attribute: YES/NO invest.</em></p>
-<p><strong>Methodology:</strong></p>
-<ol type="1">
+<p><strong>Methodology</strong></p>
+<ul>
 <li><p>Data collection of historical quotations.</p></li>
 <li><p>Experimental design: 5 independent runs per algorithm with different random seed, 10-fold cross-validation (50 experiments per algorithm)</p></li>
 <li><p>.Analysis with <em>WEKA</em> data mining tool using default hyperparameters.</p>
-<p><strong>Results:</strong></p>
+<p><strong>Results</strong></p>
 <ul>
 <li><p>Decision Trees: 99.9% - 100% accuracy (best performer)</p></li>
 <li><p>Naive Bayes: 91.2% - 96.5%</p></li>
 <li><p>K-Nearest Neighbors: 90.4% - 95.9%</p></li>
 <li><p>SVM (MVS): 91.4% - 98.8%</p></li>
 <li><p>Neural Networks: 96.9% - 98.4%</p>
-<p><strong>Conclusion:</strong></p>
+<p><strong>Conclusion</strong></p>
 <p>Decision Trees provide an almost perfect classification for this type of financial data, proving that basic technical indicators can support retail investment decisions on the Mexican Stock Exchange.</p>
-<h3 id="references" class="anchored">References:</h3>
+<p><strong>References</strong></p>
 <p><a href="https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf" class="uri">https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf</a></p></li>
-<li><p>Author(s): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ CARRANCO , <strong>MARTIN NERI SUAREZ</strong></p></li>
 </ul></li>
-</ol>
+</ul>
 
 
 </section>

@@ -1,5 +1,6 @@
 ---
 title: "Clasificación de datos de cotización de la bolsa mexicana de valores usando aprendizaje automático"
+author: "Jose Gonzalo Ramirez Rosas, Jorge de la Calleja Mora, Araceli Ortiz Carranco, Martin Neri-Suarez"
 categories: [Ciencia de datos, Algoritmos, Optimización]
 format: html
 ---
@@ -46,9 +47,7 @@ El modelo de *Árboles de Decisión* fue el más efectivo con casi 100% de acier
 
 Referencias
 
--   <https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf>
-
-Autor(es): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ CARRANCO , **MARTIN NERI SUAREZ**
+<https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf>
 
 ## Abstract
 
@@ -56,15 +55,15 @@ Autor(es): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ
 
 **Dataset:** Historical data from **5 BMV companies: BIMBO, CHEDRAUI, FEMSA, SORIANA, WALMEX** - average 3,700 records per company. Features: open, low, high, close, volume, profitability, volatility, and a *binary decision attribute: YES/NO invest.*
 
-**Methodology:**
+**Methodology**
 
-1.  Data collection of historical quotations.
+-   Data collection of historical quotations.
 
-2.  Experimental design: 5 independent runs per algorithm with different random seed, 10-fold cross-validation (50 experiments per algorithm)
+-   Experimental design: 5 independent runs per algorithm with different random seed, 10-fold cross-validation (50 experiments per algorithm)
 
-3.  .Analysis with *WEKA* data mining tool using default hyperparameters.
+-   .Analysis with *WEKA* data mining tool using default hyperparameters.
 
-    **Results:**
+    **Results**
 
     -   Decision Trees: 99.9% - 100% accuracy (best performer)
 
@@ -76,12 +75,10 @@ Autor(es): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ
 
     -   Neural Networks: 96.9% - 98.4%
 
-        **Conclusion:**
+        **Conclusion**
 
         Decision Trees provide an almost perfect classification for this type of financial data, proving that basic technical indicators can support retail investment decisions on the Mexican Stock Exchange.
 
-        ### References:
+        **References**
 
         <https://www.rcs.cic.ipn.mx/2025_154_7/RCS_154_7_2025.pdf>
-
-    -   Author(s): JOSE GONZALO RAMIREZ ROSAS , JORGE DE LA CALLEJA MORA , ARACELI ORTIZ CARRANCO , **MARTIN NERI SUAREZ**

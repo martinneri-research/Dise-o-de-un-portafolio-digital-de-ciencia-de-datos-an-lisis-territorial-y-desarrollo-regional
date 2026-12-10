@@ -1,5 +1,6 @@
 ---
 title: "Automation of Fiscal Auditing in SMEs through a Sequential Algorithm for Extracting Tax Receipts: A Focus on the Digital Economy"
+author: "José Gonzalo Ramírez Rosas, Martin Neri-Suarez, Miguel Angel Torres González"
 categories: [Ciencia de datos, Algoritmos, Optimización]
 editor: 
   markdown: 
@@ -23,7 +24,7 @@ Implementing a sequential algorithm for CFDI extraction and cross-checking is a 
 
 <https://ijcopi.org/ojs/article/view/565/327>
 
-Author(s): JOSÉ GONZALO RAMÍREZ ROSAS , **MARTIN NERI SUAREZ** , MIGUEL ANGEL TORRES GONZÁLEZ
+## Resumen
 
 **Objetivo**: Automatizar la auditoría de CFDI para que las PYMES cumplan sus obligaciones fiscales con menos tiempo, costo y errores.
 
@@ -38,8 +39,6 @@ Implementar un algoritmo secuencial de extracción y confronta de CFDI es una es
 
 *Palabras clave:* *Auditoría fiscal automatizada*, *PYMES*, *CFDI*, *Algoritmo secuencial*, *Economía digital*, *SAT*, *Cumplimiento fiscal*.
 
-**Referencias:**
+**Referencias**
 
 <https://ijcopi.org/ojs/article/view/565/327>
-
-Autor(es): JOSÉ GONZALO RAMÍREZ ROSAS , **MARTIN NERI SUAREZ** , MIGUEL ANGEL TORRES GONZÁLEZ

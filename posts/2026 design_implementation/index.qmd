@@ -1,5 +1,7 @@
 ---
 title: "Design and Implementation of an Automated CFDI Analysis Algorithm for Accounting and Tax Optimization in SMEs"
+author: "José Gonzalo Ramírez Rosas, Miguel Angel Torres González, Martin 
+Neri-Suarez, Araceli Ortiz Carranco"
 categories: [Ciencia de datos, Algoritmos, Optimización]
 ---
 
@@ -27,7 +29,7 @@ The algorithm significantly speeds up processing and enhances operational effici
 
 <https://ijcopi.org/ojs/article/view/1214/500>
 
-Author(s): JOSÉ GONZALO RAMÍREZ ROSAS , MIGUEL ANGEL TORRES GONZÁLEZ , **MARTIN NERI SUAREZ** , ARACELI ORTIZ CARRANCO
+## Resumen
 
 **Objetivo:** Desarrollar y evaluar un algoritmo automatizado para reducir el tiempo de análisis de Comprobantes Fiscales Digitales por Internet (CFDI) aplicado a PYMES.
 
@@ -45,10 +47,8 @@ El algoritmo demostró una ventaja promedio de 220.14 segundos sobre la captura 
 
 **Palabras clave:** *CFDI*, *productividad de procesos*, *contabilidad robótica*, *algoritmo secuencial*.
 
-**References**
+**Referencias**
 
-#### <https://ijcopi.org/ojs/article/view/1214/500>
-
-**Autor(es):** JOSÉ GONZALO RAMÍREZ ROSAS , MIGUEL ANGEL TORRES GONZÁLEZ , **MARTIN NERI SUAREZ** , ARACELI ORTIZ CARRANCO
+<https://ijcopi.org/ojs/article/view/1214/500>
 
 ## 
