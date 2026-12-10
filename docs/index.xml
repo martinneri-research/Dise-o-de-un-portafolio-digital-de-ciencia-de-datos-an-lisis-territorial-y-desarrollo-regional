@@ -10,7 +10,51 @@
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.8.25</generator>
-<lastBuildDate>Thu, 10 Dec 2026 04:11:28 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla.</title>
+  <link>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2026 Aplicacion_Movil/images/Captura de pantalla 2026-10-17 220814.png" class="img-fluid"></h2>
+</section>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p><strong>Objetive:</strong> To describe the development of a mobile app built with <strong>AppSheet (Google’s no-code platform)</strong> to manage information and digitize SMEs.</p>
+<p>Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moderate, 10.4% extreme poverty in 2020) despite being surrounded by industrial corridors. There is no updated, georeferenced registry of SMEs, limiting territorial planning. Native development in Kotlin/Xcode is too complex for non-specialized municipal staff.</p>
+<p>Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities</p>
+<p><em>Keywords: local economic development, economic digitization, economic geography, technological innovation, SMEs</em></p>
+<p>Referencia: <a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p>
+<p>Author(s): <strong>MARTIN NERI SUAREZ</strong> , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ</p>
+<section id="resumen" class="level3">
+<h3 class="anchored" data-anchor-id="resumen"><strong>Resumen</strong></h3>
+<p>Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta-Popo, con altos índices de pobreza a pesar de estar rodeado de corredores industriales. En 2020, 51.4% pobreza moderada, 10.4% pobreza extrema. No existe un registro actualizado y georreferenciado de las unidades económicas (PyMEs), lo que limita la planificación territorial, la formalización y las políticas públicas. Además, desarrollar una app nativa en Kotlin (Android) y Xcode (iOS) requiere conocimientos avanzados que el personal municipal no tiene.</p>
+<ul>
+<li><p><strong>Palabras clave:</strong> <em>desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs</em></p>
+<p>Referencia</p>
+<ol type="1">
+<li><p><a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p>
+<p>AUTOR(ES): <strong>MARTIN NERI SUAREZ</strong> , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ</p></li>
+</ol>
+<pre><code></code></pre></li>
+</ul>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>Ciencia de datos</category>
+  <category>Algoritmos</category>
+  <category>Optimización</category>
+  <guid>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</guid>
+  <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Financial inclusion in Puebla, Mexico: a socioeconomic and spatial econometric analysis.</title>
   <dc:creator>Martin Neri-Suarez</dc:creator>
@@ -85,7 +129,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 FinancialIndex.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>IMPACTO DEL NEARSHORING EN EL EMPLEO Y EL SECTOR ALIMENTARIO EN PUEBLA Y TLAXCALA.</title>
@@ -161,7 +205,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 ImpactoNearshoring.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Tendencias de sequía extrema en Puebla: índices climáticos y socioeconómicos con implicaciones para la gestión del agua.</title>
@@ -236,7 +280,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 TendenciasDeSequias.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Transformación del suelo agrario en la periferia urbana Desposesión, legalización y disputa en Cuautlancingo, Puebla</title>
@@ -325,7 +369,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2025 TrabsformacioDelSuelo.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>PRODUCCIÓN Y CONSUMO RESPONSABLE EN EL CONTEXTO RURAL-URBANO DEL MUNICIPIO DE CALPAN, PUEBLA, MÉXICO.</title>
@@ -397,7 +441,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/index2024.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Aplicacion de Algoritmos de Optimizacion Espacial para la Seleccion de Areas de Conservación</title>
@@ -446,7 +490,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2022 Aplicacion_de_Algoritmos/</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Automation of Fiscal Auditing in SMEs through a Sequential Algorithm for Extracting Tax Receipts: A Focus on the Digital Economy</title>
@@ -485,7 +529,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2024 fiscal_auditing/</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Clasificación de datos de cotización de la bolsa mexicana de valores usando aprendizaje automático</title>
@@ -614,49 +658,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2025_Clasificacion_DE_datos/</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
-</item>
-<item>
-  <title>Application for Economic Management and SME Digitalization in Juan C. Bonilla, Puebla.</title>
-  <link>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2026 Aplicacion_Movil/images/Captura de pantalla 2026-10-17 220814.png" class="img-fluid"></h2>
-<p><strong>Abstract</strong></p>
-<p><strong>Objetive:</strong> To describe the development of a mobile app built with <strong>AppSheet (Google’s no-code platform)</strong> to manage information and digitize SMEs.</p>
-<p>Juan C. Bonilla, Puebla (Izta-Popo region) shows high poverty rates (51.4% moderate, 10.4% extreme poverty in 2020) despite being surrounded by industrial corridors. There is no updated, georeferenced registry of SMEs, limiting territorial planning. Native development in Kotlin/Xcode is too complex for non-specialized municipal staff.</p>
-<p>Using no-code tools like AppSheet demonstrates how technological democratization allows low-budget municipalities to implement innovative solutions with minimal investment and notable functional impact. The app optimizes planning, supports economic inclusion in poverty contexts, fosters SME formalization, and offers a replicable model for other similar municipalities</p>
-<p><em>Keywords: local economic development, economic digitization, economic geography, technological innovation, SMEs</em></p>
-<p>Referencia: <a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p>
-<p>Author(s): <strong>MARTIN NERI SUAREZ</strong> , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ</p>
-<section id="resumen" class="level3">
-<h3 class="anchored" data-anchor-id="resumen"><strong>Resumen</strong></h3>
-<p>Juan C. Bonilla es un municipio en el centro-oeste de Puebla, en la región Izta-Popo, con altos índices de pobreza a pesar de estar rodeado de corredores industriales. En 2020, 51.4% pobreza moderada, 10.4% pobreza extrema. No existe un registro actualizado y georreferenciado de las unidades económicas (PyMEs), lo que limita la planificación territorial, la formalización y las políticas públicas. Además, desarrollar una app nativa en Kotlin (Android) y Xcode (iOS) requiere conocimientos avanzados que el personal municipal no tiene.</p>
-<ul>
-<li><p><strong>Palabras clave:</strong> <em>desarrollo económico local, digitalización económica, geografía económica, innovación tecnológica, PyMEs</em></p>
-<p>Referencia</p>
-<ol type="1">
-<li><p><a href="https://cienciaergosum.uaemex.mx/article/view/25646" class="uri">https://cienciaergosum.uaemex.mx/article/view/25646</a></p>
-<p>AUTOR(ES): <strong>MARTIN NERI SUAREZ</strong> , JOSE GONZALO RAMIREZ ROSAS , JOSE LUIS LOPEZ GONZALEZ</p></li>
-</ol>
-<pre><code></code></pre></li>
-</ul>
-
-
-</section>
-</section>
-
- ]]></description>
-  <category>Ciencia de datos</category>
-  <category>Algoritmos</category>
-  <category>Optimización</category>
-  <guid>https://your-website-url.example.com/posts/2026 Aplicacion_Movil/</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Design and Implementation of an Automated CFDI Analysis Algorithm for Accounting and Tax Optimization in SMEs</title>
@@ -712,7 +714,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2026 design_implementation/</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Diseño y analisis de corredorres biologicos locales para el ejido Francisco Villa, Tenosique, Tabasco</title>
@@ -805,7 +807,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2011 DiseñoyAnalisis.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>REPRESENTATIVIDAD ECOLÓGICA DE LAS ÁREAS NATURALES PROTEGIDAS DEL ESTADO DE PUEBLA, MÉXICO</title>
@@ -892,7 +894,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2015RepresentatividadEcologica.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>El cerro zapotecas y su importancia ecológica</title>
@@ -959,7 +961,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2016 CerroZapotecas.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Análisis de la agricultura protegida y sus impactos socioambientales en tres municipios de la Sierra Nevada de Puebla, México</title>
@@ -1078,7 +1080,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2023.Analisis.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Distribución equitativa y justa de alimentos</title>
@@ -1173,7 +1175,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2024Distribucion.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>DINÁMICA Y VULNERABILIDAD ECOLÓGICA DE LA RESERVA ESTATAL SIERRA DEL TENTZO, MÉXICO</title>
@@ -1301,7 +1303,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2024Dynamics.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 <item>
   <title>Análisis de vacíos y omisiones de conservación de las áreas naturales protegidas del estado de Guerrero, México</title>
@@ -1431,7 +1433,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/AnalisisGuerrero2018.html</guid>
-  <pubDate>Thu, 10 Dec 2026 04:11:28 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 04:23:23 GMT</pubDate>
 </item>
 </channel>
 </rss>
