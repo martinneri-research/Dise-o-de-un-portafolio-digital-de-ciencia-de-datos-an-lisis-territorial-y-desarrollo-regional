@@ -10,7 +10,6 @@ categories: [Análisis territorial urbano y socioeconómico]
 
 **Objetivo:** Analizar cómo el nearshoring afectó la economía, el empleo y las empresas alimentarias de Puebla y Tlaxcala de 2010 a 2023.
 
-
 ***1. Introducción - Qué es Nearshoring:***
 
 Se define como trasladar operaciones a países cercanos para aprovechar proximidad geográfica, reducción de costos y mejora en eficiencia de cadena de suministro. Se diferencia del offshoring por su énfasis en cercanía. Cobró impulso global tras crisis de 2008 y pandemia COVID-19, que revelaron vulnerabilidad de cadenas extendidas. En América Latina, México es favorecido por proximidad a EE.UU. y T-MEC (CEPAL, 2022). Puebla y Tlaxcala han incrementado establecimiento de empresas extranjeras por infraestructura logística y entorno favorable para inversión, destacando automotriz y alimentos. El Nearshoring tiene impacto económico (crecimiento empleo), ambiental (reduce huella carbono al minimizar transporte largo) y social (desarrollo más equilibrado y mejores estándares laborales).
@@ -52,8 +51,7 @@ Se define como trasladar operaciones a países cercanos para aprovechar proximid
 
 \- Futuras líneas: análisis cualitativo de integración empresarial, impacto largo plazo sostenible (beneficios económicos vs costos ambientales/sociales).
 
-**Referencias**
-https://smartin.tecnm.mx/documents/Revista36.pdf
+**Referencias** https://smartin.tecnm.mx/documents/Revista36.pdf
 
 ------------------------------------------------------------------------
 
@@ -88,4 +86,5 @@ Need for differentiated policies adapted to each municipality. Successful models
 Nearshoring offers significant opportunities but unevenly influences local dynamics. Success and sustainability depend on informed, differentiated policies promoting integral and equitable development. Future research should explore qualitative impacts on job quality and long-term sustainable development.
 
 ## References
+
 https://smartin.tecnm.mx/documents/Revista36.pdf
