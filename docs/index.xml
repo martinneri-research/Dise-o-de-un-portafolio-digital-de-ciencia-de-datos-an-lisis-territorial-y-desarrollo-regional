@@ -88,11 +88,11 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 FinancialIndex.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>IMPACTO DEL NEARSHORING EN EL EMPLEO Y EL SECTOR ALIMENTARIO EN PUEBLA Y TLAXCALA.</title>
-  <dc:creator>Martin Neri-Suárez</dc:creator>
+  <dc:creator>Martin Neri-Suarez, Lorena Hernandez Quiroz, Jose Gonzalo Ramirez Rosas, Adriana Ivon Ortiz Alamilla</dc:creator>
   <link>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 ImpactoNearshoring.html</link>
   <description><![CDATA[ 
 
@@ -103,60 +103,21 @@
 <section id="section" class="level2">
 <h2 class="anchored" data-anchor-id="section"><img src="https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/images/WhatsApp Image 2026-10-22 at 8.36.37 PM.jpg" class="img-fluid"></h2>
 </section>
-<section id="resumen" class="level2">
-<h2 class="anchored" data-anchor-id="resumen">RESUMEN</h2>
-<p><strong>Objetivo:</strong> Analizar cómo el nearshoring afectó la economía, el empleo y las empresas alimentarias de Puebla y Tlaxcala de 2010 a 2023.</p>
-<p><strong><em>1. Introducción - Qué es Nearshoring:</em></strong></p>
-<p>Se define como trasladar operaciones a países cercanos para aprovechar proximidad geográfica, reducción de costos y mejora en eficiencia de cadena de suministro. Se diferencia del offshoring por su énfasis en cercanía. Cobró impulso global tras crisis de 2008 y pandemia COVID-19, que revelaron vulnerabilidad de cadenas extendidas. En América Latina, México es favorecido por proximidad a EE.UU. y T-MEC (CEPAL, 2022). Puebla y Tlaxcala han incrementado establecimiento de empresas extranjeras por infraestructura logística y entorno favorable para inversión, destacando automotriz y alimentos. El Nearshoring tiene impacto económico (crecimiento empleo), ambiental (reduce huella carbono al minimizar transporte largo) y social (desarrollo más equilibrado y mejores estándares laborales).</p>
-<p><strong><em>2. Delimitación y Metodología:</em></strong></p>
-<ul>
-<li><p><em>Periodo:</em> 2010-2023 (permite ver efectos largo plazo).</p></li>
-<li><p><em>Fuentes:</em> DENUE (Directorio Estadístico Nacional de Unidades Económicas) e INEGI (Censo Población y Vivienda 2010, 2020).</p></li>
-<li><p><em>Métodos:</em> Métodos estadísticos avanzados, análisis de densidad de empresas extranjeras vs.&nbsp;Población Económicamente Activa (PEA) usando RStudio y QGIS.</p></li>
-<li><p><em>Aporte:</em> Primera perspectiva localizada en México (literatura previa se centra en norte de México, Norteamérica y Asia).</p></li>
-</ul>
-<p><strong><em>3. Resultados:</em></strong></p>
-<ol type="1">
-<li><p><em>Hallazgo principal:</em> La presencia de empresas extranjeras <em>no influye significativamente en la actividad económica local medida por PEA</em>. No hay correlación directa significativa.</p></li>
-<li><p><em>Variabilidad municipal enorme:</em></p>
-<ul>
-<li><em>Corredor alimentario:</em> Concentración en <em>5 municipios principales (4 en Puebla, 1 en Tlaxcala)</em> que sugiere un corredor industrial bien establecido aprovechando sinergias: proximidad a rutas exportación y clústeres agrícolas.</li>
-<li><em>Crecimiento:</em> Municipios como <em>Cuautlancingo y Puebla capital</em> observaron crecimiento notable en número de empresas de alimentos (caso de éxito).</li>
-<li><em>Declive:</em> Municipios como <em>Atlixco</em> enfrentaron disminuciones.</li>
-<li>Esto refleja estrategia deliberada de Nearshoring que busca capitalizar cercanía a EE.UU. y factores como accesibilidad logística, costos operativos, disponibilidad recursos humanos/naturales (Tuman y Erlingsson 2020, Garrido 2023).</li>
-</ul></li>
-<li><p><em>Por país de origen:</em> Disminución significativa de empresas de EE.UU. desde 2010 a 2023 y variabilidad de España, Alemania, Francia. Espacios en blanco en Figura 8 (años sin nuevas entradas) reflejan condiciones desfavorables de mercado o estabilidad de operaciones existentes. La disminución de EE.UU. puede tener consecuencias adversas para proveedores locales y PEA.</p></li>
-</ol>
-<p><em>4. Políticas diferenciadas:</em> Necesidad de políticas adaptadas a cada municipio, no genéricas. Modelos exitosos de Puebla y Cuautlancingo pueden servir de modelo: incentivos fiscales, mejoras infraestructura, programas formación laboral que alineen habilidades locales con necesidades empresas extranjeras.</p>
-<p><strong><em>Conclusiones:</em></strong></p>
-<p>- Nearshoring incrementa presencia empresarial extranjera en ciertos municipios, pero <em>no resulta en distribución uniforme ni correlación directa con PEA</em>. La simple presencia no garantiza incremento actividad económica local.</p>
-<p>- Factores adicionales importan más: políticas económicas locales, infraestructura, capacitación laboral.</p>
-<p>- El crecimiento desigual indica que elección de ubicación se basa en logística y costos, pero se necesitan políticas específicas que atraigan, retengan y fomenten desarrollo sostenible y equitativo.</p>
-<p>- Limitaciones: disponibilidad y resolución datos, falta análisis cualitativo de calidad empleo y condiciones laborales.</p>
-<p>- Futuras líneas: análisis cualitativo de integración empresarial, impacto largo plazo sostenible (beneficios económicos vs costos ambientales/sociales).</p>
-<p><strong>Referencias</strong> https://smartin.tecnm.mx/documents/Revista36.pdf</p>
-<hr>
-<section id="abstract" class="level3">
-<h3 class="anchored" data-anchor-id="abstract">Abstract</h3>
-<p><em>Impact of Nearshoring on employment and the food sector in Puebla and Tlaxcala</em></p>
-<p><strong><em>Objective:</em></strong></p>
-<p>Examine Nearshoring impact on regional economies of Puebla and Tlaxcala 2010-2023, focusing on food industry and foreign enterprise density vs.&nbsp;Economically Active Population (PEA).</p>
-<p><strong><em>Introduction:</em></strong></p>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p><strong>Objetive:</strong> Examine Nearshoring impact on regional economies of Puebla and Tlaxcala 2010-2023, focusing on food industry and foreign enterprise density vs.&nbsp;Economically Active Population (PEA).</p>
 <p>Nearshoring is relocating operations to nearby countries for geographic proximity, cost reduction, supply chain efficiency, boosted after 2008 crisis and COVID-19. Mexico favored by US proximity and USMCA. Puebla/Tlaxcala increased foreign firms due to logistics infrastructure. Benefits: economic (job growth), environmental (reduced carbon footprint), social (balanced development).</p>
-<p><strong><em>Methodology:</em></strong> Advanced statistical methods using DENUE and INEGI data, RStudio and QGIS, 2010-2023 period.</p>
-<p><strong><em>Results</em></strong></p>
-<p>- <strong><em>Main finding: No significant direct correlation</em></strong> between foreign company density and PEA. Presence alone does not consistently enhance local economic engagement.</p>
-<p>- <strong><em>High municipal variability:</em></strong> Concentration in 5 main municipalities (4 Puebla, 1 Tlaxcala) suggests well-established food industrial corridor leveraging export routes/agricultural clusters. Cuautlancingo and Puebla grew significantly; Atlixco declined. Reflects deliberate Nearshoring strategy based on logistics accessibility, operational costs, human/natural resource availability.</p>
-<p>- <strong><em>By origin:</em></strong> Significant decrease in US companies 2010-2023, variability in Spain, Germany, France. Blank spaces in visualizations indicate years without new entries, reflecting market conditions. US decrease could adversely affect local suppliers and PEA.</p>
-<p><strong><em>Policy implications:</em></strong></p>
-<p>Need for differentiated policies adapted to each municipality. Successful models (Puebla, Cuautlancingo) include tax incentives, infrastructure improvements, workforce training aligned to foreign firms. Need to integrate foreign firms into local economy to maximize job creation.</p>
-<p><strong><em>Conclusion:</em></strong></p>
+<p><em>Conclusion:</em></p>
 <p>Nearshoring offers significant opportunities but unevenly influences local dynamics. Success and sustainability depend on informed, differentiated policies promoting integral and equitable development. Future research should explore qualitative impacts on job quality and long-term sustainable development.</p>
-</section>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References</h2>
-<p>https://smartin.tecnm.mx/documents/Revista36.pdf</p>
+<p><strong>References</strong></p>
+<p><a href="https://smartin.tecnm.mx/documents/Revista36.pdf" class="uri">https://smartin.tecnm.mx/documents/Revista36.pdf</a></p>
+<p><strong>Resumen</strong></p>
+<p>Objetivo: Analizar cómo el nearshoring afectó la economía, el empleo y las empresas alimentarias de Puebla y Tlaxcala de 2010 a 2023.</p>
+<p>Se define como trasladar operaciones a países cercanos para aprovechar proximidad geográfica, reducción de costos y mejora en eficiencia de cadena de suministro. Se diferencia del offshoring por su énfasis en cercanía. Cobró impulso global tras crisis de 2008 y pandemia COVID-19, que revelaron vulnerabilidad de cadenas extendidas. En América Latina, México es favorecido por proximidad a EE.UU. y T-MEC (CEPAL, 2022). Puebla y Tlaxcala han incrementado establecimiento de empresas extranjeras por infraestructura logística y entorno favorable para inversión, destacando automotriz y alimentos. El Nearshoring tiene impacto económico (crecimiento empleo), ambiental (reduce huella carbono al minimizar transporte largo) y social (desarrollo más equilibrado y mejores estándares laborales).</p>
+<p><strong>Conclusion</strong></p>
+<p>Nearshoring incrementa presencia empresarial extranjera en ciertos municipios, pero <em>no resulta en distribución uniforme ni correlación directa con PEA</em>. La simple presencia no garantiza incremento actividad económica local.</p>
+<p><strong>Referencias</strong></p>
+<p><a href="https://smartin.tecnm.mx/documents/Revista36.pdf" class="uri">https://smartin.tecnm.mx/documents/Revista36.pdf</a></p>
 
 
 </section>
@@ -164,11 +125,11 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 ImpactoNearshoring.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Tendencias de sequía extrema en Puebla: índices climáticos y socioeconómicos con implicaciones para la gestión del agua.</title>
-  <dc:creator>Martin Neri-Suarez</dc:creator>
+  <dc:creator>Maria Angeles Velasco Hernandez, Wendy Jannette Ascencio López, Martin Neri-Suarez, Miguel Angel Hernandez Espinosa</dc:creator>
   <link>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 TendenciasDeSequias.html</link>
   <description><![CDATA[ 
 
@@ -183,32 +144,11 @@
 <h2 class="anchored" data-anchor-id="resumen">RESUMEN</h2>
 <p><strong>Objetivo:</strong> Analizar las principales bases de datos para identificar la exposición por sequía que presenta el estado de Puebla como componente importante de vulnerabilidad y riesgo.</p>
 <p><strong>Problema</strong></p>
-<p>Las sequías han causado daños en gran parte del estado de Puebla, generando consecuencias, provocando tensiones y conflictos sociales y políticos por el uso del agua a nivel local y municipal.</p>
-<p><strong><em>Marco Teórico:</em></strong> Define sequía como periodo anormalmente seco que persiste lo suficiente para causar grave desequilibrio hidrológico (OMM, 1992). Distingue 4 tipos: meteorológica (déficit precipitación - IPCC 2018), agrícola (déficit humedad suelo), hidrológica (afecta escurrimiento y aportes hídricos) y socioeconómica (efectos desfavorables social y económico). La vulnerabilidad se define según IPCC (2007/2014) con 3 elementos: exposición (carácter, magnitud y velocidad de cambio climático), sensibilidad (grado en que sistema es afectado) y capacidad adaptativa (recursos humanos e institucionales para responder).</p>
-<p><strong><em>Metodología - 3 fases:</em></strong></p>
-<ol type="1">
-<li><p><strong><em>Fase 1 - Monitor de Sequía:</em></strong> Revisión registros mensuales del <strong><em>Monitor de Sequía en México (MSM) de CONAGUA</em></strong> de enero 2003 a diciembre 2022. El MSM clasifica sequía según índices: SPI, Anomalía de Lluvia %, VHI (Índice Satelital Salud Vegetación), Modelo Humedad Suelo Leaky Bucket CPC-NOAA, NDVI, Anomalía Temperatura Media, % Disponibilidad Agua en presas y aportación de expertos. Categorías: D0 anormalmente seco (20 a ≤30 percentil), D1 sequía moderada (10 a ≤20), D2 severa (5 a ≤10), D3 extrema (2 a ≤5), D4 excepcional (≤2). Se mapearon con SIG los municipios con mayor incidencia.</p></li>
-<li><p><strong><em>Fase 2 - Índices Climáticos RClimDex:</em></strong> Análisis de variables meteorológicas de estaciones CONAGUA con software <strong><em>RClimDex</em></strong> (27 índices) para municipios con sequía extrema en 2019: Francisco Z. Mena, Jalpan, Pantepec, Tlacuilotepec, Xicotepec, Zihuateutla y Venustiano Carranza. Solo Pantepec y Xicotepec tenían datos completos. Se seleccionaron 3 índices: <strong><em>SU25</em></strong> (días con T° &gt;25°C), <strong><em>CDD</em></strong> (días secos consecutivos) y <strong><em>TMAXmean</em></strong> (promedio T° máxima). Series históricas desde 1947, 1977 y 1982 hasta 2020, con 60% de datos disponibles.</p></li>
-<li><p><em><strong>Fase 3 - Socioeconómico</strong>:</em> Revisión de población total, rezago educativo, pobreza y grado de marginación con bases de INEGI, CONAPO y CONEVAL para identificar sensibilidad y capacidad adaptativa.</p></li>
-</ol>
-<p><strong><em>Resultados principales:</em></strong></p>
-<ul>
-<li><p><strong><em>Cobertura total:</em></strong> Los 217 municipios (100%) han presentado D0 y D1 entre 2003-2022. 215 municipios (99%) han presentado D2 severa, excepto Coxcatlán y Coyomeapan. <em>No se reportó D4 excepcional.</em></p></li>
-<li><p><strong><em>Sequía extrema D3:</em></strong> Solo <strong><em>25 municipios (12%)</em></strong> han presentado D3: Albino Zertuche, Atzitzintla, Chichiquila, Chila, Chila de la Sal, Chilchotla, Francisco Z. Mena, Guadalupe, Ixcamilpa de Guerrero, Jalpan, Lafragua, Pantepec, Petlalcingo, Piaxtla, Quimixtlán, San Miguel Ixitlán, San Pedro Yeloixtlahuaca, Tecomatlán, Tlacuilotepec, Tlahuapan, Tulcingo, Venustiano Carranza, Xicotepec, Xicotlán y Zihuateutla.</p></li>
-<li><p><strong><em>Distribución espacial:</em></strong></p>
-<ul>
-<li><em>Mixteca poblana:</em> Mayor duración (7 meses) afectó 12 municipios en 2003.</li>
-<li><em>Valle Serdán:</em> 5 municipios en 2011.</li>
-<li><em>Sierra Norte (2019):</em> Francisco Z. Mena, Jalpan, Pantepec, Tlacuilotepec, Venustiano Carranza, Xicotepec y Zihuateutla. La D3 implica pérdidas mayores en cultivos/pastos, riesgo extremo de incendios forestales y restricción de uso de agua por escasez.</li>
-</ul></li>
-<li><p><em><strong>Tendencias RClimDex</strong>:</em> No muestran diferencias significativas, pero muestran alta variabilidad. Xicotepec: tendencia no lineal relacionada con aumentos de temperatura. Francisco Z. Mena: tendencia a disminuir en los 3 índices, con años críticos 2004 y 2011. Jalpan: tendencia a aumento en los 3 índices. Pantepec: aumento en CDD y SU25/TMAXmean. Se sugiere influencia de <em>El Niño Oscilación del Sur (ENOS)</em> que afecta patrones de viento, T° superficial del mar y precipitación en el Pacífico tropical por teleconexiones globales.</p></li>
-</ul>
+<p>Las sequías han causado daños en gran parte del estado de Puebla, generando consecuencias, provocando tensiones y conflictos sociales y políticos por el uso del agua a nivel local y municipal. Define sequía como periodo anormalmente seco que persiste lo suficiente para causar grave desequilibrio hidrológico (OMM, 1992). Distingue 4 tipos: meteorológica (déficit precipitación - IPCC 2018), agrícola (déficit humedad suelo), hidrológica (afecta escurrimiento y aportes hídricos) y socioeconómica (efectos desfavorables social y económico). La vulnerabilidad se define según IPCC (2007/2014) con 3 elementos: exposición (carácter, magnitud y velocidad de cambio climático), sensibilidad (grado en que sistema es afectado) y capacidad adaptativa (recursos humanos e institucionales para responder).</p>
 <p><strong><em>Conclusión:</em></strong></p>
 <p>En los últimos años se incrementaron los periodos de sequía afectando principalmente Sierra Norte, Nororiental y Mixteca poblana, incrementando vulnerabilidad climática, principalmente por ENOS. Es una aportación importante porque hay pocas investigaciones a nivel estatal que analicen MSM + RClimDex + datos socioeconómicos para detección de vulnerabilidad. Beneficia a tomadores de decisiones en gestión y manejo adecuado del recurso agua. Proponen crear índices específicos para Puebla y sistema de alerta temprana con modelos predictivos basados en datos meteorológicos confiables.</p>
-<p><strong><em>Palabras clave:</em></strong> <em>gestión del riesgo, monitor de sequía de CONAGUA, RClimDex.</em></p>
-</section>
-<section id="referencias" class="level2">
-<h2 class="anchored" data-anchor-id="referencias">Referencias</h2>
+<p><em><strong>Palabras clave:</strong> gestión del riesgo, monitor de sequía de CONAGUA, RClimDex.</em></p>
+<p><strong>Referencias</strong></p>
 <p><a href="https://www.revista-asyd.org/index.php/asyd/es/article/view/1627/875" class="uri">https://www.revista-asyd.org/index.php/asyd/es/article/view/1627/875</a></p>
 <hr>
 <section id="abstract" class="level3">
@@ -217,33 +157,22 @@
 <p>Droughts have caused damage across Puebla, generating economic, social and environmental consequences and causing social and political tensions over water use at local and municipal levels.</p>
 <p><strong><em>Objective:</em></strong></p>
 <p>To analyze main databases to identify drought exposure in Puebla as an important component of vulnerability and risk.</p>
-<p><strong><em>Methodology - 3 phases</em></strong> :</p>
-<p>1. <em><strong>MSM Analysis (2003-2022)</strong>:</em> Monthly records from Mexico Drought Monitor (CONAGUA) using SPI, Rainfall Anomaly %, VHI, Leaky Bucket Soil Moisture Model, NDVI, Temperature Anomaly, Reservoir Availability. Classification D0-D4 based on US Drought Monitor (USDM) and North America Drought Monitor (NADM).</p>
-<p>2. <em><strong>RClimDex Climatic Indices</strong>:</em> Analysis of CONAGUA weather stations with RClimDex software (27 indices, 3 selected: SU25 &gt;25°C days, CDD consecutive dry days, TMAXmean) for municipalities with extreme drought in 2019. Historical series 1947-2020 with 60% data completeness.</p>
-<p>3. <strong><em>Socioeconomic:</em></strong> Population, educational lag, poverty, marginalization degree from INEGI, CONAPO, CONEVAL to assess sensitivity and adaptive capacity, matching IPCC (2012) vulnerability concept.</p>
-<p><strong><em>Key Results:</em></strong></p>
-<p>- <strong><em>All 217 municipalities (100%)</em></strong> experienced D0 abnormally dry and D1 moderate drought 2003-2022. 215 municipalities experienced D2 severe drought, except Coxcatlán and Coyomeapan. No D4 exceptional drought reported.</p>
-<p>- <strong><em>Extreme drought D3: Only 25 municipalities (12%)</em></strong> experienced it: listed above (Albino Zertuche, Atzitzintla, Chichiquila, etc.). Spatial pattern: Mixteca region longest duration (7 months, 12 municipalities in 2003), Valle Serdán 5 municipalities in 2011, Sierra Norte cluster in 2019 (Francisco Z. Mena, Jalpan, Pantepec, Tlacuilotepec, Venustiano Carranza, Xicotepec, Zihuateutla). D3 is characterized by major crop/pasture losses and extreme forest fire risk, requiring water use restrictions.</p>
-<p>- <em><strong>Climatic trends</strong>:</em> No significant differences but high variability. Trends suggest influence of El Niño Southern Oscillation (ENSO) affecting wind patterns, sea surface temperature and tropical Pacific precipitation through global teleconnections.</p>
-<p><em><strong>Conclusion</strong>:</em></p>
 <p>In recent years drought periods increased affecting mainly Sierra Norte, Northeastern and Mixteca regions, increasing climatic vulnerability mainly due to ENSO. This is a relevant contribution as few state-level studies combine MSM, RClimDex and socioeconomic data for drought vulnerability detection. It benefits decision-makers for adequate water resource management. The paper recommends developing Puebla-specific drought indices and early warning systems with reliable predictive models.</p>
-</section>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References:</h2>
+<p><strong>References:</strong></p>
 <p><a href="https://www.revista-asyd.org/index.php/asyd/es/article/view/1627/875" class="uri">https://www.revista-asyd.org/index.php/asyd/es/article/view/1627/875</a></p>
 
 
+</section>
 </section>
 
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2024 TendenciasDeSequias.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Transformación del suelo agrario en la periferia urbana Desposesión, legalización y disputa en Cuautlancingo, Puebla</title>
-  <dc:creator>Martin Neri-Suarez</dc:creator>
+  <dc:creator>ose Arturo Mendez Espinoza, Martin Neri-Suarez, Karen Italia Ruiz Lopez</dc:creator>
   <link>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2025 TrabsformacioDelSuelo.html</link>
   <description><![CDATA[ 
 
@@ -257,69 +186,21 @@
 <section id="resumen" class="level2">
 <h2 class="anchored" data-anchor-id="resumen">RESUMEN</h2>
 <p><strong>Objetivo:</strong> Identificar las dificultades para la agricultura familiar periurbana en Cuautlancingo, Puebla, a partir de las transformaciones de su territorio.</p>
-<p><strong><em>Marco teórico: Acumulación por Desposesión (AxD)</em></strong> Usa el concepto de David Harvey (2003). La AxD opera de forma simultánea a través de 5 ejes:</p>
-<p>1. <em>Político-legal:</em> Políticas neoliberales e intervención estatal</p>
-<p>2. <em>Urbano-industrial:</em> Expansión de infraestructuras modernas, megaproyectos</p>
-<p>3. <em>Mercado:</em> Especulación inmobiliaria, fraccionadores, crédito a vivienda</p>
-<p>4. <em>Desplazamiento y transformación sociocultural:</em> Desplazamiento de comunidades locales, erosión de prácticas tradicionales, violencia y coerción</p>
-<p>5. <em>Explotación de recursos naturales:</em> Deforestación y apropiación de recursos</p>
-<p><strong><em>Metodología:</em></strong> Estudio de caso cualitativo. Técnicas: revisión bibliográfica, hemerográfica y estadística (INEGI, SIAP, RAN, IMPLAN, SNIIV), recorridos de campo y observación participante en los 3 ejidos de Cuautlancingo.</p>
-<p><strong><em>Resultados y principales detonadores históricos:</em></strong></p>
-<ul>
-<li><em>1915-1920:</em> Restitución de tierras y dotación a 3 ejidos.</li>
-<li><em>1962:</em> Decreto de expansión territorial del municipio de Puebla (anexa San Jerónimo Caleras, San Felipe Hueyotlipan, San Miguel Canoa, La Resurrección, Totimehuacán) y redefine límites de Cuautlancingo y San Andrés Cholula. Argumento: Puebla tenía 123 km² insuficientes para 336 mil hab. proyectados a 1 millón. + Construcción autopista México-Puebla (inaugurada 5 de mayo 1962) y carretera 5 de mayo. Esto define zonas industriales al norte y habitacionales al sur.</li>
-<li><em>1965-1966:</em> Instalación de HYLSA en Xoxtla y Volkswagen en Cuautlancingo, afectando 222.5 ha campesinas. VW alcanza 21.8% mercado en 1966 con 22,220 autos.</li>
-<li><em>1980:</em> Más del 60% población ocupada ya en sector terciario/industrial textil.</li>
-<li><em>1992:</em> Reforma al Artículo 27 constitucional - permite privatizar ejido. Abre mercantilización. Periodo 1992-2001 ordenamiento propiedad social con PROCEDE (certificación parcelaria y tránsito a dominio pleno).</li>
-<li><em>1993-1999:</em> Programa Regional de Desarrollo Angelópolis - plan de ordenamiento territorial que impacta Cuautlancingo.</li>
-<li><em>Conurbación actual:</em> Zona Metropolitana Puebla-Tlaxcala (ZMPT) y cercanía a Periférico Ecológico. Corredores industriales, servicios, fraccionamientos.</li>
-</ul>
-<p><strong><em>Datos duros de transformación (2005-2021):</em></strong></p>
-<ul>
-<li><em>Agricultura riego:</em> de 437 ha a 261 ha (-40.3%)</li>
-</ul>
-<p>- <em>Agricultura temporal:</em> de 3,166 ha a 1,749 ha (-44.7%)</p>
-<p>- <em>Zona urbana:</em> de 57 ha a 1,660 ha (+2,812% crecimiento)</p>
-<p>- <em>Total superficie agrícola perdida: &gt;40%</em></p>
-<p>- <em>Población Cuautlancingo:</em> 29,047 (1990) → 137,435 (2020) - 4.7 veces más.</p>
-<ul>
-<li><em>Cultivos:</em> Maíz grano 560 ha en 2021 (-77.9% vs 2015), maíz forrajero 5 ha (2005) a 7 ha (2021), alfalfa verde 68 a 50 ha (-26.5%), manzana 12 ha a 3.65 ha (-69.6%)</li>
-</ul>
-<p><em><strong>Mecanismo AxD-Legalización-Mercado</strong>:</em> La desposesión se concreta por vías de legalización: regularización propiedad social, tránsito a dominio pleno, cambios de uso de suelo, expropiaciones e instrumentos de planeación metropolitana que legitiman transferencia de tierra agraria a mercado urbano.</p>
-<p><strong><em>Conclusiones:</em></strong></p>
-<p>La urbanización ha reconfigurado profundamente el uso de suelo municipal. Los ejes con mayor peso causal son político-legal, urbano-industrial y mercado. Los ejes sociocultural y explotación de recursos son secundarios coadyuvantes. A pesar de presiones, la identidad campesina persiste: la tierra mantiene valor patrimonial y comunitario, incentivo por ser reconocidos como buenos agricultores. Sin embargo, sin mecanismos efectivos de protección y planificación territorial que limiten cambios de uso en suelo social y valoren funciones múltiples de agricultura periurbana, esta está en riesgo de desaparecer, con implicaciones para seguridad alimentaria local y erosión de prácticas tradicionales, similar a otras regiones del Sur Global. <strong>Referencias</strong> https://revistas.pucp.edu.pe/index.php/debatesensociologia/es/article/view/31089/28373</p>
+<p>La desposesión se concreta por vías de legalización: regularización propiedad social, tránsito a dominio pleno, cambios de uso de suelo, expropiaciones e instrumentos de planeación metropolitana que legitiman transferencia de tierra agraria a mercado urbano.</p>
+<p>La urbanización ha reconfigurado profundamente el uso de suelo municipal. Los ejes con mayor peso causal son político-legal, urbano-industrial y mercado. Los ejes sociocultural y explotación de recursos son secundarios coadyuvantes. A pesar de presiones, la identidad campesina persiste: la tierra mantiene valor patrimonial y comunitario, incentivo por ser reconocidos como buenos agricultores. Sin embargo, sin mecanismos efectivos de protección y planificación territorial que limiten cambios de uso en suelo social y valoren funciones múltiples de agricultura periurbana, esta está en riesgo de desaparecer, con implicaciones para seguridad alimentaria local y erosión de prácticas tradicionales, similar a otras regiones del Sur Global.</p>
+<p><strong>Referencias</strong></p>
+<p><a href="https://revistas.pucp.edu.pe/index.php/debatesensociologia/es/article/view/31089/28373" class="uri">https://revistas.pucp.edu.pe/index.php/debatesensociologia/es/article/view/31089/28373</a></p>
 </section>
 <section id="abstract" class="level2">
 <h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
 <p><strong><em>Transformation of Agrarian Land in the Urban Periphery: Dispossession, Legalization and Dispute in Cuautlancingo, Puebla (Mexico)</em></strong></p>
 <p><strong><em>Objective:</em></strong></p>
 <p>To identify the adverse context for peri-urban family farming in Cuautlancingo, Puebla, through a case study analyzing territorial transformations shaping its peri-urban area.</p>
-<p><strong><em>Framework:</em></strong></p>
-<p><strong><em>Accumulation by Dispossession (AxD)</em></strong> - Harvey 2003. Operates simultaneously through legal, economic, urban, cultural and coercive devices. 5 axes: neoliberal policies/state intervention, modern infrastructure expansion, real-estate market/speculation, sociocultural displacement/erosion of traditional practices/violence, natural resource exploitation/deforestation.</p>
-<p><strong><em>Methodology:</em></strong> Case study - bibliographic, hemerographic, statistical review (INEGI, SIAP, RAN), field walks and participant observation in 3 ejidos.</p>
-<p><strong><em>Historical drivers:</em></strong></p>
-<p>- 1915-1920 land restitution to 3 ejidos</p>
-<p>- 1962 Puebla territorial expansion decree annexing 5 municipalities + Mexico-Puebla highway construction → defines industrial north / residential south</p>
-<p>- 1965-66 HYLSA and Volkswagen installation affecting 222.5 ha farmland</p>
-<p>- 1992 Constitutional Article 27 reform → allows ejido privatization via PROCEDE, certification and full domain</p>
-<p>- 1993-99 Angelópolis Regional Development Program -</p>
-<p>Current Puebla-Tlaxcala Metropolitan Zone conurbation and Periférico Ecológico</p>
-<p><strong><em>Key findings:</em></strong></p>
-<ul>
-<li><p>Irrigated agriculture: 437 ha (2005) to 261 ha (2021)</p></li>
-<li><p>Rainfed agriculture: 3,166 ha to 1,749 ha</p></li>
-</ul>
-<p>- Urban area: 57 ha to 1,660 ha - industrial and housing growth progressively displaced agriculture</p>
-<p>- Agricultural area lost &gt;40% between 2005-2021</p>
-<p>- Population: 29,047 in 1990 to 137,435 in 2020</p>
-<ul>
-<li>Crop specific: grain maize -77.9%, apple -69.6%, green alfalfa -26.5%</li>
-</ul>
-<p><strong><em>Legalization mechanism:</em></strong> Regularization, full domain, land-use changes, expropriations and metropolitan planning instruments legitimize transfer from agrarian to urban market.</p>
-<p><strong><em>Conclusion:</em></strong> Transformations constitute deep urbanization driven by political, social, economic dynamics. Main transformative factors are conurbation and proximity to major roads. AxD-legalization-market chain synthesizes local trajectory. Peasant identity persists as sociocultural practice and local identity, land retains patrimonial value. Without effective territorial planning and normative adjustments limiting land-use changes on social-origin land and protecting agrarian soil, peri-urban agriculture is at risk of disappearing under urban/industrial pressures, with implications for local food security, similar to Global South reports.</p>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References:</h2>
+<p><strong><em>Framework</em></strong></p>
+<p>Harvey 2003. Operates simultaneously through legal, economic, urban, cultural and coercive devices. 5 axes: neoliberal policies/state intervention, modern infrastructure expansion, real-estate market/speculation, sociocultural displacement/erosion of traditional practices/violence, natural resource exploitation/deforestation. Regularization, full domain, land-use changes, expropriations and metropolitan planning instruments legitimize transfer from agrarian to urban market.</p>
+<p><strong><em>Conclusion</em></strong></p>
+<p>Transformations constitute deep urbanization driven by political, social, economic dynamics. Main transformative factors are conurbation and proximity to major roads. AxD-legalization-market chain synthesizes local trajectory. Peasant identity persists as sociocultural practice and local identity, land retains patrimonial value. Without effective territorial planning and normative adjustments limiting land-use changes on social-origin land and protecting agrarian soil, peri-urban agriculture is at risk of disappearing under urban/industrial pressures, with implications for local food security, similar to Global South reports.</p>
+<p><strong>References</strong></p>
 <p><a href="https://revistas.pucp.edu.pe/index.php/debatesensociologia/es/article/view/31089/28373" class="uri">https://revistas.pucp.edu.pe/index.php/debatesensociologia/es/article/view/31089/28373</a></p>
 
 
@@ -328,11 +209,11 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/2025 TrabsformacioDelSuelo.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>PRODUCCIÓN Y CONSUMO RESPONSABLE EN EL CONTEXTO RURAL-URBANO DEL MUNICIPIO DE CALPAN, PUEBLA, MÉXICO.</title>
-  <dc:creator>Martín Neri-Suárez</dc:creator>
+  <dc:creator>Julio Vilaboa Arróniz, Erika María Gasperín García, Jose Luis Gonzalez Lopez, Adriana Ivón Ortiz Alamilla, Martín Neri-Suárez</dc:creator>
   <link>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/index2024.html</link>
   <description><![CDATA[ 
 
@@ -346,49 +227,19 @@
 <section id="resumen" class="level2">
 <h2 class="anchored" data-anchor-id="resumen">RESUMEN</h2>
 <p><strong>Objetivo:</strong> Describir y analizar la percepción y el conocimiento que tiene la población rural-urbana de Calpan, Puebla, sobre los ODS, en especial el ODS-12: Producción y Consumo Responsable.</p>
-<p><em>Hipótesis: la información de los ODS no ha permeado en la sociedad, se ha quedado a nivel gubernamental y académico.</em></p>
-<p><strong><em>Contexto de Calpan:</em></strong></p>
-<p>Municipio de 0.2% de superficie del estado, ubicado en región agrícola 20 (San Martín Texmelucan), clima templado subhúmedo con lluvias en verano. Cabecera: Calpan + Juntas Auxiliares San Mateo Ozolco y San Lucas Atzala. Población 16,000 hab (48% hombres, 52% mujeres), 72% en cabecera, 28% en juntas. 35% población entre 30-64 años, 28% 0-14 años. 26% entre 15-30 años, 11% +65 años. PEA 4,882 personas (50% sector primario, 15% transformación, 35% comercio/servicios, turismo en Plan Municipal 2019). Agricultura preponderante: maíz y frutales, sistema milpa (maíz-frijol-calabaza) y MIAF (Maíz Intercalado con Árboles Frutales). Poco habla náhuatl (10%). Analfabetismo 18%, nivel promedio educación media superior. 75-80% afiliados Seguro Popular tras reformas sistema salud 2019-2024. Pobreza alimentaria 35%, capacidades 47%, patrimonio 75% (INEGI 2020).</p>
-<p>Metodología: Trabajo de campo semestre febrero-julio 2023. Se elaboró infografía sobre los ODS y se presentó a cada entrevistado.</p>
-<p>Análisis en Microsoft Excel y Statistical Analysis Systems (SAS) descriptiva, tendencia central y dispersión.</p>
-<p><strong><em>Resultados:</em></strong></p>
+<p>Municipio de 0.2% de superficie del estado, ubicado en región agrícola 20 (San Martín Texmelucan), clima templado subhúmedo con lluvias en verano. Cabecera: Calpan + Juntas Auxiliares San Mateo Ozolco y San Lucas Atzala. Población 16,000 hab (48% hombres, 52% mujeres), 72% en cabecera, 28% en juntas. 35% población entre 30-64 años, 28% 0-14 años. 26% entre 15-30 años, 11% +65 años. PEA 4,882 personas (50% sector primario, 15% transformación, 35% comercio/servicios, turismo en Plan Municipal 2019). Agricultura preponderante: maíz y frutales, sistema milpa (maíz-frijol-calabaza) y MIAF (Maíz Intercalado con Árboles Frutales). Poco habla náhuatl (10%). Analfabetismo 18%, nivel promedio educación media superior. 75-80% afiliados Seguro Popular tras reformas sistema salud 2019-2024. Pobreza alimentaria 35%, capacidades 47%, patrimonio 75% (INEGI 2020).Trabajo de campo semestre febrero-julio 2023. Se elaboró infografía sobre los ODS y se presentó a cada entrevistado.</p>
+<p><strong><em>Conclusion</em></strong></p>
 <ul>
-<li><p><strong><em>Percepción general ODS:</em></strong> Al presentar infografía, mayoría coincidió en objetivos relacionados con bienestar personal y social. Sin la explicación, no podían describir ningún ODS. Una vez explicados gráficamente consideraron cuáles son más importantes.</p>
-<ul>
-<li>Público general: prioriza ODS-3 Salud y bienestar y ODS-8 Trabajo decente</li>
-<li>Productores agrícolas: ODS-1 Fin pobreza y ODS-6 Agua Limpia y ODS-13 Acción Clima</li>
-<li>Amas casa: ODS-2 Hambre Cero, ODS-4 Educación</li>
-<li>Informantes clave: ODS-1, ODS-3</li>
-<li>Tiendas: ODS-1,2,3</li>
-<li><em>ODS-12 Producción y Consumo Responsable solo mencionado por informantes clave (valor 1)</em>, resto no lo prioriza.</li>
-</ul></li>
-<li><p><em><strong>Público en general (n=100)</strong>:</em> 67% femenino, 33% masculino. Edad promedio 25-55 años, 31% con estudios media, 48% media superior, 17% universidad, resto básica. 71% estudiantes/profesionistas, 13% amas casa, 16% comerciantes. 80% sector manifestó conocer “haber escuchado algo” relacionado ODS mientras otros sectores no los identificaron. Poco o muy poco sobre sellos y etiquetas. 50% considera sellos y etiquetas importantes, 50% no le halla funcionalidad. 80% reconoce que información sobre estos es escasa e insuficiente. Muy pocas veces sellos determinan opción compra, 12% a veces, 10% nunca. Consideran consumo responsable relacionado con: tomar en consideración lo que compra (30%), alimentación sana (23%), saber/conocer beneficios producto (20%), relación calidad-precio-sabor (17%), consumir solo lo necesario (10%). Al adquirir productos: 63% da mayor importancia calidad, 31% precio, 24% sabor, resto combinación. Mitad consumen al menos una fritura o chatarra al día, 30% entre dos y tres por día, 10% entre tres y cinco, 9% más cinco por día. 57% considera salud regular, 13% mala, 15% buena, 9% excelente. Solo 15% practica deporte frecuentemente.</p></li>
-<li><p><strong><em>Productores agrícolas (n=75):</em></strong> 82% hombres, 18% mujeres. 40% realizan actividades extra finca principalmente capital Puebla y zona industrial municipios circunvecinos mientras 60% trabaja exclusivamente parcelas. Tenencia: 70% privada, 20% rentados/prestados, 10% ejido. Totalidad mujeres se dedican a hogar pero apoyan labores producción. Papel mujer preponderante tanto producción como consumo. Destino: autoconsumo (milpa) y comercial (frutales caso MIAF). 60% maneja MIAF, 25% milpa (maíz-frijol-calabaza) y 15% solo maíz. Edad avanzada 60±5 años en 70% y resto supera 40±5 años con antigüedad superior 20 años en actividad con superficie pequeña 2±1 hectárea. Nivel escolaridad promedio media inconclusa (nueve años promedio). Frutales característicos tejocote, capulín, durazno, manzana, pera, nogal, diversos cultivos para platillo típico Chile en Nogada; cosechas relacionadas feria platillo (cuatro fines semana agosto). Siembras 90% primavera-verano (mayo-junio). 60% superficie menores hectárea preparan terreno manual o tracción animal (yunta) mientras MIAF utiliza mecanizado. 60% utiliza fertilizantes químicos, 14% orgánicos principalmente estiércol bovino, 26% combinación. Uso agroquímicos se debe a considerar más fácil utilización y aplicación, así como disponibilidad mismos en mercado, pues es la tienda agroquímicos quienes asesoran marcas, dosis y número aplicaciones ya sea para fertilizar como para control plagas y enfermedades. Fuente agua es lluvia temporal, solo 2% realizan estrategias conservación agua con cavas y estanque retención. Principal práctica conservar suelo es reincorporación esquilmos agrícolas y aplicación estiércol animal. 97% manifestó no conocer ODS ni concepto producción responsable, pero consideran aspectos sustentabilidad: producir sin afectar suelo y agua (45%), no utilizando productos químicos (40%) y cuidando medio ambiente en general (15%) a través estrategias siembra más amigables. Aunque no encuentran relación con término, ideario considerar aspectos sustentabilidad de producción; a pesar, realización prácticas conservación suelo y agua fue escasa.</p></li>
-<li><p><strong><em>Amas de casa (n=75):</em></strong> 50% presencial y 50% app mensajería celulares. Mayoría dedicadas exclusivamente labores hogar (68%), 13% comercio, 13% empleadas/dependientes, 6% continúan estudios. 43% con estudio nivel medio, 39% medio superior, 10% primaria, 7% profesional, 1% sin estudios. 60% considera hábitos alimenticios familia buenos, 21% excelentes, 22% regulares. Número promedio integrantes 4±2 (máx 7, mín 2). 46% compras alimentos semanalmente, 25% quincenal, 25% diario, 4% mensual; estrecha relación con días de paga trabajos esposos. Proporción alimentos: frescos verduras/frutas 40%, lácteos 18%, cárnicos y embutidos 29%, enlatados 16%, chatarra 3%. 48% de acuerdo relación nivel salud familiar y tipo alimentación, 41% totalmente de acuerdo, 10% ni acuerdo ni desacuerdo. 93% familias realizan entre dos y tres comidas diarias, 5% entre 4-5 (incluyendo colaciones) y 2% solo una. Consumo comida chatarra cada 15 días aprox (32%), dos o tres días por semana (30%), una vez por semana (33%), resto no consume. Gasto familiar alimentos oscila $500-$1,000 (48%), menos $500 (39%), $1,000-$1,500 (6%), más $1,500 (7%) procurando calidad (26%), higiene (20%), precio (39%) y sabor (15%); relación nivel ingresos. 40-60% ingreso familiar para compra alimentos. Consumo responsable: interrelación precio-calidad-sabor-higiene (65%), compra productos frescos (30%) y moderar compras innecesarias (5%). 98% no conoce ODS y 2% solo de manera esporádica ha escuchado.</p></li>
-<li><p><strong><em>Informantes clave:</em></strong> Profesores consideran enfoque ODS se ha quedado a nivel político y académico; no ha permeado sociedad y ha faltado difusión. En ámbito escolar se ha tomado como cliché, política implementar dentro institución; sin embargo, en cierta medida, no quedarse fuera tema. General, ODS relacionados producción más amigable medio ambiente, uso adecuado recursos principalmente agua y energía, reutilización, reciclaje y reducción contaminantes, así como desperdicio alimentos. Profesionales salud, consideran que Calpan, al ser población rural-urbana, conserva tipos alimentación saludable principalmente personas mayor edad; no obstante, instalación tiendas conveniencia ha generado cambios patrones consumo principalmente población estudiantil, jóvenes y niños. Relacionan consumo responsable a sana alimentación. Personal H. Ayuntamiento (Fomento Agropecuario y Comercio), relacionan producción responsable con producción agrícola principalmente, pues actividad en municipio es de mayor importancia social y económica. Pero también consideran mejor escala uso adecuado agua y energía por empresas ubicadas corredores industriales zona conurbada con municipios colindantes. En cuanto consumo responsable, manifiestan necesidad campañas información hacia población, no solo en cuanto alimentos sino otros aspectos como uso agua, quema residuos casa y esquilmos agrícolas, uso adecuado luz doméstica, entre otros. Reconocen Plan Municipal Desarrollo Vigente (2021-2024) está alineado con ODS en cuatro ejes: 1. protección y seguridad ciudadana, 2. Desarrollo económico, turístico, agrícola y ganadero sostenible, 3. Desarrollo humano y bienestar social; y, 4. Desarrollo urbano, obras y servicios públicos de calidad los cuales se establecen en objetivos, estrategias y líneas acción.</p></li>
-<li><p><strong><em>Mercado, tiendas abarrotes, supermercados y autoservicios (n=10):</em></strong> Transecto principales calles cabecera. Identificaron mercado, tienda autoservicio, una conveniencia y 10 pequeños establecimientos abarrotes (“tienditas”). En mercado municipal principales productos son en fresco, mientras tiendas conveniencia son enlatados y procesados, por su parte de autoservicio y abarrotes combinación éstos. Al entrevistar dueños/responsables, no toman en cuenta sellos y etiquetas cuando se surten mercancía ya que venden en fresco para caso mercado o paquetes ya vienen preseleccionados para cada tipo establecimiento (autoservicio vs tiendita conveniencia). En general estiman que 100% compradores o consumidores sólo 5% toma en consideración sellos etiquetas cuando adquieren productos. En caso del mercado y tiendas abarrotes, manifestaron que se han enterado de sellos a través comerciales televisión abierta, pero en sí no conocen mucho tema. 50% conoce poco sobre estos, 25-30% muy poco y resto nada. 80% consideró que no toma en cuenta sellos para compra productos, 20% sólo en algunas ocasiones cuando no conocen o no están familiarizados con producto. Consideran consumidores adquieren mayor porcentaje productos en fresco y procesados (78%), seguidos enlatados y embutidos (22%).</p></li>
+<li>La participación academia es importante para logro ODS, ésta debiera ir a par de voluntad política para toma acuerdos y eficacia estrategias propuestas. Desde informe 2019 avances cumplimiento ODS, se vislumbraba que a pesar logros obtenidos no iban a ser alcanzadas totalidad 17 objetivos y cerca 140 metas planteadas por ONU.</li>
 </ul>
-<p><strong><em>Discusión y Conclusiones:</em></strong></p>
-<ul>
-<li>La participación academia es importante para logro ODS, ésta debiera ir a par de voluntad política para toma acuerdos y eficacia estrategias propuestas. Desde informe 2019 avances cumplimiento ODS, se vislumbraba que a pesar logros obtenidos no iban a ser alcanzadas totalidad 17 objetivos y cerca 140 metas planteadas por ONU. Después este año, limitaciones y afectaciones por pandemia COVID-19, seguido guerra Ucrania, poco o nulo crecimiento económico a nivel mundial, concentración riqueza y desigualdad social, así como calentamiento global que impacta recursos naturales, procesos producción alimentos y vida personas por catástrofes climáticas como sequías extremas e inundaciones.</li>
-</ul>
-<p>- Según análisis, base y difusión Objetivos ha quedado sólo quehacer instituciones gubernamentales y educación e investigación, pero no permea sociedad en general. Para México, se pudiera pensar que varios sectores como iniciativa privada, academia y tres niveles gobierno suscribieron dichos acuerdos más bien para no quedar fuera de agenda política y estar fuera del paradigma en boga que realmente establecer acuerdos, convenios, estrategias y acciones en pro del cumplimiento ODS.</p>
-<p>- Otra cuestión importancia: a menor nivel educativo, menor conocimiento sobre Objetivos, datos concuerda con Acuña et al.&nbsp;(2021) respecto a que nivel educativo y edad tienen relación con conocimiento sobre ODS; es decir, pudiera inferir que no hubo información y divulgación sobre mismos a nivel general en sociedad, sino que se sustituyó agenda política por agenda trabajo para desarrollo sostenible.</p>
-<p>- ¿De dónde se obtendrán recursos materiales, económicos, tecnológicos y humanos para lograr cumplir metas establecidas? Ya en 2016, Girón, planteaba necesidad certidumbre para financiamiento de agenda tan ambiciosa. Más de la mitad de esfuerzos fueron destinados reducir brecha social, pacificación país, aplicación ley por igual, si bien considera aspectos como económica verde y cambio climático se pudiera pensar rubros más apoyados fueron con relación a sentar bases seguridad para producción y por consiguiente promoción consumo interno. Total iniciativas presentadas (113), se enfocaron principalmente ODS-5 Igualdad Género (36), ODS-10 Reducción desigualdades (34), ODS-16 Paz, Justicia e Instituciones Sólidas (34) y ODS-8 Trabajo Decente y Crecimiento Económico; por su parte, objetivos que presentaron menos iniciativas fueron ODS-12 Producción y Consumo (4), ODS-14 Vida Submarina (4), ODS-6 Agua Limpia y Saneamiento (1), y, ODS-7 Energía Asequible y No Contaminante (0), considerando que en este periodo incentivo de manera importante producción combustibles fósiles como eje rector gobierno.</p>
-<p>- Para Puebla: Agrupó ODS en 4 ejes Seguridad Pública, Justicia y Estado de Derecho, Recuperación del Campo Poblano, Desarrollo Económico para Todas y Todos, Disminución Desigualdades, además establecer Eje Especial Gobierno Democrático, Innovador, Transparente. Para estado, 6 de cada 10 personas viven en condición pobreza, siendo región Sierra Negra donde se presenta mayor pobreza extrema (más del 40%). Existen regiones y zonas del estado donde familias solo tiene acceso a una comida al día, 31% población de problemas de acceso a alimentación; no obstante, estado es uno de mayor importancia en producción alimentaria con más de 13 millones toneladas alimentos; 70% población está afiliada a una institución de salud pública, más de 20% de ésta presentan problemas de enfermedades relacionadas con la alimentación, el rezago educativo es alrededor del 20%, la escolaridad promedio es de nueve años; las actividades domésticas están a cargo de la mujer principalmente (97%), más del 98% de la población tienen acceso al agua, 215 de los hogares utilizan leña como fuente de energía mientras que poco más del 12% a través de paneles solares, la creación de micro, pequeñas y medianas empresas superó las 1,800 mientras que la tasa de desempleo es relativamente baja (1.7%), más del 80% de las viviendas particulares cuentan con telefonía celular e internet; 25% de la población tiene un ingreso menor a la línea de pobreza. Más del 85% de la población habita en zonas urbanas mientras que el 26% presenta carencia en cuanto acceso a servicios. El 12% de la población quema sus residuos, se producen más de 1,200,000 sustancias contaminantes al aire, suelo y agua, 32% de la población realiza la separación de basura. El estado ocupa el lugar 29 a nivel nacional de adaptación al cambio climático; más de 10 mil hectáreas afectadas por incendios; más de 2,000 unidades vegetales reforestadas. Nueve de cada 10 personas se consideran inseguras dentro del estado. En promedio poco más del 15% del ingreso de los municipios son a través de recursos propios; y, 52% (112) de los municipios (217 en total en el estado) del estado incorporaron la Agenda 2015-2030 a sus planes municipales del desarrollo (Gobierno del Estado de Puebla, 2021).</p>
-<p><strong><em>Conclusión final:</em></strong></p>
-<p>No se rechazó la hipótesis de que los ODS no han logrado el impacto esperado, se han delegado, en mayor medida sólo al ámbito académico y político, pero no han permeado en la vida cotidiana de la sociedad. A mayor grado escolar mayor conocimiento sobre los ODS. Limitaciones: Recursos económicos para ampliarlo a municipios rural-urbano que incluye de cierto modo la interrelación con estos. Implicaciones: sobre la aplicación y cotidianidad de los ODS entre la población.</p>
-<p><strong>Referencias</strong> https://www.revista.ccba.uady.mx/ojs/index.php/TSA/article/view/5372</p>
+<p><strong>Referencias</strong></p>
+<p><a href="https://www.revista.ccba.uady.mx/ojs/index.php/TSA/article/view/5372" class="uri">https://www.revista.ccba.uady.mx/ojs/index.php/TSA/article/view/5372</a></p>
 </section>
 <section id="abstract" class="level2">
 <h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
-<p><strong><em>Background:</em></strong> In 2015 UN leaders adopted 17 Sustainable Development Goals (SDGs) for Agenda 2015-2030 (previous MDGs). Goal is to end poverty, protect environment and ensure well-being. SDGs divided into 3 blocks: personal/social well-being (SDG 1-6), economic growth (7-12), environmental and governance (13-17). SDG-1 No Poverty, SDG-2 Zero Hunger, SDG-3 Health, SDG-4 Education, SDG-5 Gender Equality, SDG-6 Clean Water, SDG-7 Affordable Energy, SDG-8 Decent Work, SDG-9 Industry/Innovation, SDG-10 Reduced Inequalities, SDG-11 Sustainable Cities, SDG-12 Responsible Production and Consumption, SDG-13 Climate Action, SDG-14 Life Below Water, SDG-15 Life on Land, SDG-16 Peace/Justice, SDG-17 Partnerships.</p>
-<p>SDG-12 aims to guarantee sustainable production/consumption modes as motors of economy at local, regional, national, global scales, proposing schemes: more friendly, equitable, just, solidary production; avoiding concentration of wealth limited to 10 countries; efficient use of natural resources, energy, fossil fuels, migration to clean energies; adequate use of terrestrial, marine and water ecosystems. For consumption, UN reports 1,300 million tons food wasted per year worldwide, could reduce ∼120 thousand million USD if using energy-saving bulbs; would require ∼3 planets to satisfy needs if population reaches 9,600 million (8,000 million in 2015 to 9,600 in 2050). SDG-12 generates slogan “do more with less”: not only observe production and consumption disconnected, but importance of considering not only generation of wealth but environment, vulnerability of social groups and quality of life. Changes in consumption modes generate health problems related to food: on one hand sophisticated markets present overweight, obesity, diabetes; in contrast, when markets are scarce with poor access to quality food and incomes, malnutrition, growth retardation in children, problems during pregnancy and lactation due to lack of essential vitamins (Intini et al., 2019). To fulfill objective, UN proposed 8 targets, including sustainability and efficiency in use of natural resources for year 2030, 50% reduction of waste in food supply chain both in supply and menu, significant reduction of waste through reduce, reuse, recycle (3 R’s), generate information schemes, etc.</p>
-<p><strong><em>Context of Calpan:</em></strong> Municipality in agricultural region 20, San Martin Texmelucan, Puebla. 16,000 inhabitants, 48% male, 52% female. Rural-urban context. 72% in head town, 28% in auxiliary boards. Economy: maize and fruit trees, milpa system and MIAF (Maize Intercropped with Fruit Trees). 10% speaks Nahuatl, 18% illiteracy, average schooling secondary school. PEA 4,882, 50% primary sector, 15% secondary, 35% commerce/services. Food poverty 35%, capabilities 47%, patrimony 75%.</p>
-<p><strong><em>Methodology:</em></strong> Feb-July 2023. Infographic on SDGs presented to interviewees, scale 1 (most important) to 3 (least). Instruments: 100 public survey (municipal market, convenience, grocery), 75 agricultural producers survey (semi-structured), 75 housewives surveys (face-to-face + mobile app), 6 key informants interviews (academics, City Hall, health staff), 10 transect in shops.</p>
-<p><strong><em>Results:</em></strong> General public knows little about SDGs; after graphic explanation they prioritize SDG-3 and SDG-8. Agricultural producers prioritize SDG-1 and SDG-6/13. Housewives prioritize SDG-2/4. Key informants SDG-1/3. Shops SDG-1/2/3. SDG-12 only mentioned by key informants. Knowledge increases with schooling degree. 50% public considers labels important but 50% not functional, information scarce. Consumption associated with considering what to buy (30%), healthy diet (23%), knowing product benefits (20%), quality-price-taste (17%), consuming only necessary (10%). 63% gives more importance to quality, 31% price, 24% flavor. Frequent consumption of junk food: half at least one per day, 30% 2-3 per day. 57% health regular, only 15% practice sport. Agricultural producers: 82% male, 18% female, 40% have extra-farm activities in Puebla capital/industrial corridor, 60% exclusive. Land tenure 70% private, 20% rented/loaned, 10% ejido. Women support production. 60% MIAF, 25% milpa, 15% only maize. Average age 60±5 years in 70%, seniority &gt;20 years, small surface 2±1 ha. Schooling average 9 years incomplete. Fruit trees tejocote, capulin, peach, apple, pear, walnut for Chile en Nogada dish, harvest related to Chile en Nogada fair (four weekends August). Planting 90% spring-summer May-June. Land prep manual/animal traction, MIAF mechanized. 60% chemical fertilizers, 14% organic (bovine manure), 26% combination. Agrochemical use because easier and available, agrochemical shop advises. Water rainfed, only 2% water conservation strategies (pits, pond). Soil conservation reincorporation of crop residues and manure. 97% does not know SDGs nor responsible production concept, but consider sustainability aspects: produce without affecting soil/water (45%), not using chemicals (40%), caring environment (15%). Housewives: 68% exclusively home, 43% middle school, 39% upper middle, 60% good family eating habits, average family members 4±2. 46% weekly food purchases, 25% biweekly, 25% daily. Fresh vegetables/fruits 40%, dairy 18%, meat 29%, canned 16%, junk 3%. 93% 2-3 meals per day. Junk consumption every 15 days ∼32%, 2-3 days/week 30%. Family food expenditure $500-$1,000 MXN 48%, &lt;$500 39%, seeking quality (26%), hygiene (20%), price (39%), taste (15%); 40-60% family income for food purchase. 98% do not know SDGs. Market/shops: 100% estimate only 5% consumers consider labels, 50% know little, 25-30% very little, 80% does not consider labels. Key informants: SDGs stayed at political/academic level, not permeated society, lack dissemination; in school taken as cliché; link responsible consumption to healthy diet and adequate use water/energy, reuse/recycle.</p>
-<p><em><strong>Discussion</strong>:</em> Cosme (2018) mentions participation of academia is important for SDG achievement but needs political will. Since 2019 report, it was foreseen that 17 goals and ∼140 targets would not be achieved. Limitations COVID-19 pandemic and Ukraine war, low global economic growth, wealth concentration, social inequality, global warming impacting natural resources, food production and life by extreme droughts and floods. Base and dissemination of SDGs remained only in governmental and education/research institutions, not permeating general society. In Mexico, private initiative, academia and three levels of government subscribed agreements rather to not be left out of political agenda than to really establish agreements. Lower educational level, lower knowledge about Goals, consistent with Acuña et al.&nbsp;(2021) that educational level and age relate to SDG knowledge. Question where material, economic, technological, human resources to achieve goals will come from; since 2016 Girón pointed need certainty for financing ambitious agenda. More than half efforts destined to reduce social gap, pacification, rule of law. Total initiatives presented (113) focused mainly SDG-5 Gender Equality (36), SDG-10 (34), SDG-16 (34), SDG-8; less initiatives SDG-12 (4), SDG-14 (4), SDG-6 (1), SDG-7 (0), considering in this period fossil fuel production was incentivized. For Puebla, 6 of 10 live in poverty, Sierra Negra extreme poverty &gt;40%, 31% access to food problems, etc. 52% municipalities (112 of 217) incorporated 2015-2030 Agenda to municipal development plans.</p>
-<p><strong><em>Final Conclusion:</em></strong> Hypothesis not rejected: SDGs have not achieved expected impact, delegated mostly to academic and political sphere, but have not permeated daily life of society. Higher degree, greater knowledge. Limitations: Economic resources to expand to rural-urban municipalities. Implications: Application and daily life of SDGs among population.</p>
+<p>Municipality in agricultural region 20, San Martin Texmelucan, Puebla. 16,000 inhabitants, 48% male, 52% female. Rural-urban context. 72% in head town, 28% in auxiliary boards. Economy: maize and fruit trees, milpa system and MIAF (Maize Intercropped with Fruit Trees). 10% speaks Nahuatl, 18% illiteracy, average schooling secondary school. PEA 4,882, 50% primary sector, 15% secondary, 35% commerce/services. Food poverty 35%, capabilities 47%, patrimony 75%. Feb-July 2023. Infographic on SDGs presented to interviewees, scale 1 (most important) to 3 (least). Instruments: 100 public survey (municipal market, convenience, grocery), 75 agricultural producers survey (semi-structured), 75 housewives surveys (face-to-face + mobile app), 6 key informants interviews (academics, City Hall, health staff), 10 transect in shops.</p>
+<p><strong><em>Conclusion</em></strong></p>
+<p>Hypothesis not rejected: SDGs have not achieved expected impact, delegated mostly to academic and political sphere, but have not permeated daily life of society. Higher degree, greater knowledge. Limitations: Economic resources to expand to rural-urban municipalities. Implications: Application and daily life of SDGs among population.</p>
 </section>
 <section id="references" class="level2">
 <h2 class="anchored" data-anchor-id="references">References</h2>
@@ -400,7 +251,7 @@
  ]]></description>
   <category>Análisis territorial urbano y socioeconómico</category>
   <guid>https://your-website-url.example.com/posts/2 Analisis_territorial_y_urbano/index2024.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Aplicacion de Algoritmos de Optimizacion Espacial para la Seleccion de Areas de Conservación</title>
@@ -449,7 +300,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2022 Aplicacion_de_Algoritmos/</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Automation of Fiscal Auditing in SMEs through a Sequential Algorithm for Extracting Tax Receipts: A Focus on the Digital Economy</title>
@@ -488,7 +339,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2024 fiscal_auditing/</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Clasificación de datos de cotización de la bolsa mexicana de valores usando aprendizaje automático</title>
@@ -617,7 +468,7 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2025_Clasificacion_DE_datos/</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Design and Implementation of an Automated CFDI Analysis Algorithm for Accounting and Tax Optimization in SMEs</title>
@@ -673,11 +524,11 @@
   <category>Algoritmos</category>
   <category>Optimización</category>
   <guid>https://your-website-url.example.com/posts/2026 design_implementation/</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Diseño y analisis de corredorres biologicos locales para el ejido Francisco Villa, Tenosique, Tabasco</title>
-  <dc:creator>Martin Neri-Suárez</dc:creator>
+  <dc:creator>Martin Neri-Suarez, Ana Edith Rodriguez Ramirez</dc:creator>
   <link>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2011 DiseñoyAnalisis.html</link>
   <description><![CDATA[ 
 
@@ -693,38 +544,10 @@
 <p><strong>Objetivo:</strong> Desarrollar un diseño de conectividad que contribuya a preservar biodiversidad mediante corredores biológicos.</p>
 <p>En el municipio de Tenosique, Tabasco, se encuentra el Área Natural Protegida (ANP) Cañón del Usumacinta decretada en 2008 por SEMARNAT, con 46,128 hectáreas. El Ejido Francisco Villa pertenece a una de las 29 comunidades del ANP, se localiza en un valle entre dos montañas, donde actividades antropogénicas (ganadería extensiva, intensificación agrícola, urbanización y explotación petrolera) han fragmentado la vegetación.</p>
 <p>Tabasco: 60% estaba cubierto por selvas, hoy solo quedan remanentes con alto grado de fragmentación (Pozo-Montuy 2006, Tudela 1989 reporta reducción casi 90%). México está entre los 5 países con mayor biodiversidad (10-12% especies conocidas CONABIO 2006) pero también con alto grado de fragmentación y pérdida de hábitat por concentración de especies endémicas (Myers et al 2000 - biodiversity hotspots).</p>
-<p>La baja conectividad provoca incremento de parentesco (endogamia), reduce variabilidad genética por consanguinidad, disminuye natalidad e incrementa extinción (CONABIO 2009). Especies reportadas en zona: mono aullador <em>Alouatta palliata</em> en riesgo inminente de extinción por fragmentación en Balancán (Estrada &amp; Coates-Estrada 1996), tucán <em>Ramphastos sulfuratus</em>, loro corona azul <em>Amazona farinosa</em>.</p>
-<p><strong><em>Materiales y Métodos</em></strong></p>
-<p>No existe estándar mundial para establecimiento de corredores por diferentes enfoques, objetivos, nivel degradación y escala.</p>
-<ol type="1">
-<li><p><em>Diseño:</em> Fotointerpretación de ortofotos a escala 1:40,000 (INEGI) utilizando Software Quantum GIS. Se identificaron: áreas de hábitat natural o seminaturales a conectar, cercas vivas, árboles dispersos en potreros, plantaciones forestales, huertos familiares, bosque de galería, acahual, posibles rutas para enlazar 2 áreas de hábitat natural.</p></li>
-<li><p><em>Análisis de factibilidad:</em> Metodología de <em>Criterios de Análisis de Corredores Biológicos (CCAD-PNUD/GEF, 2002 - Proyecto Para La Consolidación del Corredor Biológico Mesoamericano Serie Técnica 01)</em>.</p>
-<ul>
-<li>Principio: criterios biológicos determinan viabilidad biológica, criterios socio-económicos determinan viabilidad socio-económica e influyen directamente en factibilidad.</li>
-<li>Ponderación: asignar para cada criterio valor 1 a 3 (1 bajo, 2 medio, 3 alto). Obtener puntaje total sumando.</li>
-<li>Factibilidad combinada: Matriz Tabla 3: X factibilidad baja, XX media, XXX alta. Asumiendo que criterios biológicos se cumplen, los socio-económicos determinan factibilidad ya que representan factores de implementación.</li>
-</ul></li>
-</ol>
-<p><strong><em>Resultados:</em></strong> Se diseñaron <em>10 grupos de cercos vivos que cumplen función de corredor biológico</em> para el Ejido.</p>
-<ul>
-<li><p><em>Evaluación socio-económica:</em> Total <em>28 puntos</em> = viabilidad media (rango 24-47). Criterios evaluados: disponibilidad y apoyo actores locales (3), grado organización y participación comunal (3), tradición uso tierra en armonía (2), estructura tenencia tierra sin conflictos (3), áreas protegidas generan ingresos/empleo (3), apoyo instancias políticas (2), coordinación iniciativas desarrollo rural (3), oportunidades ingreso sostenible manejo forestal/ecoturismo (3), área priorizada para incentivos forestal/turístico (3), bajas tasas cambio uso tierra (3).</p></li>
-<li><p><em>Evaluación biológica:</em> Total <em>39 puntos</em> = viabilidad alta (rango 28-39). Criterios: existen parches vegetación natural ancho/longitud variable no menor a 200m ancho (3), estructuras cercas vivas, cortinas rompevientos, plantaciones pequeñas que proporcionan recursos dispersión/abrigo (3), franjas vegetación protección microcuencas (3), cobertura arbórea al menos 30% aunque bosque en diferentes estados sucesionales (3), presencia fauna indicadora buena salud ecosistemas (2), regeneración natural bosque a parches sin vegetación (2), favorece conectividad fragmentos mismo ecosistema (3), proporciona hábitat reproducción/alimentación especies importancia (3), presencia especies amenazadas, endémicas o peligro extinción (3), proporciona conectividad especies vegetales facilitando dispersión semillas (3), heterogeneidad hábitats aunque cobertura &lt;30% (2), favorece mantenimiento procesos ecológicos naturales paisaje (acuíferos, ecosistemas marinos, clima, ciclos hidrológicos) (3), contribuye mantener muestra representativa (meta 10%) ecosistema nacional/regional (3), permite conectividad entre dos parches ecosistemas gran tamaño y relevancia regional (bosques húmedos, sabanas pinares, humedales) (3).</p></li>
-<li><p><em>Factibilidad combinada: ALTA</em> (viabilidad biológica Alta + socio-económica Media = XXX alta).</p></li>
-</ul>
-<p><strong><em>Discusión</em></strong></p>
-<p>Corredores biológicos comenzaron importancia con observación disminución especies en zonas fragmentadas. Ejemplo Canal Panamá (1907-1913) Río Chagres inundó 425 km2 solo puntas montañas se convirtieron islas, fauna y flora sufrió grandes cambios: &gt;65 especies aves desaparecieron de 208 que se reproducían. Desaparición grandes depredadores (puma, jaguar, águila harpía) resultó aumento presas (coatíes, agutíes, perezosos y monos aulladores) que modificaron composición vegetación (CONABIO 2009).</p>
-<p>Medida mitigación basada en Teoría de Biogeografía de Islas de Robert MacArthur (1930-1972) y Edward O. Wilson (1929): islas pequeñas y/o alejadas tienen menor número especies que islas mayor tamaño y/o cercanas al continente. A finales años 70 se propuso que áreas protegidas aisladas rodeadas por desarrollos agrícolas, pecuarios o urbanos también perderían especies, para evitarlo se tendría que mantener conectividad.</p>
-<p><strong><em>Conclusiones</em></strong></p>
-<p>Se diseñaron y evaluaron diez conjuntos de corredores biológicos en el Ejido Francisco Villa. Al ponderar resultados criterios socio-económicos con biológicos se obtuvieron resultados de <strong><em>factibilidad alta para establecimiento de corredores</em>.</strong> Los factores sociales están por encima de los biológicos para determinar factibilidad. Si un corredor tiene alta viabilidad biológica pero baja socio-económica sería factibilidad media. Similar alta socio-económica pero atributos ecológicos bajos tendrá factibilidad media.</p>
-<p><strong>Propuesta solución</strong></p>
-<p>implementación cercos vivos con especies de la región que funcionen como corredores biológicos en potreros. Cultivos bajo sombra, sistemas agrosilvopastoriles alternativas que pueden contribuir ampliación hábitats especies flora y fauna amenazadas y reducir pérdida biodiversidad causada por actividades antropogénicas.</p>
+<p>Implementación cercos vivos con especies de la región que funcionen como corredores biológicos en potreros. Cultivos bajo sombra, sistemas agrosilvopastoriles alternativas que pueden contribuir ampliación hábitats especies flora y fauna amenazadas y reducir pérdida biodiversidad causada por actividades antropogénicas.</p>
 <p><em><strong>Palabras clave:</strong> Corredores Biológicos, Conectividad, Cercos vivos, Diseño</em></p>
-</section>
-<section id="referencias" class="level2">
-<h2 class="anchored" data-anchor-id="referencias">Referencias</h2>
-<section id="httpswww.researchgate.netpublication315382766_diseno_y_analisis_de_corredores_biologicos" class="level3">
-<h3 class="anchored" data-anchor-id="httpswww.researchgate.netpublication315382766_diseno_y_analisis_de_corredores_biologicos"><a href="https://www.researchgate.net/publication/315382766_Diseno_y_analisis_de_corredores_biologicos" class="uri">https://www.researchgate.net/publication/315382766_Diseno_y_analisis_de_corredores_biologicos</a></h3>
-</section>
+<p><strong>Referencias</strong></p>
+<p><a href="https://www.researchgate.net/publication/315382766_Diseno_y_analisis_de_corredores_biologicos" class="uri">https://www.researchgate.net/publication/315382766_Diseno_y_analisis_de_corredores_biologicos</a></p>
 <section id="section-1" class="level3">
 <h3 class="anchored" data-anchor-id="section-1"></h3>
 <hr>
@@ -735,22 +558,6 @@
 <p><strong><em>Design and Analysis of Local Biological Corridors for Ejido Francisco Villa, Tenosique, Tabasco</em></strong></p>
 <p><strong><em>Context</em></strong></p>
 <p>In Tenosique municipality, Tabasco, the Cañón del Usumacinta Natural Protected Area (46,128 ha) decreed 2008 by SEMARNAT. Ejido Francisco Villa is one of 29 communities in ANP, located in valley between two mountains where anthropogenic activities have fragmented vegetation. Tabasco suffered intense devastation of vegetation by extensive livestock, agricultural intensification, urbanization and oil exploitation. Estimated 60% of state was covered by jungles, today only fragmented remnants remain. Mexico is among 5 most biodiverse countries (10-12% known species) but also highly fragmented. Low connectivity increases inbreeding, reduces genetic variability, decreases birth rates and increases extinction.</p>
-<p><strong>Reported species</strong></p>
-<p>howler monkey <em>Alouatta palliata</em> imminent extinction risk, toucan <em>Ramphastos sulfuratus</em>, blue-crowned parrot <em>Amazona farinosa</em>. Project framed in Mesoamerican Biological Corridor (CBM) started 2000, in Mexico includes 6 southern states.</p>
-<p><strong><em>Objective:</em></strong></p>
-<p>Develop connectivity design to preserve biodiversity through biological corridors to restore deforested areas and evaluate feasibility via socio-economic and biological criteria.</p>
-<p><strong><em>Methodology</em></strong></p>
-<p><strong>- <em>Design:</em></strong> Photointerpretation of orthophotos 1:40,000 scale (INEGI) using Quantum GIS software, identifying natural/semi-natural habitat patches, living fences, scattered trees in pastures, forest plantations, home gardens, gallery forest, secondary growth (acahual), possible routes linking 2 natural habitat areas.</p>
-<p><strong>- <em>Feasibility analysis:</em></strong> CCAD-UNDP/GEF 2002 methodology Criteria for Biological Corridors Analysis. Biological criteria determine biological viability, socio-economic criteria determine socio-economic viability. Scoring 1-3 per criterion (low 1, medium 2, high 3), sum total. Socio-economic viability: &lt;23 Low, 24-47 Medium, 47-69 High. Biological: &lt;13 Low, 14-27 Medium, 28-39 High. Combined matrix gives Low (X), Medium (XX), High (XXX) feasibility. Socio-economic criteria ultimately determine feasibility as implementation factors.</p>
-<p><strong><em>Results</em></strong></p>
-<p>Designed 10 groups of living fences functioning as biological corridors.</p>
-<ul>
-<li>Socio-economic evaluation: Total 28 = Medium viability. Criteria: availability/support local actors (3), communal organization (3), tradition land use in harmony (2), land tenure structure no conflicts (3), protected areas generate local income/employment (3), political support (2), coordination rural development initiatives (3), opportunities sustainable use income forest/ecotourism (3), area prioritized for forest/tourism incentives (3), low land-use change rates (3).</li>
-<li>Biological evaluation: Total 39 = High viability. Criteria include vegetation patches &gt;=200m wide (3), living fences/windbreaks providing dispersal resources (3), vegetation strips protecting micro-watersheds (3), tree cover &gt;=30% (3), indicator fauna presence (2), natural regeneration (2), connectivity between habitat fragments same ecosystem (3), breeding/feeding habitat (3), threatened/endemic species presence (3), plant connectivity facilitating seed dispersal (3), habitat heterogeneity (2), maintaining ecological processes (aquifers, marine, climate, hydrological cycles) (3), maintaining representative sample (10% goal) (3), connectivity between large relevant ecosystem patches (3).</li>
-<li>Combined feasibility: HIGH (High biological + Medium socio-economic = High).</li>
-</ul>
-<p><strong><em>Discussion</em></strong></p>
-<p>Biological corridors gained importance after observing species loss in fragmented zones, e.g., Panama Canal construction 1907-1913 flooded 425 km2, only mountain tops became islands, &gt;65 bird species disappeared of 208 breeding. Loss of top predators (puma, jaguar, harpy eagle) increased prey modifying vegetation. Mitigation based on Island Biogeography Theory MacArthur &amp; Wilson 1967: small/far islands have fewer species than large/near mainland islands. Late 1970s proposed protected areas isolated in landscape surrounded by agriculture/livestock/urban would also lose species unless connectivity maintained.</p>
 <p><strong><em>Conclusions</em></strong></p>
 <p>Ten sets of corridors designed and evaluated. High feasibility for establishment. Social factors above biological for feasibility determination. If high biological but low socio-economic = medium feasibility, and vice versa. Implementation of living fences with regional species, shade crops, agrosilvopastoral systems can contribute to habitat expansion for threatened flora/fauna and reduce biodiversity loss from anthropogenic activities.</p>
 </section>
@@ -766,11 +573,11 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2011 DiseñoyAnalisis.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>REPRESENTATIVIDAD ECOLÓGICA DE LAS ÁREAS NATURALES PROTEGIDAS DEL ESTADO DE PUEBLA, MÉXICO</title>
-  <dc:creator>Martin Neri-Suárez</dc:creator>
+  <dc:creator>Martin Neri-Suarez, Angel Bustamante González, Samuel Vargas López, Juan de Dios Guerrero Rodríguez</dc:creator>
   <link>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2015RepresentatividadEcologica.html</link>
   <description><![CDATA[ 
 
@@ -784,65 +591,24 @@
 <section id="resumen" class="level2">
 <h2 class="anchored" data-anchor-id="resumen">RESUMEN</h2>
 <p><strong>Objetivo:</strong> Evaluar si el diseño del sistema de Áreas Naturales Protegidas (ANP) de Puebla realmente representa de forma adecuada sus ecosistemas.</p>
-<p><strong><em>Marco teórico</em></strong></p>
-<p>Las ANP tienen origen en Norteamérica finales siglo XIX como medida protección y conservación recursos naturales <em>in situ</em> y biodiversidad (Barzetti 1993; McNeely et al 1994). Desde los sesenta número incrementó acelerado, actualmente superficie bajo protección supera 12% global (Bertzky et al 2012). Pero común planeación deficiente y no sistemática, resultando ANP mal ubicadas. En México falta integración entre áreas protegidas nacionales y estatales desde planeación, desarticulación políticas y programas (De Oliveira 2002). México 1.9 millones km2 continental, variación importante biodiversidad. Para Puebla no existen estudios que analicen si red actual ANP es suficiente para cumplir objetivo conservación, si faltan ANP o si algunas son redundantes o poco valor.</p>
-<p><strong><em>Materiales y Métodos - Análisis Gap:</em></strong> Se utilizó <strong><em>análisis de vacíos y omisiones de conservación o análisis gap (Gap analysis) (Scott et al 1993)</em></strong> para evaluar representatividad ecológica.</p>
-<ul>
-<li><em>Elemento biodiversidad</em>: tipos de vegetación presentes (19 tipos reconocidos clasificación INEGI 2012) - Tabla 1. Superficie total vegetación natural 1,739,331 ha.</li>
-<li><em>Información cartográfica digital:</em> red ANP federales (7) y estatales (12) del estado de Puebla (CONANP 2014) y tipos vegetación mapa digital uso suelo y vegetación escala 1:250,000 (INEGI 2010). Se omitieron ANP municipales por no contar con información cartográfica disponible; ubicadas principalmente área periurbana ciudad Puebla y ocupan aprox 19.96 km2 (ca. 0.2% de las ANP del estado). Imprecisión por falta coordenadas precisas en decretos municipales (Tlapa 2011).</li>
-<li><em>Proceso ArcGis TM versión 9.</em>3: herramienta “clip” para ajustar polígonos ANP federales que sobrepasaran límites políticos (Cuenca Hidrográfica Río Necaxa, La Malinche, Iztaccíhuatl-Popocatépetl, Sierra de Huautla, Tehuacán-Cuicatlán, Cañón Río Blanco y Pico de Orizaba). Luego “calculate geometry” para superficie ocupada cada tipo vegetación dentro y fuera ANP.</li>
-<li><em>Niveles representatividad:</em> se consideró <strong><em>12% como nivel adecuado</em></strong> de representación, valor en rango metas conservación internacional 10% al 50% (Dietz &amp; Czech 2005). Basado en IV Congreso Mundial Áreas Protegidas y Parques Nacionales 1992 (Whitehouse 1992; McNeely 1993; Naughton-Treves et al 2005) estableció objetivo que para año 2000 ANP cubrieran al menos 10% cada bioma. Objetivo 10 al 12% se utiliza en planeación sistemática conservación (Brooks et al 2004). Aunque 12% acepta como meta adecuada, se ha señalado es criterio establecido por intereses políticos y probablemente no suficiente para asegurar conservación biodiversidad y servicios ecosistemas (Soulé &amp; Sanjayan 1998).</li>
-<li><em>Definiciones (CONABIO-CONANP-TNC-PRONATURA-FCF &amp; UANL 2007):</em> <em>v<strong>acío de conservación</strong></em> = ausencia tipo vegetación en ANP; <strong><em>omisión de conservación</em></strong> = se representa tipo vegetación por debajo del 12% de superficie que ocupa.</li>
-</ul>
-<p><strong><em>Resultados</em></strong></p>
-<ul>
-<li>Puebla presenta 19 tipos vegetación (Figura 1). En ANP federales cobertura vegetal 195,511 ha y en estatales 62,453 ha. En conjunto ANP representan <em>15% superficie cubierta por vegetación natural de todo el estado</em> y corresponden a 15 tipos vegetación. Dos tipos reconocidos (pastizal inducido y palmar inducido) se consideran vegetación secundaria.</li>
-<li>Sistema ANP supera media nacional protección 12%. Sin embargo evaluación por tipo vegetación mostró <em>4 vacíos (Figura 2) y 6 omisiones de conservación</em>.
-<ul>
-<li><em>Vacíos (0% en ANP):</em> selva alta perennifolia, selva baja espinosa caducifolia, pastizal halófito y tular.</li>
-<li><em>Omisiones (&lt;12% representatividad):</em> bosque de pino, bosque de oyamel, selva baja caducifolia, bosque mesófilo de montaña, bosque de pino-encino y bosque de encino-pino. Pastizal inducido y palmar inducido presentes pero no considerados omisión porque vegetación inducida por actividades humanas.</li>
-<li><em>Representatividad adecuada (&gt;=12%):</em> pradera de alta montaña, bosque de mezquite, matorral crasicaule, chaparral, bosque de táscate, matorral desértico rosetófilo y bosque de encino.</li>
-</ul></li>
-</ul>
-<p><strong><em>Discusión</em></strong></p>
-<p>Resultados similares tendencia nacional: reporte análisis gap terrestre México (CONABIO-CONANP-TNC-PRONATURA-FCF &amp; UANL 2007) registró 33 tipos vegetación presentes en Sistema Nacional Áreas Naturales Protegidas (SINAP), 20 son omisiones conservación. Reporta importante déficit protección en bosques pino-encino y bosques mesófilos montaña. Estado Puebla puede contribuir protección estos ecosistemas porque extensión importante no forma parte ANP actuales.</p>
-<p>Ejemplos importancia: bosques coníferas (oyamel, pino, pino-encino) y bosques Quercus (encino, encino-pino, táscates) se han reportado como tipos vegetación con mayor riqueza vertebrados en Puebla (Flores &amp; Gerez 1994). Gámez et al 2012 mencionan bosque pino-encino, bosque mesófilo montaña, selva alta perennifolia y selva baja caducifolia son áreas importantes distribución mamíferos y presencia especies endémicas México. De estos, solo dos están representados nivel aceptable, seis no adecuadamente y uno no presente en sistema ANP Puebla.</p>
-<p>En futuro se espera México eleve meta conservación a más del 12%, tendencia mundial Plan Estratégico Diversidad Biológica (CBD 2010) establece que para 2020 cobertura mundial áreas protegidas deberá cubrir al menos 17%. Esta nueva meta promueve creación y ampliación ANP con procesos planeación sistemática conservación basados en herramientas metodológicas que contribuyan lograr representatividad y conectividad ecológica (CBD 2012). Metodología análisis gap enfocada evaluación representatividad; para evaluar conectividad sería necesario incluir otros procesos metodológicos como estudios fragmentación hábitat y modelos espaciales poblaciones que consideran hábitats fragmentados (Carroll 2006).</p>
-<p>Uso vegetación como indicador biodiversidad a nivel ecosistema se considera estrategia eficiente para identificar y evaluar áreas conservación, sobre todo cuando existe vacío conocimiento sobre estado biodiversidad área determinada. Permite inferencias distribución especies animales, debido que muchas especies vertebrados relacionadas con tipo y estado vegetación.</p>
+<p>En futuro se espera México eleve meta conservación a más del 12%, tendencia mundial Plan Estratégico Diversidad Biológica (CBD 2010) establece que para 2020 cobertura mundial áreas protegidas deberá cubrir al menos 17%. Esta nueva meta promueve creación y ampliación ANP con procesos planeación sistemática conservación basados en herramientas metodológicas que contribuyan lograr representatividad y conectividad ecológica (CBD 2012).</p>
 <p><strong><em>Conclusiones</em></strong></p>
-<p>El 15% área cubierta por vegetación natural del estado Puebla está protegida en sistema estatal ANP. Esto indica esfuerzo importante para proteger ecosistemas a través ANP. Sin embargo análisis por tipo vegetación demuestra que, a pesar superar media nacional protección 12%, aún existen <strong><em>4 tipos vegetación natural ausentes y 6 por debajo nivel adecuado representatividad ecológica</em></strong> en sistema ANP. Estudio demuestra distribución tipos vegetación en sistema ANP aún no es suficientemente proporcional y representativa, para completa protección ecosistemas estado Puebla. Resultados sugieren necesario dirigir esfuerzos creación nuevas ANP hacia tipos vegetación que presentan especies endémicas y alta biodiversidad, que no están representadas o están subrepresentadas, tales como <em>selva baja caducifolia y bosque mesófilo de montaña</em>.</p>
-<p><strong>Palabras clave:</strong> análisis gap, Áreas Naturales Protegidas, biodiversidad, representatividad ecológica, vegetación.</p>
-<p><strong>Referencias</strong> https://www.redalyc.org/pdf/341/34143179001.pdf</p>
+<p>El 15% área cubierta por vegetación natural del estado Puebla está protegida en sistema estatal ANP. Esto indica esfuerzo importante para proteger ecosistemas a través ANP. Sin embargo análisis por tipo vegetación demuestra que, a pesar superar media nacional protección 12%, aún existen <strong><em>4 tipos vegetación natural ausentes y 6 por debajo nivel adecuado representatividad ecológica</em></strong> en sistema ANP. Estudio demuestra distribución tipos vegetación en sistema ANP aún no es suficientemente proporcional y representativa, para completa protección ecosistemas estado Puebla.</p>
+<p><em><strong>Palabras clave:</strong> análisis gap, Áreas Naturales Protegidas, biodiversidad, representatividad ecológica, vegetación.</em></p>
+<p><strong>Referencias</strong></p>
+<p><a href="https://www.redalyc.org/pdf/341/34143179001.pdf" class="uri">https://www.redalyc.org/pdf/341/34143179001.pdf</a></p>
 <hr>
 </section>
 <section id="abstract" class="level2">
 <h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
 <p><strong><em>Ecological Representativeness of the Natural Protected Areas of Puebla State, Mexico</em></strong></p>
-<p><strong><em>Objective &amp; Hypothesis</em></strong></p>
+<p><strong><em>Objective</em></strong></p>
 <p>Assess effectiveness of natural protected areas network design in Puebla. Hypothesized that due to fact Mexico protected areas network is based on ad hoc design, current network does not adequately represent existing ecosystems.</p>
-<p><strong><em>Method - Gap Analysis:</em></strong></p>
-<ul>
-<li><p>Vegetation types as biodiversity element: 19 types recognized INEGI classification, covering 1,739,331 ha natural vegetation.</p></li>
-<li><p>Cartographic integration: 7 federal + 12 state ANP (CONANP 2014) and vegetation map 1:250,000 (INEGI 2010). Municipal ANP omitted (∼19.96 km2, 0.2%). Process in ArcGIS 9.3: clip tool to adjust federal ANP polygons exceeding state limits (Necaxa River Basin, La Malinche, Iztaccíhuatl-Popocatépetl, Sierra de Huautla, Tehuacán-Cuicatlán, Río Blanco Canyon, Pico de Orizaba), calculate geometry for area.</p></li>
-</ul>
-<p>- Representativeness threshold: 12% as adequate level (international range 10-50%, IV World Congress Protected Areas 1992 goal 10% each biome by 2000). 12% used in systematic conservation planning (Brooks et al 2004) but noted as political criterion maybe insufficient (Soulé &amp; Sanjayan 1998).</p>
-<p>- Definitions: conservation gap = absence vegetation type in ANP; conservation omission = representation below 12% of its area (CONABIO et al 2007).</p>
-<p><strong><em>Results</em></strong></p>
-<p>- 19 vegetation types. Federal ANP 195,511 ha natural vegetation, state ANP 62,453 ha. Together <strong><em>15% of state natural vegetation</em></strong> <strong>protected</strong>, corresponding to 15 vegetation types.</p>
-<p>- Despite exceeding national 12% goal, analysis found <strong><em>4 conservation gaps and 6 omissions</em>.</strong></p>
-<p><strong>-</strong> <em>Gaps (0%):</em> tropical evergreen high forest (selva alta perennifolia), low thorny deciduous forest (selva baja espinosa caducifolia), halophytic grassland, tule (tular).</p>
-<ul>
-<li><p><em>Omissions (&lt;12%):</em> pine forest, oyamel fir forest, seasonally dry tropical forest (selva baja caducifolia), mountain cloud forest (bosque mesófilo de montaña), pine-oak forest, oak-pine forest. Induced grassland and induced palm present but not considered omission as human-induced.</p></li>
-<li><p><em>Adequate (&gt;=12%):</em> high mountain prairie, mesquite forest, crassicaule scrub, chaparral, tascate forest, rosetophyllous desert scrub, oak forest.</p></li>
-</ul>
-<p><strong><em>Discussion</em></strong></p>
-<p>Results similar to national trend: Mexico terrestrial gap analysis (CONABIO et al 2007) recorded 33 vegetation types in SINAP, 20 are conservation omissions, important deficit in pine-oak and cloud forests. Puebla can contribute to their protection. Conifer forests and Quercus forests reported as highest vertebrate richness in Puebla (Flores &amp; Gerez 1994). Pine-oak, cloud forest, high evergreen and low deciduous forests important for mammal distribution and endemic species (Gámez et al 2012). Only two adequately represented. Future: Mexico expected to raise goal beyond 12%, global CBD Aichi Strategic Plan 2011-2020 goal 17% protected areas by 2020, requiring systematic planning tools for representativeness and connectivity. Gap analysis is coarse filter using vegetation as biodiversity indicator, efficient when biodiversity knowledge gap, allows inferences on vertebrate distribution. To evaluate connectivity need habitat fragmentation studies and spatial population models (Carroll 2006).</p>
+<p>Results similar to national trend: Mexico terrestrial gap analysis (CONABIO et al 2007) recorded 33 vegetation types in SINAP, 20 are conservation omissions, important deficit in pine-oak and cloud forests. Puebla can contribute to their protection. Conifer forests and Quercus forests reported as highest vertebrate richness in Puebla (Flores &amp; Gerez 1994). Pine-oak, cloud forest, high evergreen and low deciduous forests important for mammal distribution and endemic species (Gámez et al 2012). Only two adequately represented. Future: Mexico expected to raise goal beyond 12%, global CBD Aichi Strategic Plan 2011-2020 goal 17% protected areas by 2020, requiring systematic planning tools for representativeness and connectivity.</p>
 <p><strong><em>Conclusions</em></strong></p>
-<p>15% natural vegetation area of Puebla protected in state ANP system indicates important effort. However by vegetation type analysis, despite exceeding national average, there are still 4 natural vegetation types absent and 6 below adequate ecological representativeness level. Distribution of vegetation types in ANP system not yet sufficiently proportional and representative for complete ecosystem protection. Suggest directing efforts for new ANP creation towards vegetation types presenting endemic species and high biodiversity not represented or underrepresented, such as <em>s<strong>easonally dry tropical forest and mountain cloud forest</strong></em><strong>.</strong></p>
-<p><strong><em>Keywords:</em></strong> <strong>gap</strong> analysis, protected natural areas, biodiversity, ecological representativeness, vegetation.</p>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References</h2>
+<p>Distribution of vegetation types in ANP system not yet sufficiently proportional and representative for complete ecosystem protection. Suggest directing efforts for new ANP creation towards vegetation types presenting endemic species and high biodiversity not represented or underrepresented, such as <em>s<strong>easonally dry tropical forest and mountain cloud forest</strong></em><strong>.</strong></p>
+<p><em><strong>Keywords:gap</strong> analysis, protected natural areas, biodiversity, ecological representativeness, vegetation.</em></p>
+<p><strong>References</strong></p>
 <p><a href="https://www.redalyc.org/pdf/341/34143179001.pdf" class="uri">https://www.redalyc.org/pdf/341/34143179001.pdf</a></p>
 
 
@@ -853,11 +619,11 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2015RepresentatividadEcologica.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>El cerro zapotecas y su importancia ecológica</title>
-  <dc:creator>Martin Neri-Suárez</dc:creator>
+  <dc:creator>Martin Neri-Suarez, Isabel Muñoz Montero, Maria Leticia Ramirez Castillo, Carlos Muñoz Montero</dc:creator>
   <link>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2016 CerroZapotecas.html</link>
   <description><![CDATA[ 
 
@@ -872,23 +638,9 @@
 <h2 class="anchored" data-anchor-id="resumen">Resumen</h2>
 <p><strong>Objetivo:</strong> Analizar el sistema de Áreas Naturales Protegidas (ANP) en México, considerando su superficie, categorías y administración federal y estatal, como estrategia de conservación a largo plazo.</p>
 <p>El Cerro Zapotecas es un Área Natural Protegida (ANP) que se encuentra a dos kilómetros de la Universidad Politécnica de Puebla (UPPue), por tanto, una importante presencia de la flora y la fauna endémica del ANP se puede encontrar en el campus universitario. El presente trabajo tiene por objetivos describir la importancia en torno a la conservación de este hábitat, señalar las problemáticas que presenta, así como motivar la concientización y participación de la población universitaria de UPPue en la conservación de la flora y fauna local.</p>
-<p>- Las ANP son consideradas la mejor estrategia de conservación de recursos naturales a largo plazo. En México existe un área total destinada a conservación de más de 25,3947 km² distribuidas en diferentes categorías [CONANP 2015]. Las de mayor extensión pertenecen al Sistema Nacional de Áreas Naturales Protegidas (SINAP) administradas por Gobierno Federal. Las ANP estatales responsabilidad de gobiernos estatales.</p>
-<p>- Criterios para establecimiento ANP: distribución especies flora y fauna en categoría de riesgo, endémicas y de importancia para provisión servicios ambientales: captura de CO₂, captación y retención de agua y belleza escénica.</p>
-<p>- <strong><em>Cerro Zapotecas:</em></strong>localizado en municipio San Pedro Cholula, Estado de Puebla, decretado como ANP en <strong><em>2006</em></strong> por tratarse de un ecosistema urbano con relictos de <strong><em>bosque templado</em></strong>. Superficie <em><strong>536.43</strong> hectáreas</em>, altitud <strong><em>2,300 msnm</em>.</strong></p>
-<p>- Contribuye a conservación recursos forestales municipio San Pedro Cholula y gran importancia cultural para 7 comunidades colindantes: San Cristóbal Tepontla, San Francisco Coapa, San Gregorio Zacapechpan, San Juan Tlautla, San Diego Cuachayotla, San Sebastián Tepalcatepec, San Agustín Calvario.</p>
-<p>- Beneficios alcanzan población de <strong><em>más de 120 mil habitantes</em></strong> solo en San Pedro Cholula: mantenimiento calidad gaseosa atmósfera que permite regular clima; mejoramiento calidad agua; control ciclos hidrológicos incluyendo reducción inundaciones y sequías, generación y conservación suelos fértiles; y presencia, conservación y mantenimiento de importante <em>“librería genética”</em>. En cerro se encuentra número importante especies flora y fauna endémica, incluye especies protegidas.</p>
-<p><strong><em>Desarrollo y Problemáticas</em></strong></p>
-<p>- Es clave en movimientos de migración y dispersión poblaciones especies flora y fauna silvestres. Este proceso se logra a través de <em>conectividad ecológica del paisaje</em>, fundamental para conservación biodiversidad.</p>
-<p>- Sin embargo, dinámica cambio de uso de suelo a través de deforestación, actividades agrícolas y construcción viviendas o infraestructura telecomunicaciones, tanto dentro como fuera del Cerro, produce efecto <strong><em>fragmentación del hábitat</em>.</strong></p>
-<p>- <strong>Impactos:</strong> contaminación por agroquímicos, construcción infraestructura, tráfico vehículos, emisiones al aire, y riesgo incendios provocados por residuos sólidos liberados por personas. Estos factores estrés provocan alteraciones en abundancia y distribución fauna silvestre. En aves, ruido producido por vehículos y maquinaria para construcción es uno de factores que más influye en disminución densidad población.</p>
-<ul>
-<li><em><strong>Teoría de biogeografía de islas</strong>:</em> sitios conservación aislados, fragmentados y sin conectividad ecológica tienen mayor probabilidad consecuencias para pérdida biodiversidad [Laurance 2000, Henle et al 2004].</li>
-</ul>
 <p><strong><em>Conclusiones</em></strong></p>
-<ul>
-<li>Grado de aislamiento del Cerro Zapotecas va en aumento en últimos años, debido a deforestación, intensificación actividad agrícola y crecimiento mancha urbana. - Si continúa tendencia en dinámica cambios ambiente, se producirá efecto aislamiento total para reserva que impedirá movimiento y colonización individuos, contribuyendo a <em>extinción local de poblaciones por falta flujo genético debido aumento consanguinidad</em>. - Comunidad universitaria UPPue puede favorecer conservación especies a través de áreas verdes campus, proyectos investigación y participación estudiantil y ciudadana, de tal forma que su intervención puede ser elemento estratégico en preservación ANP.</li>
-</ul>
-<p><em>Referencias:</em></p>
+<p>Si continúa tendencia en dinámica cambios ambiente, se producirá efecto aislamiento total para reserva que impedirá movimiento y colonización individuos, contribuyendo a <em>extinción local de poblaciones por falta flujo genético debido aumento consanguinidad</em>.</p>
+<p><strong>Referencias</strong></p>
 <p><a href="https://www.researchgate.net/figure/Figura-1-Uso-de-suelo-destinado-a-la-agricultura-dentro-del-ANP-Cerro-Zapotecas_fig1_309312841" class="uri">https://www.researchgate.net/figure/Figura-1-Uso-de-suelo-destinado-a-la-agricultura-dentro-del-ANP-Cerro-Zapotecas_fig1_309312841</a></p>
 <hr>
 </section>
@@ -899,14 +651,8 @@
 <p><strong><em>Keywords:</em></strong> conservation, habitat, fragmentation, Natural protected area.</p>
 <p><strong><em>Development</em></strong></p>
 <p>- Key for migration and dispersal movements of wildlife populations through <strong><em>ecological landscape connectivity</em></strong>, fundamental for biodiversity conservation.</p>
-<p>- However land-use change dynamics: deforestation, agricultural activities and housing construction / telecom infrastructure inside and outside cause <strong><em>habitat fragmentation</em>.</strong> Inside PNA, <em>159.7 ha</em> destined to agriculture (Figure 1, INEGI source) plus two telecom antennas. Impacts: agrochemical pollution, infrastructure construction, vehicle traffic, air emissions, fire risk from solid waste. Stress factors alter abundance and distribution of wildlife. In birds, noise from vehicles/machinery construction most influences density decrease.</p>
-<p>- <em><strong>Island biogeography theory</strong>:</em> isolated, fragmented conservation sites without ecological connectivity have higher probability of biodiversity loss consequences. - <em>Figure 2:</em> Geographic location PNA. Important for ecological connectivity <em>between two federal PNAs National Park category: La Malinche and Izta-Popo</em>. These two National Parks are 50 km apart at closest point. But ecological connectivity between them limited by urban and crop zones. Only viable point for interconnection due to location, size and conservation degree is <em>pine-oak forest</em> inside Cerro Zapotecas. - <em>Role of UPPue:</em> Located only 2 km from Cerro, green areas of campus have become receptacle of endemic flora and fauna, participating in conservation of vast number species.</p>
 <p><strong><em>Conclusions</em></strong></p>
-<ul>
-<li>Isolation degree of Cerro Zapotecas increasing in recent years due to deforestation, agricultural activity intensification and urban sprawl growth.</li>
-</ul>
-<p>- If trend continues, total isolation effect for reserve will impede movement and colonization of individuals, contributing to <em>local extinction of populations due to lack of gene flow from increased inbreeding</em>.</p>
-<p>- UPPue university community can favor species conservation through campus green areas, research projects and student/citizen participation, so its intervention can be strategic element in PNA preservation.</p>
+<p>If trend continues, total isolation effect for reserve will impede movement and colonization of individuals, contributing to <em>local extinction of populations due to lack of gene flow from increased inbreeding</em>. UPPue university community can favor species conservation through campus green areas, research projects and student/citizen participation, so its intervention can be strategic element in PNA preservation.</p>
 </section>
 <section id="references" class="level2">
 <h2 class="anchored" data-anchor-id="references">References</h2>
@@ -920,7 +666,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2016 CerroZapotecas.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Análisis de la agricultura protegida y sus impactos socioambientales en tres municipios de la Sierra Nevada de Puebla, México</title>
@@ -1039,7 +785,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2023.Analisis.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Distribución equitativa y justa de alimentos</title>
@@ -1134,7 +880,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2024Distribucion.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>DINÁMICA Y VULNERABILIDAD ECOLÓGICA DE LA RESERVA ESTATAL SIERRA DEL TENTZO, MÉXICO</title>
@@ -1262,7 +1008,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/2024Dynamics.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 <item>
   <title>Análisis de vacíos y omisiones de conservación de las áreas naturales protegidas del estado de Guerrero, México</title>
@@ -1392,7 +1138,7 @@
   <category>Turismo</category>
   <category>Desarrollo Regional</category>
   <guid>https://your-website-url.example.com/posts/3 Agricultura_Turismo_Desarrollo/AnalisisGuerrero2018.html</guid>
-  <pubDate>Thu, 10 Dec 2026 05:19:29 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 06:26:23 GMT</pubDate>
 </item>
 </channel>
 </rss>
